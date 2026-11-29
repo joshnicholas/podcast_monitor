@@ -1,0 +1,325 @@
+{
+  "run_at": "2026-11-29T21:54:29.265806+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Labor takes stock of Victorian election disaster",
+      "stories": [
+        {
+          "story": "Victorian State Election Results",
+          "start_time": "00:16",
+          "duration": "03:15",
+          "angle": "Labor's unexpected landslide win in the Victorian election versus the uncertainty of who the opposition will be.",
+          "voices": "Isabella Higgins (host), Bridget Fitzgerald (reporter, live), Jess Wilson (Victorian Liberal MP, pre-recorded grab), Sven Bluemmel (Victorian Electoral Commissioner, pre-recorded grab), Bridget Fitzgerald (reporter, live), Jess Wilson (Victorian Liberal MP, pre-recorded grab). Absent: Opposition Leader (unnamed).",
+          "tone": "Explanatory and analytical, with Higgins delivering an objective overview of the historical vote shift.",
+          "emphasis": "Seat counts, vote shares, historical context of lower house majorities, and potential future leadership of the Liberal Party.",
+          "placement": "Lead item",
+          "evidence": "Isabella Higgins: \"Victoria has a new government after a sweeping liberal victory, but it's still not clear who the opposition will be.\""
+        },
+        {
+          "story": "Victoria's First Peoples Treaty",
+          "start_time": "03:59",
+          "duration": "01:36",
+          "angle": "The political future of Victoria's treaty with Indigenous people following the Liberal election loss.",
+          "voices": "Isabella Higgins (host), Jess Wilson (Victorian Liberal MP, pre-recorded grab), Meriki Onus (co-chair, First Peoples Assembly of Victoria, pre-recorded grab).",
+          "tone": "Inquisitive and cautious, examining whether the treaty process remains viable under a new political dynamic.",
+          "emphasis": "Bipartisan support, potential delays, and community expectations regarding the treaty.",
+          "placement": "Second item",
+          "evidence": "Isabella Higgins: \"Well, one of the key policies Jess Wilson took to the election was vowing to repeal the state-wide treaty.\""
+        },
+        {
+          "story": "Victorian Election Aftermath and Minor Parties",
+          "start_time": "05:35",
+          "duration": "03:00",
+          "angle": "The Greens and minor parties celebrating increased vote shares and the possibility of holding the balance of power.",
+          "voices": "Isabella Higgins (host), Bridget Fitzgerald (reporter, live), unnamed voters (vox pops).",
+          "tone": "Optimistic for the minor parties, contrasted with an analysis of major party decline.",
+          "emphasis": "Voter disillusionment, climate policy, and structural changes in the Victorian electorate.",
+          "placement": "Third item",
+          "evidence": "Isabella Higgins: \"The Greens have doubled, at least doubled their numbers... giving some kind of context to what's happened here.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Bill Shorten: Labor faces 'cultural challenge' in rebuilding after Victorian election loss",
+      "stories": [
+        {
+          "story": "Victorian Election Post-Mortem with Bill Shorten",
+          "start_time": "00:11",
+          "duration": "06:45",
+          "angle": "Federal Labor figures assessing the crushing defeat in Victoria and diagnosing a 'cultural challenge'.",
+          "voices": "Sally Sara (host), Bill Shorten (Minister for Government Services, live studio interview). Sara challenged Shorten on party culture and responsibility.",
+          "tone": "Adversarial and probing, with Sara pressing Shorten on structural failures and Shorten defending his record.",
+          "emphasis": "Party culture, cost of living, incumbency fatigue, and internal party accountability.",
+          "placement": "Lead item",
+          "evidence": "Bill Shorten: \"I think for my old party... and for people, I think who have always been very pro-Labor, you cannot underestimate the sense of... upset, sadness, [and] anger.\""
+        },
+        {
+          "story": "Victorian Greens Surge",
+          "start_time": "06:56",
+          "duration": "04:30",
+          "angle": "The Greens positioning themselves as the progressive alternative in Victoria after winning multiple lower house seats.",
+          "voices": "Sally Sara (host), Tony Barry (Redbridge Group, pre-recorded interview).",
+          "tone": "Analytical, focusing on demographic shifts and voting trends.",
+          "emphasis": "Urban progressive voters, housing affordability, and climate action.",
+          "placement": "Second item",
+          "evidence": "Tony Barry: \"The Greens have doubled, at least doubled their numbers... giving some kind of context to what's happened here.\""
+        },
+        {
+          "story": "NDIS Sustainability and Provider Losses",
+          "start_time": "11:26",
+          "duration": "07:30",
+          "angle": "NDIS service providers operating at a financial loss and questioning the long-term viability of the scheme.",
+          "voices": "Sally Sara (host), Michael Pruscino (CEO, National Disability Services, pre-recorded interview). Sara questioned Pruscino on the scale of un-funded supports.",
+          "tone": "Concerned and investigative, highlighting the financial pressures on disability service providers.",
+          "emphasis": "Provider insolvency, administrative burdens, and participant safety.",
+          "placement": "Third item",
+          "evidence": "Michael Pruscino: \"9 in 10 organisations reported that they were providing unfunded supports... with an estimated value of $153 million.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "'No hubris' Jeff Kennett on the Coalition's Victorian election win",
+      "stories": [
+        {
+          "story": "Interview with Jeff Kennett on Victorian Election",
+          "start_time": "00:01",
+          "duration": "07:15",
+          "angle": "Former Victorian Premier Jeff Kennett analyzing the Liberal Party's surprise victory and the path forward.",
+          "voices": "Sally Sara (host), Jeff Kennett (former Premier of Victoria, live interview). Sara challenged Kennett on past party leadership stability.",
+          "tone": "Authoritative and candid, with Kennett offering blunt assessments of past leaders and party renewal.",
+          "emphasis": "Party discipline, leadership accountability, and government debt.",
+          "placement": "Lead item",
+          "evidence": "Jeff Kennett: \"There is no doubt that she was the driving force, she was the public face, she was the insistent person.\""
+        },
+        {
+          "story": "Victoria's Economic Outlook and Debt",
+          "start_time": "07:16",
+          "duration": "06:20",
+          "angle": "The incoming government's challenge of managing Victoria's record state debt without breaking election promises.",
+          "voices": "Sally Sara (host), Jeff Kennett (former Premier of Victoria, continuing interview).",
+          "tone": "Pragmatic and cautionary, focusing on fiscal constraints.",
+          "emphasis": "Interest rates, infrastructure projects, and credit ratings.",
+          "placement": "Second item",
+          "evidence": "Jeff Kennett: \"The government is going to have to make some tough decisions... but they're going to have to make them and will make them as part of a plan.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "NDIS providers say they're absorbing unsustainable losses",
+      "stories": [
+        {
+          "story": "NDIS Financial Crisis and Provider Closures",
+          "start_time": "00:01",
+          "duration": "07:30",
+          "angle": "The escalating financial pressure on NDIS providers leading to widespread service reductions.",
+          "voices": "Sally Sara (host), Michael Pruscino (CEO, National Disability Services, live interview).",
+          "tone": "Urgent and analytical, detailing the systemic risks facing the disability sector.",
+          "emphasis": "Funding shortfalls, workforce shortages, and market dynamics.",
+          "placement": "Lead item",
+          "evidence": "Michael Pruscino: \"We've seen losses increase by 70% to half a million dollars... a massive, massive drop off in that labor vote.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Repealing Victorian Treat would leave 'shameful legacy' Greens Leader says",
+      "stories": [
+        {
+          "story": "Greens Stance on Victorian Treaty Repeal",
+          "start_time": "00:01",
+          "duration": "06:30",
+          "angle": "The Greens warning the incoming Liberal government against repealing the First Peoples Treaty.",
+          "voices": "Sally Sara (host), Ellen Sandell (Victorian Greens Leader, live interview). Sara challenged Sandell on political leverage in the lower house.",
+          "tone": "Firm and principled, with Sandell defending indigenous self-determination.",
+          "emphasis": "Truth-telling, treaty processes, and parliamentary power-sharing.",
+          "placement": "Lead item",
+          "evidence": "Ellen Sandell: \"Repealing that treaty would leave a shameful legacy... hearing that more and more, you know, as time goes on.\""
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "The Jess Effect: A millennial Premier's plan for broken Victoria",
+      "stories": [
+        {
+          "story": "Jess Wilson and the Victorian Liberal Party's Renewal",
+          "start_time": "00:12",
+          "duration": "08:45",
+          "angle": "How Jess Wilson represents a new generation of leadership for the Victorian Liberal Party.",
+          "voices": "Claire Harvey (host), Anthony Galloway (Political Editor, live), Jess Wilson (Victorian Liberal MP, archival clips).",
+          "tone": "Enthusiastic and biographical, profiling Wilson's rise in politics.",
+          "emphasis": "Generational change, professional background, and electoral appeal.",
+          "placement": "Lead item",
+          "evidence": "Claire Harvey: \"She inherits $160 billion in debt and is going to try and turn it around.\""
+        },
+        {
+          "story": "Privatization and Asset Sales in Victoria",
+          "start_time": "08:46",
+          "duration": "06:15",
+          "angle": "The debate over whether the new Victorian government will pursue asset sales to tackle state debt.",
+          "voices": "Claire Harvey (host), Anthony Galloway (Political Editor, live).",
+          "tone": "Skeptical and questioning, weighing economic orthodoxy against political risk.",
+          "emphasis": "State-owned assets, public backlash, and fiscal repair.",
+          "placement": "Second item",
+          "evidence": "Anthony Galloway: \"The Victorians voted for change... but they've also been left with a massive debt mountain.\""
+        }
+      ]
+    },
+    {
+      "podcast": "7AM podcast",
+      "title": "The recession alarm that\u2019s about to go off",
+      "stories": [
+        {
+          "story": "Australian Economic Downturn and Recession Risks",
+          "start_time": "00:32",
+          "duration": "08:00",
+          "angle": "Rising unemployment figures and inflation pointing toward a potential economic recession in Australia.",
+          "voices": "Ruby Jones (host), economics expert (unnamed, pre-recorded interview).",
+          "tone": "Alarmed and analytical, reviewing macroeconomic indicators.",
+          "emphasis": "Interest rates, cost of living, GDP growth, and employment data.",
+          "placement": "Lead item",
+          "evidence": "Ruby Jones: \"With inflation hitting a three-year high last week after an unexpected rise of half a percent.\""
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Bill Shorten",
+      "role": "Minister for Government Services",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bill Shorten: Labor faces 'cultural challenge' in rebuilding after Victorian election loss",
+          "evidence": "Bill Shorten: \"I think for my old party... you cannot underestimate the sense of upset, sadness, [and] anger.\""
+        }
+      ]
+    },
+    {
+      "name": "Jeff Kennett",
+      "role": "former Premier of Victoria",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'No hubris' Jeff Kennett on the Coalition's Victorian election win",
+          "evidence": "Jeff Kennett: \"There is no doubt that she was the driving force, she was the public face.\""
+        }
+      ]
+    },
+    {
+      "name": "Michael Pruscino",
+      "role": "CEO, National Disability Services",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bill Shorten: Labor faces 'cultural challenge' in rebuilding after Victorian election loss",
+          "evidence": "Michael Pruscino: \"9 in 10 organisations reported that they were providing unfunded supports... with an estimated value of $153 million.\""
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "NDIS providers say they're absorbing unsustainable losses",
+          "evidence": "Michael Pruscino: \"We've seen losses increase by 70% to half a million dollars...\" (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Ellen Sandell",
+      "role": "Victorian Greens Leader",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Repealing Victorian Treat would leave 'shameful legacy' Greens Leader says",
+          "evidence": "Ellen Sandell: \"Repealing that treaty would leave a shameful legacy... hearing that more and more, you know, as time goes on.\""
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Jess Wilson, Victorian Liberal MP",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Labor takes stock of Victorian election disaster"
+        },
+        {
+          "podcast": "The Front",
+          "title": "The Jess Effect: A millennial Premier's plan for broken Victoria"
+        }
+      ]
+    },
+    {
+      "actor": "Tony Barry, Redbridge Group",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bill Shorten: Labor faces 'cultural challenge' in rebuilding after Victorian election loss"
+        }
+      ]
+    },
+    {
+      "actor": "Meriki Onus, co-chair, First Peoples Assembly of Victoria",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Labor takes stock of Victorian election disaster"
+        }
+      ]
+    },
+    {
+      "actor": "Sven Bluemmel, Victorian Electoral Commissioner",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Labor takes stock of Victorian election disaster"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "The Aftermath of the Victorian State Election",
+      "contrast": "AM focused on the structural shifts in the lower house and the minor party surge, while RN Breakfast analyzed party culture, leadership renewal, and the future of the state's treaty process.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Labor takes stock of Victorian election disaster"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bill Shorten: Labor faces 'cultural challenge' in rebuilding after Victorian election loss"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'No hubris' Jeff Kennett on the Coalition's Victorian election win"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Repealing Victorian Treat would leave 'shameful legacy' Greens Leader says"
+        },
+        {
+          "podcast": "The Front",
+          "title": "The Jess Effect: A millennial Premier's plan for broken Victoria"
+        }
+      ]
+    },
+    {
+      "theme": "NDIS Sustainability and Provider Funding",
+      "contrast": " RN Breakfast focused on the financial insolvency of disability service providers and the urgent need for structural reform.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bill Shorten: Labor faces 'cultural challenge' in rebuilding after Victorian election loss"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "NDIS providers say they're absorbing unsustainable losses"
+        }
+      ]
+    }
+  ]
+}
