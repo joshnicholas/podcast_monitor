@@ -1,0 +1,397 @@
+{
+  "run_at": "2026-11-30T21:54:23.602033+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Worst property slump in four decades",
+      "stories": [
+        {
+          "story": "Australian housing market records worst slump in four decades",
+          "start_time": "00:14",
+          "duration": "03:15",
+          "angle": "The rapid and severe downturn in national house prices due to rising interest rates and affordability pressures",
+          "voices": "Isabella Higgins (Presenter), unnamed auctioneer (Pre-recorded clip), unnamed retiree (Pre-recorded clip), Jared Durch (CoreLogic Head of Research, pre-recorded clip), Sam Babulas (Sydney auctioneer, pre-recorded clip), Nathan Manuel Smith (Perth real estate agent, pre-recorded clip), Rob Mellor (Housing Industry Association WA President, pre-recorded clip)",
+          "tone": "Alarmed and analytical, focusing on the unprecedented speed of the downturn and its impact on buyers and sellers",
+          "emphasis": "Financial stress, rising interest rates, cost of living pressures, and regional disparities in the housing market",
+          "placement": "Lead story, taking up the majority of the news bulletin",
+          "evidence": "A 40-year slump, Australian property prices post the largest downturn in decades. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'",
+      "stories": [
+        {
+          "story": "Greens support EU Free Trade Agreement",
+          "start_time": "00:00",
+          "duration": "07:22",
+          "angle": "The Greens' strategic shift to support the EU Free Trade Agreement and its implications for Australian farmers",
+          "voices": "Ruby Jones (Presenter), Sarah Hanson Young (Greens Senator for South Australia, Interview), Katie Gallagher (Minister for Finance, Interview)",
+          "tone": "Exploratory and political, examining the policy shift and its broader economic and political ramifications",
+          "emphasis": "Political compromise, trade policy, agricultural benefits, and environmental considerations",
+          "placement": "Lead interview segment",
+          "evidence": "This is a good deal for Australia and my home state in South Australia. (paraphrase)"
+        },
+        {
+          "story": "Australian property market slump and housing affordability",
+          "start_time": "00:01",
+          "duration": "06:15",
+          "angle": "The ongoing national property downturn and the challenges facing home buyers and renters",
+          "voices": "Ruby Jones (Presenter), Tim Lawless (CoreLogic Research Director, Interview), Katie Gallagher (Minister for Finance, Interview)",
+          "tone": "Concerned and analytical, focusing on economic pressures and policy responses",
+          "emphasis": "Interest rate hikes, housing supply, cost of living, and government support measures",
+          "placement": "Second segment following the trade discussion",
+          "evidence": "It's fair to say the market was already slowing down before interest rates started to rise. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "'Range of factors' impacting housing prices, Finance Minister says",
+      "stories": [
+        {
+          "story": "Federal government response to housing downturn and economic pressures",
+          "start_time": "00:00",
+          "duration": "06:50",
+          "angle": "The government's perspective on housing affordability, interest rates, and broader economic challenges",
+          "voices": "Ruby Jones (Presenter), Katie Gallagher (Minister for Finance, Interview)",
+          "tone": "Direct and probing, questioning the government's responsibility and policy effectiveness",
+          "emphasis": "Fiscal policy, inflation, housing supply, and economic management",
+          "placement": "Lead interview segment",
+          "evidence": "Our changes and the policy changes we've made in the last year is really to boost housing supply. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Smelting giant asks for billions in taxpayer dollars",
+      "stories": [
+        {
+          "story": "Resource giant Neer Star requests multi-billion dollar government subsidy",
+          "start_time": "00:00",
+          "duration": "05:30",
+          "angle": "The controversial request for significant public funds by a major resource company to maintain smelting operations",
+          "voices": "Ruby Jones (Presenter), Tom Constantine (Tasmanian Treasurer, Interview), Felix Ellis (Tasmanian Minister for Business, Industry and Resources, Interview)",
+          "tone": "Skeptical and scrutinising, focusing on the scale of the request and the justification for public subsidies",
+          "emphasis": "Corporate welfare, regional jobs, energy security, and sovereign capability",
+          "placement": "Lead business and economic item",
+          "evidence": "It's one of the largest asks of any company to any Australian government ever. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Ex-Philippine president Duterte's ICC trial begins",
+      "stories": [
+        {
+          "story": "International Criminal Court trial of former Philippine President Rodrigo Duterte begins",
+          "start_time": "00:00",
+          "duration": "04:45",
+          "angle": "The historic commencement of the ICC trial regarding extrajudicial killings during the drug war in the Philippines",
+          "voices": "Ruby Jones (Presenter), Reed Brody (War Crimes Prosecutor and member of the International Commission of Jurists, Interview)",
+          "tone": "Solemn and informative, highlighting the gravity of international justice and human rights accountability",
+          "emphasis": "Human rights abuses, international law, government accountability, and political impact in the Philippines",
+          "placement": "Lead international news item",
+          "evidence": "This is a major trial, both for the Philippines and for international justice. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "US Supreme Court to decide if assault weapon bans violate constitution",
+      "stories": [
+        {
+          "story": "US Supreme Court reviews constitutionality of assault weapon bans",
+          "start_time": "00:00",
+          "duration": "05:15",
+          "angle": "The legal and political implications of the US Supreme Court taking up a case on assault weapons",
+          "voices": "Ruby Jones (Presenter), Adam Liptak (New York Times Chief Legal Affairs Correspondent, Interview)",
+          "tone": "Analytical and detached, examining constitutional law and judicial philosophy",
+          "emphasis": "Second Amendment rights, public safety, judicial precedent, and political polarization",
+          "placement": "Second international news item",
+          "evidence": "The court is being asked whether state laws that ban assault rifles are consistent with the Second Amendment. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "SMH Morning edition",
+      "title": "Spain ousts its leader, and is set to usher in the far-right to help govern",
+      "stories": [
+        {
+          "story": "Political shift in Spain following general election",
+          "start_time": "00:30",
+          "duration": "06:10",
+          "angle": "The removal of Prime Minister Pedro Sanchez and the rise of right-wing and far-right political forces",
+          "voices": "Samantha Selinger-Morris (Presenter), David Crow (Europe Correspondent, Interview)",
+          "tone": "Observational and political, assessing the implications for European politics",
+          "emphasis": "Electoral shifts, coalition dynamics, rise of the far-right, and policy changes",
+          "placement": "Lead international story",
+          "evidence": "Spain has voted out its Prime Minister, Pedro Sanchez, in a significant political shift. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "1500 rally over schoolies bashing + Did we learn enough from Black Summer?",
+      "stories": [
+        {
+          "story": "Community rally following violent incident at Schoolies",
+          "start_time": "01:00",
+          "duration": "05:30",
+          "angle": "The community response and safety concerns following a violent altercation during end-of-school celebrations",
+          "voices": "Claire Harvey (Presenter), local reporter (Interview, unconfirmed)",
+          "tone": "Concerned and serious, focusing on youth safety and community outrage",
+          "emphasis": "Law and order, youth violence, community safety, and police response",
+          "placement": "Lead domestic story",
+          "evidence": "Over 1,500 people gathered to protest the violence witnessed during Schoolies celebrations. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "7AM podcast",
+      "title": "Is this a turning point for the Greens?",
+      "stories": [
+        {
+          "story": "Greens party political momentum and strategic shifts",
+          "start_time": "00:30",
+          "duration": "12:15",
+          "angle": "Evaluating whether the Greens are establishing a permanent presence as a major political force in Australia",
+          "voices": "Ruby Jones (Presenter), Rachel Withers (Political Commentator, Interview)",
+          "tone": "Analytical and evaluative, exploring electoral trends and coalition politics",
+          "emphasis": "Electoral strategy, voter demographics, policy influence, and future political prospects",
+          "placement": "Lead political feature",
+          "evidence": "The Greens may now, for the first time in history, form opposition or hold significant balance of power. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Will the housing crash lower rents?",
+      "stories": [
+        {
+          "story": "Impact of housing price downturn on rental markets",
+          "start_time": "00:20",
+          "duration": "06:40",
+          "angle": "Analyzing whether falling property prices will alleviate rental stress and housing affordability",
+          "voices": "Emma Gillespie (Presenter), Billy Fitzsimons (Presenter), Tim Lawless (CoreLogic Research Director, Interview)",
+          "tone": "Informative and conversational, addressing listener concerns about the property market",
+          "emphasis": "Rental availability, investor behavior, housing supply, and affordability metrics",
+          "placement": "Lead economic story",
+          "evidence": "Australian property values have recorded their biggest downturn in at least forty years. (paraphrase)"
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Sarah Hanson Young",
+      "role": "Greens Senator for South Australia",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'",
+          "evidence": "This is a good deal for Australia. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Katie Gallagher",
+      "role": "Minister for Finance",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'",
+          "evidence": "Our changes and the policy changes we've made... (paraphrase)"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Range of factors' impacting housing prices, Finance Minister says",
+          "evidence": "We are seeing some subtle affordability improvements. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Tim Lawless",
+      "role": "Research Director, CoreLogic",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'",
+          "evidence": "It's fair to say the market was already slowing down. (paraphrase)"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Will the housing crash lower rents?",
+          "evidence": "Australian property values have recorded their biggest downturn. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Tom Constantine",
+      "role": "Treasurer, Tasmania",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Smelting giant asks for billions in taxpayer dollars",
+          "evidence": "We put a lot of money on the table because... (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Felix Ellis",
+      "role": "Minister for Business, Industry and Resources, Tasmania",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Smelting giant asks for billions in taxpayer dollars",
+          "evidence": "It's an important sovereign capability here in Tasmania. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Reed Brody",
+      "role": "War Crimes Prosecutor and member of the International Commission of Jurists",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Ex-Philippine president Duterte's ICC trial begins",
+          "evidence": "This is a major trial for international justice. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Adam Liptak",
+      "role": "Chief Legal Affairs Correspondent, New York Times",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "US Supreme Court to decide if assault weapon bans violate constitution",
+          "evidence": "The court is being asked whether state laws ban assault rifles. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "David Crow",
+      "role": "Europe Correspondent",
+      "episodes": [
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Spain ousts its leader, and is set to usher in the far-right to help govern",
+          "evidence": "Spain has voted out its Prime Minister. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Rachel Withers",
+      "role": "Political Commentator",
+      "episodes": [
+        {
+          "podcast": "7AM podcast",
+          "title": "Is this a turning point for the Greens?",
+          "evidence": "The Greens may now form opposition. (paraphrase)"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "CoreLogic",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Worst property slump in four decades"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Will the housing crash lower rents?"
+        }
+      ]
+    },
+    {
+      "actor": "Reserve Bank of Australia",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Range of factors' impacting housing prices, Finance Minister says"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Greg Jericho on if the Reserve Bank is pushing Australia towards recession"
+        }
+      ]
+    },
+    {
+      "actor": "The Greens",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'"
+        },
+        {
+          "podcast": "7AM podcast",
+          "title": "Is this a turning point for the Greens?"
+        }
+      ]
+    },
+    {
+      "actor": "Federal Government",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Range of factors' impacting housing prices, Finance Minister says"
+        },
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Spain ousts its leader, and is set to usher in the far-right to help govern"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Housing market downturn and affordability",
+      "contrast": "ABC AM and Daily Aus focused on the statistical drop in property values, while RN Breakfast explored broader economic and policy responses.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Worst property slump in four decades"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Range of factors' impacting housing prices, Finance Minister says"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Will the housing crash lower rents?"
+        }
+      ]
+    },
+    {
+      "theme": "Political shifts and party positioning",
+      "contrast": "7AM examined the strategic rise of the Greens, while SMH Morning Edition covered the ousting of Spain's leader and the rise of the far-right.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Sarah Hanson Young: EU free trade agreement 'good for farmers'"
+        },
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Spain ousts its leader, and is set to usher in the far-right to help govern"
+        },
+        {
+          "podcast": "7AM podcast",
+          "title": "Is this a turning point for the Greens?"
+        }
+      ]
+    }
+  ]
+}
