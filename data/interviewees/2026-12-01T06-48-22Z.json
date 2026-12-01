@@ -1,0 +1,47 @@
+[
+  {
+    "run_at": "2026-12-01T06:48:22.284759+00:00",
+    "name": "Ellen Sandell",
+    "role": "Victorian Greens leader",
+    "podcast": "Full Story",
+    "episode_title": "Victorian Greens leader Ellen Sandell on the \u2018very big fight\u2019 to come",
+    "episode_link": "",
+    "audio_url": "https://flex.acast.com/audio.guim.co.uk/2026/12/01-14324-FS_ELLEN_SANDELL.mp3"
+  },
+  {
+    "run_at": "2026-12-01T06:48:22.284759+00:00",
+    "name": "Jessica Brown",
+    "role": "founder and CEO, Warrior Woman Foundation",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Changing Australia: Jessica Brown and creating warrior women",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/changing-oz-jessica-brown-creating-warrior-women-/107444380",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/rc.mp3"
+  },
+  {
+    "run_at": "2026-12-01T06:48:22.284759+00:00",
+    "name": "Javier Carbajal",
+    "role": "policy analyst, European Policy Centre",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Spain's right-wing parties head for power after pivotal election",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/spain-election/107444702",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/mc.mp3"
+  },
+  {
+    "run_at": "2026-12-01T06:48:22.284759+00:00",
+    "name": "Tim Lawless",
+    "role": "research director, CoreLogic",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Breakfast Wrap: How far have house prices actually dropped?",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336076",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/q3.mp3"
+  },
+  {
+    "run_at": "2026-12-01T06:48:22.284759+00:00",
+    "name": "Katy Gallagher",
+    "role": "Minister for Finance, Women, Public Service and Government Services",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Breakfast Wrap: How far have house prices actually dropped?",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336076",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/q3.mp3"
+  }
+]

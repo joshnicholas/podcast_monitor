@@ -1,0 +1,437 @@
+{
+  "run_at": "2026-12-01T06:48:22.284759+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: How far have house prices actually dropped?",
+      "stories": [
+        {
+          "story": "Property price drop",
+          "start_time": "01:52",
+          "duration": "02:51",
+          "angle": "Investigating the scale and drivers of the recent sharp drop in Australian house prices.",
+          "voices": "Tim Lawless, research director, CoreLogic (pre-recorded, unchallenged)",
+          "tone": "Explanatory and concerned, focusing on affordability and market shifts.",
+          "emphasis": "Market statistics, capital city declines, and affordability improvements.",
+          "placement": "Lead item, extensive discussion.",
+          "evidence": "It's a pretty big number. In fact, we've been releasing our HVI since the mid-1980s."
+        },
+        {
+          "story": "Housing affordability and policy",
+          "start_time": "04:43",
+          "duration": "05:30",
+          "angle": "Examining whether government policy changes are helping first-home buyers or if high interest rates are the main barrier.",
+          "voices": "Katy Gallagher, Minister for Finance, Women, Public Service and Government Services (pre-recorded, challenged); Sally Sara, presenter (live)",
+          "tone": "Adversarial and probing, questioning government effectiveness amidst falling property values and cost-of-living pressures.",
+          "emphasis": "Policy impact, first-home buyer entry, and tax changes.",
+          "placement": "Second item, substantial airtime.",
+          "evidence": "We're seeing the largest decline in home values in four decades in the totality data."
+        },
+        {
+          "story": "Victorian political leadership change",
+          "start_time": "01:14",
+          "duration": "00:30",
+          "angle": "Reporting on the leadership shift in One Nation Victoria following a strong state election performance.",
+          "voices": "Unattributed reporter (pre-recorded)",
+          "tone": "Informative and neutral.",
+          "emphasis": "Political shifts and electoral performance.",
+          "placement": "Brief segment.",
+          "evidence": "This is a seismic shift in Victorian politics."
+        },
+        {
+          "story": "Rodrigo Duterte international charges",
+          "start_time": "01:34",
+          "duration": "00:30",
+          "angle": "Former Philippine President Rodrigo Duterte facing charges in the International Criminal Court.",
+          "voices": "Unattributed reporter (pre-recorded)",
+          "tone": "Serious and objective.",
+          "emphasis": "International justice and legal accountability.",
+          "placement": "Brief segment.",
+          "evidence": "Former Philippines President Rodrigo Duterte faces charges in the International Criminal Court."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Changing Australia: Jessica Brown and creating warrior women",
+      "stories": [
+        {
+          "story": "Empowering disadvantaged young women",
+          "start_time": "00:00",
+          "duration": "08:00",
+          "angle": "How former music teacher Jessica Brown founded the Warrior Woman Foundation to support disadvantaged young women.",
+          "voices": "Jessica Brown, founder and CEO, Warrior Woman Foundation (live interview, unchallenged); Sally Sara, presenter (live)",
+          "tone": "Inspirational, warm, and supportive, focusing on personal growth and mentorship.",
+          "emphasis": "Human impact, educational support, and mentoring programs.",
+          "placement": "Lead feature interview.",
+          "evidence": "We've got two parallels of my teaching career. I worked with extraordinarily talented young people."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Spain's right-wing parties head for power after pivotal election",
+      "stories": [
+        {
+          "story": "Spanish general election aftermath",
+          "start_time": "00:01",
+          "duration": "06:49",
+          "angle": "Analyzing the political deadlock and potential right-wing coalition following Spain's pivotal general election.",
+          "voices": "Javier Carbajal, policy analyst, European Policy Centre (live interview, unchallenged); Sally Sara, presenter (live)",
+          "tone": "Analytical and explanatory, exploring the rise of conservative and far-right parties.",
+          "emphasis": "Political polarization, voter turnout, and coalition dynamics.",
+          "placement": "Lead item.",
+          "evidence": "8 years is what normally a prime minister in Spain lasts."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Dezi Freeman \u2018accomplices\u2019 arrested in police swoop",
+      "stories": [
+        {
+          "story": "Dezi Freeman associate arrests",
+          "start_time": "00:08",
+          "duration": "03:30",
+          "angle": "Police arrest eight people across multiple states for allegedly helping fugitive Dezi Freeman evade capture.",
+          "voices": "Claire Harvey, presenter (live)",
+          "tone": "Serious, crime-focused, and fast-paced.",
+          "emphasis": "Police operations, alleged accomplices, and sovereign citizen ideology.",
+          "placement": "Lead story.",
+          "evidence": "Police have arrested eight people in three states for allegedly helping cop killer and so-called sovereign citizen Dezi Freeman hide out."
+        },
+        {
+          "story": "Holocaust memorial music tribute",
+          "start_time": "01:37",
+          "duration": "00:45",
+          "angle": "Upcoming national anthem performance commemorating the Bondi Beach massacre.",
+          "voices": "Claire Harvey, presenter (live)",
+          "tone": "Somber and respectful.",
+          "emphasis": "Community remembrance and memorial events.",
+          "placement": "Secondary news item.",
+          "evidence": "John Williamson will sing Waltzing Matilda, Shannon Noll will perform the national anthem."
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "Victorian Greens leader Ellen Sandell on the \u2018very big fight\u2019 to come",
+      "stories": [
+        {
+          "story": "Victorian Greens electoral breakthrough",
+          "start_time": "00:06",
+          "duration": "25:00",
+          "angle": "Interview with Victorian Greens leader Ellen Sandell on becoming the state's first major opposition force after an unprecedented election result.",
+          "voices": "Ellen Sandell, Victorian Greens leader (live interview, challenged); Nour Haydar, presenter (live)",
+          "tone": "In-depth, political, and rigorous, addressing policy conflicts and future opposition strategy.",
+          "emphasis": "Political strategy, housing supply, privatization, and future parliamentary clashes.",
+          "placement": "Exclusive feature interview covering the entire episode.",
+          "evidence": "We have not only recorded the highest Greens vote in the history of the Greens."
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "Is Spain\u2019s swing to the right a warning for Europe?",
+      "stories": [
+        {
+          "story": "Spain's conservative election shift",
+          "start_time": "00:06",
+          "duration": "25:00",
+          "angle": "Examining what Spain's inconclusive election results and the rightward shift mean for European politics.",
+          "voices": "Rachael Carbonell, presenter (live); Unattributed cross-country correspondents (pre-recorded clips)",
+          "tone": "Analytical, international-focused, and cautionary.",
+          "emphasis": "Electoral outcomes, right-wing populism, and broader European trends.",
+          "placement": "Lead feature episode.",
+          "evidence": "Spain's election results have sent shockwaves across Europe."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "Is Labor\u2019s earthquake coming for Canberra?",
+      "stories": [
+        {
+          "story": "Federal implications of Victorian election results",
+          "start_time": "00:38",
+          "duration": "25:00",
+          "angle": "Analyzing whether the Victorian Labor government's challenges and the rise of the Greens signal a broader federal political shift.",
+          "voices": "Patricia Karvelas, presenter (live); Raf Epstein, presenter (live)",
+          "tone": "Conversational, political, and analytical.",
+          "emphasis": "Electoral trends, housing policy, economic management, and federal-state political dynamics.",
+          "placement": "Lead discussion across the episode.",
+          "evidence": "The Prime Minister has tried to distance his government from Victorian Labor's disastrous selection result."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: Greens to be Vic Opposition",
+      "stories": [
+        {
+          "story": "Victorian Greens become official opposition",
+          "start_time": "00:18",
+          "duration": "01:10",
+          "angle": "Brief update on the Victorian Greens securing lower house seats and positioning as the state's official opposition.",
+          "voices": "Lucy Tasseul, presenter (live); Emma Gillespie, presenter (live)",
+          "tone": "Informative and concise news briefing.",
+          "emphasis": "Electoral tallies and parliamentary standing.",
+          "placement": "Lead headline.",
+          "evidence": "The Victorian Greens are likely to become the state's official opposition."
+        },
+        {
+          "story": "Dezi Freeman arrests",
+          "start_time": "00:19",
+          "duration": "00:45",
+          "angle": "Update on police arrests of alleged accomplices helping fugitive Dezi Freeman.",
+          "voices": "Lucy Tasseul, presenter (live)",
+          "tone": "Direct and factual news reporting.",
+          "emphasis": "Law enforcement actions and criminal charges.",
+          "placement": "Secondary news headline.",
+          "evidence": "Police have arrested eight people they allege were instrumental in helping Dezi Freeman escape."
+        },
+        {
+          "story": "Rodrigo Duterte ICC charges",
+          "start_time": "02:05",
+          "duration": "00:40",
+          "angle": "Former Philippine President Rodrigo Duterte facing international criminal charges.",
+          "voices": "Lucy Tasseul, presenter (live)",
+          "tone": "Informative and objective.",
+          "emphasis": "International law and human rights.",
+          "placement": "Brief news segment.",
+          "evidence": "Former president Rodrigo Duterte has pleaded not guilty to three counts of crimes against humanity."
+        },
+        {
+          "story": "Dog-friendly university PhD recipient",
+          "start_time": "02:56",
+          "duration": "01:30",
+          "angle": "Human interest story on a UK university awarding a PhD to an assistance dog alongside its owner.",
+          "voices": "Lucy Tasseul, presenter (live); Emma Gillespie, presenter (live)",
+          "tone": "Lighthearted and positive.",
+          "emphasis": "Human interest and academic achievement.",
+          "placement": "Concluding segment.",
+          "evidence": "A university in the UK has awarded an assistance dog a quote dogtorate degree."
+        }
+      ]
+    },
+    {
+      "podcast": "The Quickly",
+      "title": "Tuesday News Update | Dezi Freeman Arrests & Home Prices Plunge",
+      "stories": [
+        {
+          "story": "Dezi Freeman accomplice arrests",
+          "start_time": "01:06",
+          "duration": "01:15",
+          "angle": "Reporting on the nationwide police operation arresting individuals aiding fugitive Dezi Freeman.",
+          "voices": "Charlotte Mortlock, presenter (live)",
+          "tone": "Concise, news-driven, and serious.",
+          "emphasis": "Police raids and alleged harboring of fugitives.",
+          "placement": "Lead update.",
+          "evidence": "New South Wales police are investigating the possible murder-suicide of a mother and her two young children."
+        },
+        {
+          "story": "Australian home prices plummet",
+          "start_time": "02:05",
+          "duration": "01:00",
+          "angle": "Analysis of the sharpest decline in median dwelling prices across Australian capitals in decades.",
+          "voices": "Charlotte Mortlock, presenter (live)",
+          "tone": "Informative and financial-focused.",
+          "emphasis": "Property market downturn, interest rates, and housing affordability.",
+          "placement": "Secondary update.",
+          "evidence": "Australia's median dwelling price has plunged by $81,000 since the market peaked in March."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Ellen Sandell",
+      "role": "Victorian Greens leader",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Victorian Greens leader Ellen Sandell on the \u2018very big fight\u2019 to come",
+          "evidence": "We have not only recorded the highest Greens vote in the history of the Greens."
+        }
+      ]
+    },
+    {
+      "name": "Jessica Brown",
+      "role": "founder and CEO, Warrior Woman Foundation",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Jessica Brown and creating warrior women",
+          "evidence": "We've got two parallels of my teaching career. I worked with extraordinarily talented young people."
+        }
+      ]
+    },
+    {
+      "name": "Javier Carbajal",
+      "role": "policy analyst, European Policy Centre",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Spain's right-wing parties head for power after pivotal election",
+          "evidence": "8 years is what normally a prime minister in Spain lasts."
+        }
+      ]
+    },
+    {
+      "name": "Tim Lawless",
+      "role": "research director, CoreLogic",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: How far have house prices actually dropped?",
+          "evidence": "It's a pretty big number. In fact, we've been releasing our HVI since the mid-1980s."
+        }
+      ]
+    },
+    {
+      "name": "Katy Gallagher",
+      "role": "Minister for Finance, Women, Public Service and Government Services",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: How far have house prices actually dropped?",
+          "evidence": "We're seeing the largest decline in home values in four decades in the totality data."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Dezi Freeman, fugitive (inferred)",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Dezi Freeman \u2018accomplices\u2019 arrested in police swoop"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Greens to be Vic Opposition"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Tuesday News Update | Dezi Freeman Arrests & Home Prices Plunge"
+        }
+      ]
+    },
+    {
+      "actor": "Rodrigo Duterte, former President of the Philippines",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: How far have house prices actually dropped?"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Greens to be Vic Opposition"
+        }
+      ]
+    },
+    {
+      "actor": "Anthony Albanese, Prime Minister",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Is Labor\u2019s earthquake coming for Canberra?"
+        }
+      ]
+    },
+    {
+      "actor": "Pedro S\u00e1nchez, Prime Minister of Spain",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Spain's right-wing parties head for power after pivotal election"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Is Spain\u2019s swing to the right a warning for Europe?"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Housing market downturn and affordability",
+      "contrast": "RN Breakfast focused on structural declines and expert analysis, while The Quickly emphasized immediate financial impacts on household wealth.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: How far have house prices actually dropped?"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Tuesday News Update | Dezi Freeman Arrests & Home Prices Plunge"
+        }
+      ]
+    },
+    {
+      "theme": "Spanish general election and rise of the right",
+      "contrast": "RN Breakfast provided detailed policy analysis, while Full Story explored broader European implications and warnings.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Spain's right-wing parties head for power after pivotal election"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Is Spain\u2019s swing to the right a warning for Europe?"
+        }
+      ]
+    },
+    {
+      "theme": "Dezi Freeman accomplice arrests and police manhunt",
+      "contrast": "The Front offered a comprehensive crime narrative, whereas Daily Aus and The Quickly provided concise news headlines.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Dezi Freeman \u2018accomplices\u2019 arrested in police swoop"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Greens to be Vic Opposition"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Tuesday News Update | Dezi Freeman Arrests & Home Prices Plunge"
+        }
+      ]
+    },
+    {
+      "theme": "Victorian political shift and Greens ascendancy",
+      "contrast": "Full Story featured an extended interview with Ellen Sandell detailing parliamentary strategy, while ABC Politics Now debated the federal fallout for the Labor Party.",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Victorian Greens leader Ellen Sandell on the \u2018very big fight\u2019 to come"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Is Labor\u2019s earthquake coming for Canberra?"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Greens to be Vic Opposition"
+        }
+      ]
+    },
+    {
+      "theme": "Rodrigo Duterte international charges",
+      "contrast": "RN Breakfast covered it as a brief international update, while Daily Aus included it as part of a general news roundup.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: How far have house prices actually dropped?"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Greens to be Vic Opposition"
+        }
+      ]
+    }
+  ]
+}
