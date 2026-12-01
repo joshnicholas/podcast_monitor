@@ -1,0 +1,301 @@
+{
+  "run_at": "2026-12-01T21:54:16.645103+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Jensen Huang testifies before Congress",
+      "stories": [
+        {
+          "story": "Jensen Huang testifies before Congress",
+          "start_time": "00:07",
+          "duration": "02:44",
+          "angle": "Jensen Huang testifies before Congress",
+          "voices": "Barbara Miller, reporter (live); Jensen Huang, CEO of Nvidia (pre-recorded, clip)",
+          "tone": "Neutral, informative",
+          "emphasis": "Process and conflict",
+          "placement": "Lead item",
+          "evidence": "For the first time, the CEO of Nvidia has conceded he had affairs with several women including an alleged Chinese spy."
+        },
+        {
+          "story": "Sir Michael Caine passes away",
+          "start_time": "02:51",
+          "duration": "03:53",
+          "angle": "Sir Michael Caine passes away",
+          "voices": "Lauren Day, correspondent (live); Donald Trump, US President (pre-recorded, clip); Sir Michael Caine (archive clip)",
+          "tone": "Tribute, celebratory",
+          "emphasis": "Human impact",
+          "placement": "Second item",
+          "evidence": "He rose from poverty, breaking class barriers and never losing his Cockney accent, to become one of the most prolific and versatile actors of his generation."
+        },
+        {
+          "story": "Sydney school outperforms private schools",
+          "start_time": "07:18",
+          "duration": "03:07",
+          "angle": "Sydney school outperforms private schools",
+          "voices": "Connor Duffy, national education reporter (live); Belinda Cook, Principal of Campsie Public School (pre-recorded, clip); Sonya Fiel, assistant principal at Campsie Public School (pre-recorded, clip)",
+          "tone": "Explanatory, positive",
+          "emphasis": "Human impact",
+          "placement": "Third item",
+          "evidence": "At Campsie Public School in Sydney's west, the teachers' work doesn't end in the classroom."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Changing Australia: Juliette Wright is rewriting how we donate in times of crisis",
+      "stories": [
+        {
+          "story": "Changing Australia: Juliette Wright is rewriting how we donate in times of crisis",
+          "start_time": "00:01",
+          "duration": "02:16",
+          "angle": "Changing Australia: Juliette Wright is rewriting how we donate in times of crisis",
+          "voices": "Juliet Wright, founder and director of GIVIT (live, sustained interview)",
+          "tone": "Inspirational, explanatory",
+          "emphasis": "Human impact",
+          "placement": "Lead item",
+          "evidence": "Within three weeks, more than 33,000 urgently needed items were dispatched to people who needed them."
+        },
+        {
+          "story": "Property prices fall as construction costs continue to rise",
+          "start_time": "02:16",
+          "duration": "02:30",
+          "angle": "Property prices fall as construction costs continue to rise",
+          "voices": "Dr Linder Bryant, property economics lecturer at Queensland University of Technology (live, sustained interview)",
+          "tone": "Explanatory",
+          "emphasis": "Cost and numbers",
+          "placement": "Second item",
+          "evidence": "House prices are certainly taking a hit this year."
+        },
+        {
+          "story": "Darren Chester says farmers 'copping lectures from Canberra' on EU free trade agreement",
+          "start_time": "04:46",
+          "duration": "05:14",
+          "angle": "Darren Chester says farmers 'copping lectures from Canberra' on EU free trade agreement",
+          "voices": "Darren Chester, Nationals MP (live, sustained interview)",
+          "tone": "Adversarial, critical",
+          "emphasis": "Conflict and blame",
+          "placement": "Third item",
+          "evidence": "Australian farmers are copping lectures from Canberra on the EU free trade agreement."
+        },
+        {
+          "story": "Attorney General says govt supportive of existing definition of terrorism",
+          "start_time": "10:00",
+          "duration": "03:15",
+          "angle": "Attorney General says govt supportive of existing definition of terrorism",
+          "voices": "Jake Blight, independent national security monitor (live, sustained interview); Michelle Rowland, Federal Attorney General (live, sustained interview)",
+          "tone": "Explanatory",
+          "emphasis": "Process and conflict",
+          "placement": "Fourth item",
+          "evidence": "The current definition of terrorism requires proving a motivation to quote 'advance a political, religious, or ideological cause'."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "The #MeToo women who won\u2019t let Christian Porter go",
+      "stories": [
+        {
+          "story": "The #MeToo women who won\u2019t let Christian Porter go",
+          "start_time": "00:00",
+          "duration": "19:00",
+          "angle": "The #MeToo women who won\u2019t let Christian Porter go",
+          "voices": "Claire Harvey, host (live); unnamed interviewees and commentators (archive clips)",
+          "tone": "Critical, investigative",
+          "emphasis": "Human impact and conflict",
+          "placement": "Lead item",
+          "evidence": "Christian Porter was the movement's most prominent scalp."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Bad pay and worse conditions: the allegations against a cruise line",
+      "stories": [
+        {
+          "story": "Bad pay and worse conditions: the allegations against a cruise line",
+          "start_time": "00:00",
+          "duration": "10:00",
+          "angle": "Bad pay and worse conditions: the allegations against a cruise line",
+          "voices": "Elliott Laurie, host (live); Lucy Tassel, host (live); unnamed cruise ship worker (pre-recorded, clip)",
+          "tone": "Investigative, concerned",
+          "emphasis": "Human impact and cost",
+          "placement": "Lead item",
+          "evidence": "Workers on those ships are being paid as little as $2.50 an hour according to the Maritime Union of Australia."
+        }
+      ]
+    },
+    {
+      "podcast": "SMH Morning edition",
+      "title": "Why Beau Lamarre-Condon\u2019s celebrity obsession was his most telling characteristic",
+      "stories": [
+        {
+          "story": "Why Beau Lamarre-Condon\u2019s celebrity obsession was his most telling characteristic",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Why Beau Lamarre-Condon\u2019s celebrity obsession was his most telling characteristic",
+          "voices": "Samantha Selinger-Morris, senior journalist (live); unnamed experts and commentators (archive clips)",
+          "tone": "Investigative, analytical",
+          "emphasis": "Human impact and conflict",
+          "placement": "Lead item",
+          "evidence": "Beau Lamarre-Condon's obsession with celebrity was his most telling characteristic."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Juliette Wright",
+      "role": "founder and director of GIVIT",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Juliette Wright is rewriting how we donate in times of crisis",
+          "evidence": "Within three weeks, more than 33,000 urgently needed items were dispatched to people who needed them."
+        }
+      ]
+    },
+    {
+      "name": "Dr Linder Bryant",
+      "role": "property economics lecturer at Queensland University of Technology",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Property prices fall as construction costs continue to rise",
+          "evidence": "House prices are certainly taking a hit this year."
+        }
+      ]
+    },
+    {
+      "name": "Darren Chester",
+      "role": "Nationals MP",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Darren Chester says farmers 'copping lectures from Canberra' on EU free trade agreement",
+          "evidence": "Australian farmers are copping lectures from Canberra on the EU free trade agreement."
+        }
+      ]
+    },
+    {
+      "name": "Jake Blight",
+      "role": "independent national security monitor",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Attorney General says govt supportive of existing definition of terrorism",
+          "evidence": "The current definition of terrorism requires proving a motivation to quote 'advance a political, religious, or ideological cause'."
+        }
+      ]
+    },
+    {
+      "name": "Michelle Rowland",
+      "role": "Federal Attorney General",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Attorney General says govt supportive of existing definition of terrorism",
+          "evidence": "We have made a submission to review and support the existing definition."
+        }
+      ]
+    },
+    {
+      "name": "Belinda Cook",
+      "role": "Principal of Campsie Public School",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang testifies before Congress",
+          "evidence": "Our teachers work hard to ensure every student succeeds."
+        }
+      ]
+    },
+    {
+      "name": "Sonya Fiel",
+      "role": "assistant principal at Campsie Public School",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang testifies before Congress",
+          "evidence": "We provide targeted support for students who need it most."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Jensen Huang",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang testifies before Congress"
+        }
+      ]
+    },
+    {
+      "actor": "Sir Michael Caine",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang testifies before Congress"
+        }
+      ]
+    },
+    {
+      "actor": "Donald Trump",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang testifies before Congress"
+        }
+      ]
+    },
+    {
+      "actor": "Christian Porter",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "The #MeToo women who won\u2019t let Christian Porter go"
+        }
+      ]
+    },
+    {
+      "actor": "Beau Lamarre-Condon",
+      "episodes": [
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Why Beau Lamarre-Condon\u2019s celebrity obsession was his most telling characteristic"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Education and School Performance",
+      "contrast": "ABC AM focused on the success of a public school in Sydney's west, while Daily Aus covered broader economic issues.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang testifies before Congress"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Bad pay and worse conditions: the allegations against a cruise line"
+        }
+      ]
+    },
+    {
+      "theme": "Legal and Political Scandals",
+      "contrast": "The Front and SMH Morning edition explored high-profile political and celebrity scandals and accountability.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "The #MeToo women who won\u2019t let Christian Porter go"
+        },
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Why Beau Lamarre-Condon\u2019s celebrity obsession was his most telling characteristic"
+        }
+      ]
+    }
+  ]
+}

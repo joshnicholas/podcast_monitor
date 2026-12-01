@@ -1,0 +1,65 @@
+[
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Juliette Wright",
+    "role": "founder and director of GIVIT",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Changing Australia: Juliette Wright is rewriting how we donate in times of crisis",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/changing-oz-juliette-wright-rewriting-how-we-donate-in-crisis-/107448976",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/mk.mp3"
+  },
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Dr Linder Bryant",
+    "role": "property economics lecturer at Queensland University of Technology",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Property prices fall as construction costs continue to rise",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/construction-costs-property-housing-lyndall-bryant/107448072",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/mg.mp3"
+  },
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Darren Chester",
+    "role": "Nationals MP",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Darren Chester says farmers 'copping lectures from Canberra' on EU free trade agreement",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-darren-chester-eu-fta/107449232",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/m6.mp3"
+  },
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Jake Blight",
+    "role": "independent national security monitor",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Attorney General says govt supportive of existing definition of terrorism",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-michelle-rowland/107447496",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/la.mp3"
+  },
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Michelle Rowland",
+    "role": "Federal Attorney General",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Attorney General says govt supportive of existing definition of terrorism",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-michelle-rowland/107447496",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/la.mp3"
+  },
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Belinda Cook",
+    "role": "Principal of Campsie Public School",
+    "podcast": "ABC AM",
+    "episode_title": "Jensen Huang testifies before Congress",
+    "episode_link": "https://www.abc.net.au/listen/programs/am/jensen-huang-testifies-before-congress/107336088",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/kn.mp3"
+  },
+  {
+    "run_at": "2026-12-01T21:54:16.645103+00:00",
+    "name": "Sonya Fiel",
+    "role": "assistant principal at Campsie Public School",
+    "podcast": "ABC AM",
+    "episode_title": "Jensen Huang testifies before Congress",
+    "episode_link": "https://www.abc.net.au/listen/programs/am/jensen-huang-testifies-before-congress/107336088",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/kn.mp3"
+  }
+]
