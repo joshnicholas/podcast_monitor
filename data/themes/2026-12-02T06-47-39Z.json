@@ -1,0 +1,47 @@
+[
+  {
+    "run_at": "2026-12-02T06:47:39.237299+00:00",
+    "theme": "Economic pressures and housing affordability",
+    "contrast": "ABC Radio National Breakfast focused on the technical monetary policy impacts of interest rates, while ABC Politics Now examined the direct political fallout for the federal government.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Breakfast Wrap: Defining terrorism",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336068",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/qn.mp3"
+  },
+  {
+    "run_at": "2026-12-02T06:47:39.237299+00:00",
+    "theme": "Economic pressures and housing affordability",
+    "contrast": "ABC Radio National Breakfast focused on the technical monetary policy impacts of interest rates, while ABC Politics Now examined the direct political fallout for the federal government.",
+    "podcast": "ABC Politics Now",
+    "episode_title": "Economic blues and housing headaches",
+    "episode_link": "https://www.abc.net.au/listen/programs/politics-now/economic-blues-and-housing-headaches/107451586",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/2u.mp3"
+  },
+  {
+    "run_at": "2026-12-02T06:47:39.237299+00:00",
+    "theme": "National security and legal definitions",
+    "contrast": "Explored how modern extremist ideologies challenge existing legal frameworks.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Breakfast Wrap: Defining terrorism",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107336068",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/qn.mp3"
+  },
+  {
+    "run_at": "2026-12-02T06:47:39.237299+00:00",
+    "theme": "Geopolitical and military updates",
+    "contrast": "Covered foreign military and space developments.",
+    "podcast": "Daily Aus",
+    "episode_title": "Headlines: Chinese space weapon tests",
+    "episode_link": "",
+    "audio_url": "https://traffic.megaphone.fm/DAH2754564026.mp3"
+  },
+  {
+    "run_at": "2026-12-02T06:47:39.237299+00:00",
+    "theme": "Government transparency and political eccentricities",
+    "contrast": "Explored the intersection of political strategy and unconventional declassifications.",
+    "podcast": "Full Story",
+    "episode_title": "Why Trump is releaseing classified files about Bigfoot- podcast",
+    "episode_link": "",
+    "audio_url": "https://flex.acast.com/audio.guim.co.uk/2026/12/02-17939-da_bigfoot_20261202_ds.mp3"
+  }
+]

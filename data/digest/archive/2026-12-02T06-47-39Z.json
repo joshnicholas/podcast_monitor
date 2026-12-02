@@ -1,0 +1,205 @@
+{
+  "run_at": "2026-12-02T06:47:39.237299+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: Defining terrorism",
+      "stories": [
+        {
+          "story": "Defining terrorism laws in Australia",
+          "start_time": "00:44",
+          "duration": "03:34",
+          "angle": "Whether Australia's definition of terrorism needs to be changed to better address emerging ideologies and remove religion from the test.",
+          "voices": "Lexi Liduim Dunstan (host, pre-recorded), Jake Blight (author/expert, pre-recorded), Sally Sara (host, live-to-air), Michelle Rowland (Communications Minister, pre-recorded clip)",
+          "tone": "Explanatory and analytical; the host probes the rationale behind changing legal definitions and the challenges of prosecuting modern threats.",
+          "emphasis": "Process, legal definitions, ideological shift, and the balance between security and civil liberties.",
+          "placement": "Lead item, occupying the first major segment of the program.",
+          "evidence": "The current definition of terrorism has worked pretty well for prosecuting those ISIS-type terrorists. Where it's falling down is these emerging ideologies."
+        },
+        {
+          "story": "Housing market downturn and interest rates",
+          "start_time": "01:18",
+          "duration": "03:19",
+          "angle": "How rising interest rates impact the Australian housing market and the broader economic outlook.",
+          "voices": "Lexi Liduim Dunstan (host, pre-recorded), Sally Sara (host, live-to-air), Michelle Bullock (Reserve Bank Governor, pre-recorded clip), Carrington Clark (economics correspondent, live-to-air)",
+          "tone": "Cautionary and analytical, assessing risks to the housing market and broader economy.",
+          "emphasis": "Economic impact, interest rates, housing affordability, and inflation.",
+          "placement": "Second major segment, following the opening wrap.",
+          "evidence": "If it does have a much bigger impact and that has an impact on the real economy, then that is something that we'll have to be alert to."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "Economic blues and housing headaches",
+      "stories": [
+        {
+          "story": "Economic blues and housing challenges",
+          "start_time": "00:36",
+          "duration": "07:35",
+          "angle": "Assessing the Albanese government's handling of economic pressures, housing affordability, and inflation.",
+          "voices": "Sam Hawley (host, live-to-air), Patricia Karvelas (journalist/guest, live-to-air), Tom Crowley (journalist/guest, live-to-air)",
+          "tone": "Conversational, analytical, and probing regarding political vulnerabilities.",
+          "emphasis": "Cost of living, housing crisis, government policy, and political strategy.",
+          "placement": "Lead item, setting the tone for the political wrap.",
+          "evidence": "There's more tricky economic news out for the Albanese government, with the GDP growing by a sluggish 0.3%."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: Chinese space weapon tests",
+      "stories": [
+        {
+          "story": "Chinese space weapon tests",
+          "start_time": "00:01",
+          "duration": "02:30",
+          "angle": "Geopolitical tensions and military developments regarding recent Chinese space weapon tests.",
+          "voices": "Emma Gillespie (host, live-to-air), Lucy Tassell (co-host, live-to-air)",
+          "tone": "Informative, brisk, and slightly urgent regarding international security.",
+          "emphasis": "Geopolitics, defence capability, and international relations.",
+          "placement": "Lead headlines segment.",
+          "evidence": "US officials claim China recently tested a space-based weapon system."
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "Why Trump is releaseing classified files about Bigfoot- podcast",
+      "stories": [
+        {
+          "story": "Donald Trump's release of classified Bigfoot files",
+          "start_time": "00:06",
+          "duration": "05:42",
+          "angle": "The political motivations and public fascination behind Donald Trump's decision to release classified files relating to Bigfoot and cryptozoology.",
+          "voices": "Jonathan Green (host, live-to-air), Reged Ahmed (reporter, live-to-air)",
+          "tone": "Inquisitive, slightly humorous, yet analytical about political transparency.",
+          "emphasis": "Public interest, government transparency, political strategy, and pop culture intersection.",
+          "placement": "Lead feature item.",
+          "evidence": "Trump just dropped the Bigfoot files, and they are juicy."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Jake Blight",
+      "role": "author",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Defining terrorism",
+          "evidence": "He is making a direct appeal to the federal government to change the language around terrorism."
+        }
+      ]
+    },
+    {
+      "name": "Patricia Karvelas",
+      "role": "journalist",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Economic blues and housing headaches",
+          "evidence": "(paraphrase) Discussing the political fallout of the sluggish GDP growth and housing pressures."
+        }
+      ]
+    },
+    {
+      "name": "Tom Crowley",
+      "role": "journalist",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Economic blues and housing headaches",
+          "evidence": "(paraphrase) Analyzing the Reserve Bank's interest rate trajectory and its impact on the government."
+        }
+      ]
+    },
+    {
+      "name": "Reged Ahmed",
+      "role": "reporter",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Why Trump is releaseing classified files about Bigfoot- podcast",
+          "evidence": "(paraphrase) Reporting on the background of the declassified files."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Michelle Bullock, Reserve Bank Governor",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Defining terrorism"
+        }
+      ]
+    },
+    {
+      "actor": "Anthony Albanese, Prime Minister",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Economic blues and housing headaches"
+        }
+      ]
+    },
+    {
+      "actor": "Donald Trump, former US President",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Why Trump is releaseing classified files about Bigfoot- podcast"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Economic pressures and housing affordability",
+      "contrast": "ABC Radio National Breakfast focused on the technical monetary policy impacts of interest rates, while ABC Politics Now examined the direct political fallout for the federal government.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Defining terrorism"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Economic blues and housing headaches"
+        }
+      ]
+    },
+    {
+      "theme": "National security and legal definitions",
+      "contrast": "Explored how modern extremist ideologies challenge existing legal frameworks.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Defining terrorism"
+        }
+      ]
+    },
+    {
+      "theme": "Geopolitical and military updates",
+      "contrast": "Covered foreign military and space developments.",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Chinese space weapon tests"
+        }
+      ]
+    },
+    {
+      "theme": "Government transparency and political eccentricities",
+      "contrast": "Explored the intersection of political strategy and unconventional declassifications.",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Why Trump is releaseing classified files about Bigfoot- podcast"
+        }
+      ]
+    }
+  ]
+}
