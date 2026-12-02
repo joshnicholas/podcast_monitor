@@ -1,0 +1,308 @@
+{
+  "run_at": "2026-12-02T21:55:32.671969+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Warning power prices will spike as transition stalls",
+      "stories": [
+        {
+          "story": "Rising electricity costs and stalled energy transition",
+          "start_time": "00:07",
+          "duration": "00:52",
+          "angle": "Electricity prices could rise significantly if renewable storage and transmission projects are delayed before coal plants retire.",
+          "voices": "Barbara Miller (Host), Anna Collyer (Commission Chair, Australian Energy Market Commission)",
+          "tone": "Alarmed and explanatory",
+          "emphasis": "Cost increases, infrastructure delays, and household transition",
+          "placement": "Lead item",
+          "evidence": "Prices could rise by 20% within a decade if delays to renewable storage and transmission projects are not addressed."
+        },
+        {
+          "story": "Electric vehicle chargers in apartment complexes",
+          "start_time": "00:59",
+          "duration": "00:23",
+          "angle": "Overcoming hurdles for EV charger installation in Sydney apartments.",
+          "voices": "Barbara Miller (Host), Nathan Hage (Apartment resident)",
+          "tone": "Explanatory and positive",
+          "emphasis": "Infrastructure barriers in strata properties",
+          "placement": "Second item",
+          "evidence": "I've never seen so many people turn up to a strata meeting."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Will changing Australia's terrorism laws help address the rise in youth offending?",
+      "stories": [
+        {
+          "story": "Youth offending and terrorism laws",
+          "start_time": "00:02",
+          "duration": "00:52",
+          "angle": "Changing terrorism laws to address a rise in youth offending.",
+          "voices": "Patricia Karvelas (Host), Jake Blight (National Security Monitor)",
+          "tone": "Adversarial and analytical",
+          "emphasis": "Legal reforms and the causes of youth radicalisation",
+          "placement": "Lead item",
+          "evidence": "We need to understand why these children are becoming radicalised."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "\"We have finally crossed a vital line\" Chris Richardson on Australia's economy",
+      "stories": [
+        {
+          "story": "Economic growth and GDP figures",
+          "start_time": "00:02",
+          "duration": "00:45",
+          "angle": "Economic growth slows down, raising questions about recession risks.",
+          "voices": "Patricia Karvelas (Host), Chris Richardson (Economist)",
+          "tone": "Analytical and cautionary",
+          "emphasis": "GDP growth rates, inflation, and interest rates",
+          "placement": "Lead item",
+          "evidence": "We have finally crossed a vital line."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Clare O'Neil defends tax changes amid property slump",
+      "stories": [
+        {
+          "story": "Tax changes and property market slump",
+          "start_time": "00:02",
+          "duration": "00:45",
+          "angle": "Defending tax changes amid a downturn in the property market.",
+          "voices": "Patricia Karvelas (Host), Clare O'Neil (Minister for Housing)",
+          "tone": "Defensive and explanatory",
+          "emphasis": "Housing affordability and market impacts",
+          "placement": "Lead item",
+          "evidence": "We're growing but we're not growing as fast as we would like."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Simon Kennedy on Australia's economic growth and inflation",
+      "stories": [
+        {
+          "story": "Economic growth and inflation commentary",
+          "start_time": "00:02",
+          "duration": "00:40",
+          "angle": "Critiquing the government's handling of economic growth and inflation.",
+          "voices": "Patricia Karvelas (Host), Simon Kennedy (Shadow Assistant Minister for Finance)",
+          "tone": "Critical and political",
+          "emphasis": "Inflation pressures and economic management",
+          "placement": "Lead item",
+          "evidence": "Inflation remains too high for far too long."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC News Daily",
+      "title": "Jensen Huang's Congress grilling",
+      "stories": [
+        {
+          "story": "Jensen Huang Congress grilling on AI chips",
+          "start_time": "00:00",
+          "duration": "01:30",
+          "angle": "Examining the geopolitical implications of AI chip supply and tech rivalry.",
+          "voices": "Sam Hawley (Host), David A. Graham (Staff Writer, The Atlantic)",
+          "tone": "Inquisitive and analytical",
+          "emphasis": "Technology infrastructure, US-China relations, and corporate strategy",
+          "placement": "Lead item",
+          "evidence": "The Nvidia scandal keeps rolling on with news this week that the company's top-rated AI chips have found their way into computer servers in China."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "The data dream: The premier bulldozing councils for AI",
+      "stories": [
+        {
+          "story": "Data centres and AI infrastructure push in Queensland",
+          "start_time": "00:00",
+          "duration": "02:00",
+          "angle": "The Queensland premier's push to fast-track data centres for AI development against local concerns.",
+          "voices": "Claire Harvey (Host), Lydia Lynch (Queensland Bureau Chief)",
+          "tone": "Inquisitive and urgent",
+          "emphasis": "Economic opportunity versus local planning controls and copyright issues",
+          "placement": "Lead item",
+          "evidence": "We are unapologetically a pro-growth government."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Anna Collyer",
+      "role": "Commission Chair",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Warning power prices will spike as transition stalls",
+          "evidence": "Prices could rise by 20% within a decade (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Jake Blight",
+      "role": "National Security Monitor",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Will changing Australia's terrorism laws help address the rise in youth offending?",
+          "evidence": "We need to understand why these children are becoming radicalised. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Chris Richardson",
+      "role": "Economist",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "\"We have finally crossed a vital line\" Chris Richardson on Australia's economy",
+          "evidence": "We have finally crossed a vital line."
+        }
+      ]
+    },
+    {
+      "name": "Clare O'Neil",
+      "role": "Minister for Housing",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Clare O'Neil defends tax changes amid property slump",
+          "evidence": "We're growing but we're not growing as fast as we would like."
+        }
+      ]
+    },
+    {
+      "name": "Simon Kennedy",
+      "role": "Shadow Assistant Minister for Finance",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Simon Kennedy on Australia's economic growth and inflation",
+          "evidence": "Inflation remains too high for far too long. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "David A. Graham",
+      "role": "Staff Writer",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "Jensen Huang's Congress grilling",
+          "evidence": "The Nvidia scandal keeps rolling on with news this week."
+        }
+      ]
+    },
+    {
+      "name": "Lydia Lynch",
+      "role": "Queensland Bureau Chief",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "The data dream: The premier bulldozing councils for AI",
+          "evidence": "We are unapologetically a pro-growth government."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "David Crisafulli",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "The data dream: The premier bulldozing councils for AI"
+        },
+        {
+          "podcast": "7AM podcast",
+          "title": "Has Australia\u2019s housing bubble finally burst?"
+        }
+      ]
+    },
+    {
+      "actor": "Jim Chalmers",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Warning power prices will spike as transition stalls"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "\"We have finally crossed a vital line\" Chris Richardson on Australia's economy"
+        }
+      ]
+    },
+    {
+      "actor": "Jensen Huang",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "Jensen Huang's Congress grilling"
+        }
+      ]
+    },
+    {
+      "actor": "Anthony Albanese",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Clare O'Neil defends tax changes amid property slump"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Economic performance and inflation",
+      "contrast": "Economists focused on slowing growth and recession risks, while government representatives defended housing policies and opposition figures blamed high inflation.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "\"We have finally crossed a vital line\" Chris Richardson on Australia's economy"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Clare O'Neil defends tax changes amid property slump"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Simon Kennedy on Australia's economic growth and inflation"
+        },
+        {
+          "podcast": "7AM podcast",
+          "title": "Has Australia\u2019s housing bubble finally burst?"
+        }
+      ]
+    },
+    {
+      "theme": "Energy transition and electricity prices",
+      "contrast": "Reports highlighted immediate risks of price spikes and infrastructure hurdles in apartments.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Warning power prices will spike as transition stalls"
+        }
+      ]
+    },
+    {
+      "theme": "Technology infrastructure and AI",
+      "contrast": "Discussions covered both global semiconductor supply chains and local planning approvals for data centres.",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "Jensen Huang's Congress grilling"
+        },
+        {
+          "podcast": "The Front",
+          "title": "The data dream: The premier bulldozing councils for AI"
+        }
+      ]
+    }
+  ]
+}

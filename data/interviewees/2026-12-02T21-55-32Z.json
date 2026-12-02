@@ -1,0 +1,65 @@
+[
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "Anna Collyer",
+    "role": "Commission Chair",
+    "podcast": "ABC AM",
+    "episode_title": "Warning power prices will spike as transition stalls",
+    "episode_link": "https://www.abc.net.au/listen/programs/am/warning-power-prices-will-spike-as-transition-stalls/107336162",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/ni.mp3"
+  },
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "Jake Blight",
+    "role": "National Security Monitor",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Will changing Australia's terrorism laws help address the rise in youth offending?",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/terrorism-folo/107454074",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/q8.mp3"
+  },
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "Chris Richardson",
+    "role": "Economist",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "\"We have finally crossed a vital line\" Chris Richardson on Australia's economy",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/-we-have-finally-crossed-a-vital-line-chris-richardson-on-austra/107454076",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/p7.mp3"
+  },
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "Clare O'Neil",
+    "role": "Minister for Housing",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Clare O'Neil defends tax changes amid property slump",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-clare-oneil-tax-changes-property-slump/107453828",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/ot.mp3"
+  },
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "Simon Kennedy",
+    "role": "Shadow Assistant Minister for Finance",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Simon Kennedy on Australia's economic growth and inflation",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-simon-kennedy-economic-growth-inflation/107451794",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/mm.mp3"
+  },
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "David A. Graham",
+    "role": "Staff Writer",
+    "podcast": "ABC News Daily",
+    "episode_title": "Jensen Huang's Congress grilling",
+    "episode_link": "https://www.abc.net.au/listen/programs/abc-news-daily/jensen-huang-s-congress-grilling/107453184",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/85.mp3"
+  },
+  {
+    "run_at": "2026-12-02T21:55:32.671969+00:00",
+    "name": "Lydia Lynch",
+    "role": "Queensland Bureau Chief",
+    "podcast": "The Front",
+    "episode_title": "The data dream: The premier bulldozing councils for AI",
+    "episode_link": "https://omny.fm/shows/the-front/the-data-dream-the-premier-bulldozing-councils-for-ai",
+    "audio_url": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/8e40029f-500b-4896-9365-ae580185858f/c6d1952f-0b41-4728-8162-b514008522d4/audio.mp3?utm_source=Podcast&in_playlist=a0fa6243-dcf8-4a20-82ae-ae5801864ade"
+  }
+]
