@@ -1,0 +1,153 @@
+{
+  "run_at": "2026-12-03T06:47:32.908391+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: Israel accused of war crimes in Lebanon",
+      "stories": [
+        {
+          "story": "Israel accused of war crimes in Lebanon",
+          "start_time": "00:44",
+          "duration": "04:20",
+          "angle": "The UN accusation that Israeli air strikes in Lebanon committed war crimes by targeting identifiable journalists and civilians.",
+          "voices": "Luke Siddall, host (live); Ravina Shamdasani, Spokesperson for the UN High Commissioner for Human Rights (pre-recorded, interview); Hezbollah (absent); Israeli military (referred to, clips).",
+          "tone": "Solemn and critical, driven by serious allegations of war crimes, amplified by dramatic musical stings at the start.",
+          "emphasis": "Human impact and UN evidence of indiscriminate attacks, while noting Israel rejected the report as biased.",
+          "placement": "Lead story, taking up the first segment.",
+          "evidence": "You know, when you think about war, the killings, the violence, the destruction, that's what comes to mind."
+        },
+        {
+          "story": "Australian Housing Market Downturn",
+          "start_time": "05:04",
+          "duration": "04:30",
+          "angle": "The federal housing minister facing pressure over the sharpest decline in property prices in 40 years.",
+          "voices": "Luke Siddall, host (live); Claire O'Neil, Minister for Housing (live in studio, challenged by host).",
+          "tone": "Adversarial and urgent; the host challenges the minister directly on government inaction and security issues.",
+          "emphasis": "Property prices, security, and the dignity of Australians, contrasting economic facts with social equality.",
+          "placement": "Second segment, major domestic political item.",
+          "evidence": "I see a housing market in our country that's absolutely cooked."
+        },
+        {
+          "story": "Bougainville Independence Vote Stalls",
+          "start_time": "09:34",
+          "duration": "03:40",
+          "angle": "Bougainville's push for independence from PNG stalls, raising doubts about a parliamentary vote securing independence.",
+          "voices": "Luke Siddall, host (live); Melissa Clark, reporter (live/pre-recorded).",
+          "tone": "Explanatory and analytical, assessing geopolitical and democratic hurdles.",
+          "emphasis": "Constitutional processes and parliamentary hurdles for Bougainville's independence.",
+          "placement": "Third story of the show.",
+          "evidence": "It's not to be. Melissa Clark will tell us what's going on."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Harry and Meghan officially denied taxpayer-funded police security",
+      "stories": [
+        {
+          "story": "Prince Harry and Meghan denied taxpayer-funded security",
+          "start_time": "00:00",
+          "duration": "03:00",
+          "angle": "Prince Harry and Meghan are officially denied taxpayer-funded police security after losing their bid in the UK.",
+          "voices": "Christie Cooper, host (live).",
+          "tone": "Informative and straightforward news briefing.",
+          "emphasis": "The legal and financial decisions behind the removal of royal taxpayer-funded protection.",
+          "placement": "Lead story.",
+          "evidence": "The Duke and Duchess of Sussex will go it alone after losing their bid to have British taxpayers fund extra police security."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "The brave new political reality",
+      "stories": [
+        {
+          "story": "Federal political update and polling shifts",
+          "start_time": "00:40",
+          "duration": "05:00",
+          "angle": "The evolving political landscape and changing voter dynamics in Australia.",
+          "voices": "Sam Hawley, host (live); Frank Kelly, reporter (live).",
+          "tone": "Analytical and conversational political commentary.",
+          "emphasis": "Electoral shifts, major party strategies, and political uncertainty.",
+          "placement": "Lead story.",
+          "evidence": "Today the Australian people have voted for Australian values."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Ravina Shamdasani",
+      "role": "Spokesperson for the UN High Commissioner for Human Rights",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Israel accused of war crimes in Lebanon",
+          "evidence": "You know, when you think about war, the killings, the violence, the destruction..."
+        }
+      ]
+    },
+    {
+      "name": "Claire O'Neil",
+      "role": "Minister for Housing",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Israel accused of war crimes in Lebanon",
+          "evidence": "I see a housing market in our country that's absolutely cooked."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Prince Harry",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Harry and Meghan officially denied taxpayer-funded police security"
+        }
+      ]
+    },
+    {
+      "actor": "Meghan Markle",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Harry and Meghan officially denied taxpayer-funded police security"
+        }
+      ]
+    },
+    {
+      "actor": "Anthony Albanese",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "The brave new political reality"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "International Conflict and War Crimes",
+      "contrast": "RN Breakfast focused deeply on UN allegations against Israel in Lebanon, whereas other episodes centred on domestic political and royal news.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Israel accused of war crimes in Lebanon"
+        }
+      ]
+    },
+    {
+      "theme": "Housing Market and Cost of Living Pressures",
+      "contrast": "Discussed as a major domestic political failure and economic challenge.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Israel accused of war crimes in Lebanon"
+        }
+      ]
+    }
+  ]
+}
