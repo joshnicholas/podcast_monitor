@@ -1,0 +1,180 @@
+{
+  "run_at": "2026-12-03T21:54:24.703509+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Jensen Huang faces fiery Senate questions",
+      "stories": [
+        {
+          "story": "Jensen Huang faces fiery US Senate questions over Nvidia ties to China",
+          "start_time": "00:14",
+          "duration": "03:19",
+          "angle": "Nvidia CEO Jensen Huang's relationship with China and President Donald Trump puts American national security at risk.",
+          "voices": "Lauren Day, North America correspondent (pre-recorded, reporter package); US Senator John Kennedy (clip); US President Donald Trump (referenced); Jensen Huang, CEO of Nvidia (referenced).",
+          "tone": "Alarmed and adversarial.",
+          "emphasis": "Blame and national security risk.",
+          "placement": "Lead item, extensive coverage.",
+          "evidence": "these hearings can get pretty fiery and it sounds like today's been no exception"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "ASIO warns of possible copycat attacks ahead of Bondi anniversary",
+      "stories": [
+        {
+          "story": "ASIO warns of possible copycat attacks ahead of Bondi anniversary",
+          "start_time": "00:02",
+          "duration": "06:17",
+          "angle": "The upcoming anniversary of the Bondi attack raises significant national security concerns and fears of copycat incidents.",
+          "voices": "Patricia Karvelas, Host; James Paterson, Shadow Minister for Defence.",
+          "tone": "Serious and cautionary.",
+          "emphasis": "Risk and security.",
+          "placement": "Lead item.",
+          "evidence": "I'm very concerned because ASIO doesn't make warnings like this lightly"
+        },
+        {
+          "story": "Victoria's Deputy Premier on Coalition plans to govern",
+          "start_time": "06:18",
+          "duration": "05:05",
+          "angle": "Political fallout and strategy in Victorian politics regarding the Coalition.",
+          "voices": "Patricia Karvelas, Host; Daniel Andrews, Deputy Premier and Nationals Leader (inferred).",
+          "tone": "Direct and probing.",
+          "emphasis": "Political strategy and accountability.",
+          "placement": "Second item.",
+          "evidence": "We've had years now of rising crime"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "CommBank boss says housing downturn makes market \u2018more sustainable\u2019",
+      "stories": [
+        {
+          "story": "CommBank boss comments on housing downturn and market sustainability",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Economic pressures, housing market changes, and broader financial sustainability.",
+          "voices": "Podcast hosts; Matt Comyn, CEO of Commonwealth Bank of Australia (referenced).",
+          "tone": "Analytical and explanatory.",
+          "emphasis": "Economic impact and market conditions.",
+          "placement": "Lead item.",
+          "evidence": "housing market is becoming more sustainable"
+        }
+      ]
+    },
+    {
+      "podcast": "7AM podcast",
+      "title": "Inside the secret network accused of hiding Dezi Freeman",
+      "stories": [
+        {
+          "story": "Inside the secret network accused of hiding Dezi Freeman",
+          "start_time": "00:00",
+          "duration": "20:00",
+          "angle": "Investigation into the secretive networks and legal challenges surrounding the Dezi Freeman case.",
+          "voices": "Podcast hosts; investigative reporters.",
+          "tone": "Investigative and tense.",
+          "emphasis": "Secrecy, legal evasion, and police investigations.",
+          "placement": "Lead item.",
+          "evidence": "a hidden network of supporters"
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "The crazy-brave battlefield courage of David Hore, VC",
+      "stories": [
+        {
+          "story": "David Hore awarded Victoria Cross for Afghanistan service",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Honouring extraordinary military bravery and sacrifice in Afghanistan.",
+          "voices": "Podcast hosts; military personnel (referenced).",
+          "tone": "Reverent and admiring.",
+          "emphasis": "Heroism and personal sacrifice.",
+          "placement": "Lead item.",
+          "evidence": "extraordinary battlefield courage"
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "James Paterson",
+      "role": "Shadow Minister for Defence",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "ASIO warns of possible copycat attacks ahead of Bondi anniversary",
+          "evidence": "I'm very concerned because ASIO doesn't make warnings like this lightly (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Daniel Andrews",
+      "role": "Deputy Premier and Nationals Leader (inferred)",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "ASIO warns of possible copycat attacks ahead of Bondi anniversary",
+          "evidence": "We've had years now of rising crime (paraphrase)"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Jensen Huang, CEO of Nvidia",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang faces fiery Senate questions"
+        }
+      ]
+    },
+    {
+      "actor": "Donald Trump, US President",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang faces fiery Senate questions"
+        }
+      ]
+    },
+    {
+      "actor": "David Hore, Victoria Cross recipient",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "The crazy-brave battlefield courage of David Hore, VC"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "National Security and Foreign Interference",
+      "contrast": "Covered internationally via Nvidia and domestically through ASIO threat warnings.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Jensen Huang faces fiery Senate questions"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "ASIO warns of possible copycat attacks ahead of Bondi anniversary"
+        }
+      ]
+    },
+    {
+      "theme": "Economic Pressures and Housing Markets",
+      "contrast": "Explored through banking leadership insights and broader economic forecasts.",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "CommBank boss says housing downturn makes market \u2018more sustainable\u2019"
+        }
+      ]
+    }
+  ]
+}
