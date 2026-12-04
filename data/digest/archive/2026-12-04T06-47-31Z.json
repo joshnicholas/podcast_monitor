@@ -1,0 +1,273 @@
+{
+  "run_at": "2026-12-04T06:47:31.807059+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: What did we learn from Jensen Huang's grilling?",
+      "stories": [
+        {
+          "story": "Jensen Huang's grilling and AI chip smuggling",
+          "start_time": "00:07",
+          "duration": "03:10",
+          "angle": "Nvidia CEO Jensen Huang testifying before a Senate committee regarding AI chip smuggling to China.",
+          "voices": "Alex Hood (interviewee, pre-recorded clip)",
+          "tone": "critical and concerned",
+          "emphasis": "conflict, national security, and potential copycat attacks",
+          "placement": "lead item",
+          "evidence": "I do believe that computers are being smuggled with our chips in it."
+        },
+        {
+          "story": "Bondi attack victims one year on",
+          "start_time": "03:17",
+          "duration": "07:21",
+          "angle": "Remembering the victims of the Bondi attack one year on and Jewish community safety.",
+          "voices": "Rabbi Mendy Ullman (interviewee, live exchange)",
+          "tone": "somber, respectful, and explanatory",
+          "emphasis": "human impact and community safety",
+          "placement": "second item",
+          "evidence": "We knew that the answer to darkness has to be more light."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "New data shows decline in Australian music streaming",
+      "stories": [
+        {
+          "story": "Decline in Australian music streaming",
+          "start_time": "00:02",
+          "duration": "05:54",
+          "angle": "New data showing a decline in Australian music streaming.",
+          "voices": "Dean Ormston (interviewee, live exchange)",
+          "tone": "analytical and concerning",
+          "emphasis": "statistics, industry impact, and streaming trends",
+          "placement": "lead item",
+          "evidence": "We are shocked about it and it's not a new statistic."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Remembering Bondi attack victims one year on",
+      "stories": [
+        {
+          "story": "Remembering Bondi attack victims one year on",
+          "start_time": "00:02",
+          "duration": "05:53",
+          "angle": "Commemorating the victims of the Bondi attack one year on and community healing.",
+          "voices": "Rabbi Mendy Ullman (interviewee, live exchange)",
+          "tone": "somber, emotional, and reflective",
+          "emphasis": "human impact, remembrance, and community resilience",
+          "placement": "lead item",
+          "evidence": "We knew that the answer to darkness has to be more light."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "What does 2027 hold in store for households and businesses?",
+      "stories": [
+        {
+          "story": "Economic outlook for 2027",
+          "start_time": "00:02",
+          "duration": "11:21",
+          "angle": "Assessing the economic outlook for households and businesses in 2027.",
+          "voices": "Innes Willox (interviewee, live exchange), Cassandra Goldie (interviewee, live exchange)",
+          "tone": "analytical and serious",
+          "emphasis": "cost of living, business investment, and economic forecasts",
+          "placement": "lead item",
+          "evidence": "There's no question that for people on low and modest incomes, um, and particularly those with big debt, it's really tough."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "A multibillion-dollar budget hit \u2013 but the Treasure won\u2019t stop spending",
+      "stories": [
+        {
+          "story": "Federal budget deficit and spending",
+          "start_time": "00:07",
+          "duration": "04:59",
+          "angle": "The federal budget bottom line facing a multibillion-dollar hit while spending continues.",
+          "voices": "Jim Chalmers, Treasurer (unconfirmed voice/clip)",
+          "tone": "analytical and critical",
+          "emphasis": "budget deficit, revenue changes, and spending",
+          "placement": "lead item",
+          "evidence": "The federal budget bottom line is set to take a multibillion-dollar hit over the next four years."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: Russell Brand lodges appeal",
+      "stories": [
+        {
+          "story": "Russell Brand lodges appeal",
+          "start_time": "01:46",
+          "duration": "00:51",
+          "angle": "Russell Brand lodging an appeal against his conviction and prison sentence.",
+          "voices": "Unnamed police spokesperson (unconfirmed)",
+          "tone": "informative and neutral",
+          "emphasis": "legal proceedings and conviction appeal",
+          "placement": "second item",
+          "evidence": "Russell Brand has lodged an appeal against his conviction and prison sentence."
+        }
+      ]
+    },
+    {
+      "podcast": "The Quickly",
+      "title": "Weekly Debrief | Nvidia Boss: \u2018I Had Sex With Alice\u2019 & Jess Wilson\u2019s First Week",
+      "stories": [
+        {
+          "story": "Nvidia boss and Jess Wilson's first week",
+          "start_time": "01:05",
+          "duration": "05:00",
+          "angle": "Reviewing the week's major stories including the Nvidia boss and Jess Wilson's first week.",
+          "voices": "Jess Wilson (actor/subject)",
+          "tone": "conversational and analytical",
+          "emphasis": "political updates and corporate news",
+          "placement": "lead item",
+          "evidence": "This week, Victoria welcomed a new premier."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Rabbi Mendy Ullman",
+      "role": "spokesperson for the Habad Lubavitch movement",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: What did we learn from Jensen Huang's grilling?",
+          "evidence": "We knew that the answer to darkness has to be more light."
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Remembering Bondi attack victims one year on",
+          "evidence": "We knew that the answer to darkness has to be more light."
+        }
+      ]
+    },
+    {
+      "name": "Alex Hood",
+      "role": "US intelligence source (inferred)",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: What did we learn from Jensen Huang's grilling?",
+          "evidence": "I do believe that computers are being smuggled with our chips in it."
+        }
+      ]
+    },
+    {
+      "name": "Dean Ormston",
+      "role": "CEO of APRA AMCOS",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "New data shows decline in Australian music streaming",
+          "evidence": "We are shocked about it and it's not a new statistic."
+        }
+      ]
+    },
+    {
+      "name": "Innes Willox",
+      "role": "CEO of the Australian Industry Group",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "What does 2027 hold in store for households and businesses?",
+          "evidence": "The answer is not as much as it should or could."
+        }
+      ]
+    },
+    {
+      "name": "Cassandra Goldie",
+      "role": "CEO of the Australian Council of Social Service",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "What does 2027 hold in store for households and businesses?",
+          "evidence": "There's no question that for people on low and modest incomes, um, and particularly those with big debt, it's really tough."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Jensen Huang",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: What did we learn from Jensen Huang's grilling?"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Weekly Debrief | Nvidia Boss: \u2018I Had Sex With Alice\u2019 & Jess Wilson\u2019s First Week"
+        }
+      ]
+    },
+    {
+      "actor": "Jim Chalmers",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "A multibillion-dollar budget hit \u2013 but the Treasure won\u2019t stop spending"
+        }
+      ]
+    },
+    {
+      "actor": "Russell Brand",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Russell Brand lodges appeal"
+        }
+      ]
+    },
+    {
+      "actor": "Jess Wilson",
+      "episodes": [
+        {
+          "podcast": "The Quickly",
+          "title": "Weekly Debrief | Nvidia Boss: \u2018I Had Sex With Alice\u2019 & Jess Wilson\u2019s First Week"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Bondi attack anniversary and community safety",
+      "contrast": "RN Breakfast focused on remembrance and Jewish community healing, while Daily Aus covered the security measures and warnings.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: What did we learn from Jensen Huang's grilling?"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Remembering Bondi attack victims one year on"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Russell Brand lodges appeal"
+        }
+      ]
+    },
+    {
+      "theme": "Economic outlook and cost of living",
+      "contrast": "RN Breakfast explored long-term forecasts for 2027, while The Front focused on the immediate federal budget deficit and spending.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "What does 2027 hold in store for households and businesses?"
+        },
+        {
+          "podcast": "The Front",
+          "title": "A multibillion-dollar budget hit \u2013 but the Treasure won\u2019t stop spending"
+        }
+      ]
+    }
+  ]
+}
