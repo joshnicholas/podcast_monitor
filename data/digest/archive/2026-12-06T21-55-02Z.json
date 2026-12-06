@@ -1,0 +1,445 @@
+{
+  "run_at": "2026-12-06T21:55:02.152271+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Thousands gather in Bondi to mark Hanukkah",
+      "stories": [
+        {
+          "story": "Thousands gather in Bondi to mark Hanukkah a year after terrorist attack",
+          "start_time": "03:34",
+          "duration": "01:33",
+          "angle": "Commemoration and solidarity in the wake of tragedy",
+          "voices": "Alison Shaw (Reporter, live)",
+          "tone": "Solemn and reflective",
+          "emphasis": "Human impact and community resilience",
+          "placement": "Lead item",
+          "evidence": "\"at 6:42 p.m., the crowd of thousands falls silent\""
+        },
+        {
+          "story": "Federal government response to Royal Commission recommendations",
+          "start_time": "05:07",
+          "duration": "01:21",
+          "angle": "Government accountability and action on antisemitism",
+          "voices": "Matt Thistlethwaite (Assistant Minister for Foreign Affairs, Trade and Immigration)",
+          "tone": "Authoritative and responsive",
+          "emphasis": "Policy and government response",
+          "placement": "Second item",
+          "evidence": "\"We've also known that there were a lot of feelings and a lot of emotions\""
+        },
+        {
+          "story": "Federal government economic outlook and fiscal measures",
+          "start_time": "07:44",
+          "duration": "01:34",
+          "angle": "Cost of living and economic pressure on households",
+          "voices": "Tom Crowley (Economics Reporter)",
+          "tone": "Analytical and cautionary",
+          "emphasis": "Cost and economic impact",
+          "placement": "Third item",
+          "evidence": "\"It could be as early as Monday local time\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Changing Australia: David Menadue and challenging the stigma of HIV",
+      "stories": [
+        {
+          "story": "David Menadue on challenging the stigma of HIV",
+          "start_time": "00:00",
+          "duration": "05:00",
+          "angle": "Personal resilience and historical reflection on the AIDS crisis",
+          "voices": "Sally Sara (Host); David Menadue (Founding member of Living Positive Victoria)",
+          "tone": "Respectful and biographical",
+          "emphasis": "Personal experience and historical context",
+          "placement": "Lead item",
+          "evidence": "\"It came down to the wire, but Israel's former military chief Gadi Eisenkot has announced he has formed a coalition government\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Grief and joy as Chanukah returns to Bondi Beach",
+      "stories": [
+        {
+          "story": "Hanukkah celebrations return to Bondi Beach",
+          "start_time": "00:02",
+          "duration": "03:30",
+          "angle": "Community healing and commemoration",
+          "voices": "Sally Sara (Host); Alex Ryvchin (Co-CEO of the Executive Council of Australian Jewry)",
+          "tone": "Empathetic and solemn",
+          "emphasis": "Community resilience and remembrance",
+          "placement": "Lead item",
+          "evidence": "\"You've known loss and grief on a scale beyond measure\""
+        },
+        {
+          "story": "Royal Commission on antisemitism and social cohesion final report",
+          "start_time": "03:34",
+          "duration": "02:00",
+          "angle": "National inquiry recommendations and political accountability",
+          "voices": "Sally Sara (Host); Matt Thistlethwaite (Assistant Minister for Foreign Affairs, Trade and Immigration)",
+          "tone": "Inquisitive and pressing",
+          "emphasis": "Policy recommendations and political responsibility",
+          "placement": "Second item",
+          "evidence": "\"Well, Royal Commissions by and necessity are independent of government\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Julian Leeser: Royal Commission 'deserved more time'",
+      "stories": [
+        {
+          "story": "Julian Leeser on the Royal Commission and antisemitism",
+          "start_time": "00:01",
+          "duration": "04:30",
+          "angle": "Critique of government action and adequacy of inquiry timeframe",
+          "voices": "Sally Sara (Host); Julian Leeser (Shadow Minister for Education)",
+          "tone": "Critical and analytical",
+          "emphasis": "Political accountability and policy failure",
+          "placement": "Lead item",
+          "evidence": "\"It's the celebration of Hanukkah, the third night of Hanukkah\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Victoria Treaty could add $2.3 billion to state economy",
+      "stories": [
+        {
+          "story": "Victoria Treaty economic impact and outlook",
+          "start_time": "00:02",
+          "duration": "03:15",
+          "angle": "Economic benefits versus political controversy",
+          "voices": "Sally Sara (Host); Jacinta Colclough (Chair of the Treaty Authority)",
+          "tone": "Explanatory and balanced",
+          "emphasis": "Economic modeling and fiscal projections",
+          "placement": "Lead item",
+          "evidence": "\"We think those benefits will come from greater economic opportunities\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Progress on nuclear disarmament going in 'wrong direction' ICAN founding chair says",
+      "stories": [
+        {
+          "story": "Nuclear disarmament progress and global security concerns",
+          "start_time": "00:01",
+          "duration": "03:45",
+          "angle": "Global security threats and diplomatic failure",
+          "voices": "Sally Sara (Host); Dr Tilman Ruff (Founding Chair of ICAN)",
+          "tone": "Concerned and urgent",
+          "emphasis": "Global risk and geopolitical tension",
+          "placement": "Lead item",
+          "evidence": "\"Russia has time and time again obfuscated and hidden dangerous events\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Australian among eight hostages killed in militant siege at Pakistan mine",
+      "stories": [
+        {
+          "story": "Australian killed in militant siege in Pakistan",
+          "start_time": "00:01",
+          "duration": "03:20",
+          "angle": "Consular response and security concerns for expatriates",
+          "voices": "Sally Sara (Host); Michael Kugelman (Senior Associate for South Asia at the Wilson Center)",
+          "tone": "Serious and informative",
+          "emphasis": "Geopolitical safety and diplomatic measures",
+          "placement": "Lead item",
+          "evidence": "\"What's known is that militants, local militants in Balochistan, were able to penetrate and overrun a massive copper mine\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Gadi Eisenkot says he has formed a new government",
+      "stories": [
+        {
+          "story": "Gadi Eisenkot forms a new government in Israel",
+          "start_time": "00:01",
+          "duration": "03:50",
+          "angle": "Political shifts and coalition dynamics in Israel",
+          "voices": "Sally Sara (Host); Yagil Levy (Professor of Terrorism Studies)",
+          "tone": "Analytical and speculative",
+          "emphasis": "Political stability and government formation",
+          "placement": "Lead item",
+          "evidence": "\"Gadi Eisenkot has announced he has formed a coalition government\""
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Is Josh Frydenberg coming back? The former Treasurer on antisemitism, rage and a nation at a crossroads",
+      "stories": [
+        {
+          "story": "Josh Frydenberg on antisemitism, political future and social cohesion",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Personal reflections on antisemitism and political leadership",
+          "voices": "Claire Harvey (Host); Josh Frydenberg (Former Treasurer)",
+          "tone": "Reflective and conversational",
+          "emphasis": "Social cohesion and personal experience of prejudice",
+          "placement": "Lead item",
+          "evidence": "\"Radical Islam is at the root of antisemitism in Australia\""
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "What we know about Dezi Freeman\u2019s alleged support network \u2013 Full Story podcast",
+      "stories": [
+        {
+          "story": "Dezi Freeman\u2019s alleged support network and police investigation",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Criminal investigation and law enforcement operations",
+          "voices": "Taylor Strano (Host)",
+          "tone": "Investigative and serious",
+          "emphasis": "Legal process and police action",
+          "placement": "Lead item",
+          "evidence": "\"Eight people have been arrested this morning for supporting the fugitive Freeman\""
+        }
+      ]
+    },
+    {
+      "podcast": "7AM podcast",
+      "title": "Lifesaver or con job? The full body scans taking over social media",
+      "stories": [
+        {
+          "story": "The rise and critique of commercial full-body scans",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Medical utility versus commercial exploitation",
+          "voices": "Ruby Jones (Host)",
+          "tone": "Investigative and skeptical",
+          "emphasis": "Consumer protection and health risks",
+          "placement": "Lead item",
+          "evidence": "\"Democracy is a participation sport if you can get on the field\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC News Daily",
+      "title": "Are Ozempic-like pills the holy grail?",
+      "stories": [
+        {
+          "story": "The development and impact of weight-loss pills",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Medical advancement versus public health challenges",
+          "voices": "Sam Hawley (Host)",
+          "tone": "Informative and engaging",
+          "emphasis": "Medical innovation and health impact",
+          "placement": "Lead item",
+          "evidence": "\"Ozempic-like drugs have already taken the world by storm\""
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Matt Thistlethwaite",
+      "role": "Assistant Minister for Foreign Affairs, Trade and Immigration",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah",
+          "evidence": "\"We've also known that there were a lot of feelings and a lot of emotions\""
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Grief and joy as Chanukah returns to Bondi Beach",
+          "evidence": "\"Well, Royal Commissions by and necessity are independent of government\""
+        }
+      ]
+    },
+    {
+      "name": "David Menadue",
+      "role": "Founding member of Living Positive Victoria",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: David Menadue and challenging the stigma of HIV",
+          "evidence": "(paraphrase) It was a very difficult time for many people"
+        }
+      ]
+    },
+    {
+      "name": "Alex Ryvchin",
+      "role": "Co-CEO of the Executive Council of Australian Jewry",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Grief and joy as Chanukah returns to Bondi Beach",
+          "evidence": "(paraphrase) We've seen significant grief and loss"
+        }
+      ]
+    },
+    {
+      "name": "Julian Leeser",
+      "role": "Shadow Minister for Education",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Julian Leeser: Royal Commission 'deserved more time'",
+          "evidence": "(paraphrase) The Royal Commission should have been given more time"
+        }
+      ]
+    },
+    {
+      "name": "Jacinta Colclough",
+      "role": "Chair of the Treaty Authority",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Victoria Treaty could add $2.3 billion to state economy",
+          "evidence": "(paraphrase) The treaty will deliver significant economic outcomes"
+        }
+      ]
+    },
+    {
+      "name": "Dr Tilman Ruff",
+      "role": "Founding Chair of ICAN",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Progress on nuclear disarmament going in 'wrong direction' ICAN founding chair says",
+          "evidence": "(paraphrase) We are heading in the wrong direction on disarmament"
+        }
+      ]
+    },
+    {
+      "name": "Michael Kugelman",
+      "role": "Senior Associate for South Asia at the Wilson Center",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Australian among eight hostages killed in militant siege at Pakistan mine",
+          "evidence": "(paraphrase) This is a significant security challenge for the region"
+        }
+      ]
+    },
+    {
+      "name": "Yagil Levy",
+      "role": "Professor of Terrorism Studies",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot says he has formed a new government",
+          "evidence": "(paraphrase) The new government faces significant political hurdles"
+        }
+      ]
+    },
+    {
+      "name": "Josh Frydenberg",
+      "role": "Former Treasurer",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Is Josh Frydenberg coming back? The former Treasurer on antisemitism, rage and a nation at a crossroads",
+          "evidence": "(paraphrase) Antisemitism is a growing concern that requires urgent attention"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Matt Thistlethwaite, Assistant Minister for Foreign Affairs, Trade and Immigration",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Grief and joy as Chanukah returns to Bondi Beach"
+        }
+      ]
+    },
+    {
+      "actor": "Gadi Eisenkot, Former Military Chief",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot says he has formed a new government"
+        }
+      ]
+    },
+    {
+      "actor": "Benjamin Netanyahu, Prime Minister",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot says he has formed a new government"
+        }
+      ]
+    },
+    {
+      "actor": "Dezi Freeman, Fugitive",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "What we know about Dezi Freeman\u2019s alleged support network \u2013 Full Story podcast"
+        }
+      ]
+    },
+    {
+      "actor": "Kim Kardashian, Media Personality",
+      "episodes": [
+        {
+          "podcast": "7AM podcast",
+          "title": "Lifesaver or con job? The full body scans taking over social media"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Hanukkah Commemorations and Antisemitism",
+      "contrast": "ABC AM focused on the immediate community response, while RN Breakfast explored the political ramifications and the Royal Commission's findings.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Grief and joy as Chanukah returns to Bondi Beach"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Julian Leeser: Royal Commission 'deserved more time'"
+        }
+      ]
+    },
+    {
+      "theme": "International Security and Disarmament",
+      "contrast": "RN Breakfast covered multiple international security issues, ranging from nuclear disarmament to militant attacks in Pakistan and political shifts in Israel.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Progress on nuclear disarmament going in 'wrong direction' ICAN founding chair says"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Australian among eight hostages killed in militant siege at Pakistan mine"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot says he has formed a new government"
+        }
+      ]
+    }
+  ]
+}
