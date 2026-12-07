@@ -1,0 +1,306 @@
+{
+  "run_at": "2026-12-07T06:47:50.511765+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Thousands gather in Bondi to mark Hanukkah",
+      "stories": [
+        {
+          "story": "Thousands gather in Bondi to mark Hanukkah",
+          "start_time": "03:34",
+          "duration": "01:52",
+          "angle": "Commemoration and celebration of the first Sunday of Hanukkah at Bondi Beach, a year after the terror attack.",
+          "voices": "Matthew Doran (live, host), Alison Xiao (live, reporter), Chris Minns (clip), Julie Nakash (clip), Rabbi Yehoram Ulman (clip). Unnamed attendees (clips).",
+          "tone": "Solemn and celebratory, combining community resilience with heightened security context.",
+          "emphasis": "Human impact, remembrance of victims, and community solidarity against antisemitism.",
+          "placement": "Lead item.",
+          "evidence": "Thousands of people gathered at Bondi to mark the first Sunday of Hanukkah a year after the terrorist attack at the beach."
+        },
+        {
+          "story": "Israeli political developments and coalition government",
+          "start_time": "00:07",
+          "duration": "03:25",
+          "angle": "Gantz's formation of a coalition government and its implications for Netanyahu's leadership.",
+          "voices": "Barbara Miller (live, host), Matthew Doran (live, Middle East correspondent), Gadi Eisenkot (clip), Benjamin Netanyahu (clip).",
+          "tone": "Analytical, explanatory and serious.",
+          "emphasis": "Political process, coalition dynamics and confidence votes.",
+          "placement": "Second item.",
+          "evidence": "It came down to the wire, but Israel's former military chief Gadi Eisenkot has announced he has formed a coalition government."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: 'Permission to feel pain and joy' at Bondi anniversary concert",
+      "stories": [
+        {
+          "story": "Bondi Hanukkah anniversary concert and community remembrance",
+          "start_time": "01:00",
+          "duration": "06:00",
+          "angle": "The emotional weight of the Bondi Hanukkah commemoration, community resilience, and ongoing security concerns.",
+          "voices": "Hamish Macdonald (live, host), Sally Sara (live, reporter), Rabbi Yehoram Ulman (clip), Alex Rivchin (clip), Julian Leeser (clip), Jillian Segal (clip), Nicole Nash-Jones (clip). Unnamed attendees (clips).",
+          "tone": "Solemn, deeply empathetic, and reflective, with sombre musical backing.",
+          "emphasis": "Human impact, grief, community unity, and the ongoing shadow of antisemitism.",
+          "placement": "Lead item.",
+          "evidence": "Thousands of people have turned out at Bondi Beach to mark the first Sunday of Hanukkah, a year after the terrorist attack at the beach."
+        },
+        {
+          "story": "Mid-year economic and fiscal outlook preview",
+          "start_time": "07:44",
+          "duration": "04:30",
+          "angle": "Expected cost-of-living relief measures versus broader economic pressures and infrastructure spending.",
+          "voices": "Hamish Macdonald (live, host), Tom Crowley (live, economics reporter), Jim Chalmers (clip).",
+          "tone": "Inquisitive, analytical and cautious.",
+          "emphasis": "Cost of living, savings measures, inflation risks and budget management.",
+          "placement": "Second item.",
+          "evidence": "The federal government will release its mid-year economic and fiscal outlook this week in the face of elevated inflation."
+        },
+        {
+          "story": "Ebola scare in New South Wales",
+          "start_time": "12:04",
+          "duration": "03:30",
+          "angle": "Public health response to a suspected Ebola case in New South Wales.",
+          "voices": "Hamish Macdonald (live, host), Catherine Gregory (live, reporter), Sanjaya Senanayake (clip).",
+          "tone": "Cautiously informative, reassuring yet alert.",
+          "emphasis": "Public health protocols, containment and risk assessment.",
+          "placement": "Third item.",
+          "evidence": "New South Wales Health is reporting a suspected case of Ebola on the state's mid-north coast."
+        },
+        {
+          "story": "Pakistan mining attack and security situation",
+          "start_time": "15:08",
+          "duration": "04:00",
+          "angle": "Militant attack on a copper and gold mine in Pakistan and broader security implications.",
+          "voices": "Hamish Macdonald (live, host), Julian Droogan (live, expert guest).",
+          "tone": "Sober, analytical and concerned.",
+          "emphasis": "Geopolitical conflict, security threats, and foreign investment risks.",
+          "placement": "Fourth item.",
+          "evidence": "Militants in Balochistan province have exploded a car packed with explosives in an attack on a copper and gold mine."
+        },
+        {
+          "story": "Pill testing and drug policy debate",
+          "start_time": "19:45",
+          "duration": "05:00",
+          "angle": "The ongoing debate over pill testing and drug harm reduction strategies.",
+          "voices": "Hamish Macdonald (live, host), Sam Hawley (live, host), Norman Swan (clip).",
+          "tone": "Debating, inquisitive and health-focused.",
+          "emphasis": "Public safety, harm reduction, policy efficacy and community health.",
+          "placement": "Fifth item.",
+          "evidence": "Pill testing has been a contentious topic, but advocates argue it saves lives."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "Can Labor reset 'the vibe'?",
+      "stories": [
+        {
+          "story": "Labor government policy reset and political strategy",
+          "start_time": "00:40",
+          "duration": "05:00",
+          "angle": "Can the Labor government reset its political momentum and economic narrative ahead of the next election?",
+          "voices": "Sam Hawley (live, host), Patricia Karvelas (live, reporter), Jacob Greber (live, reporter).",
+          "tone": "Analytical, speculative and politically astute.",
+          "emphasis": "Political strategy, cabinet reshuffles, economic management and voter sentiment.",
+          "placement": "Lead item.",
+          "evidence": "Anthony Albanese has vowed to lead Labor to the next election, defending his government's approach."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: Woolies customer data on dark web",
+      "stories": [
+        {
+          "story": "Woolworths customer data put up for sale on the dark web",
+          "start_time": "00:17",
+          "duration": "01:10",
+          "angle": "Cyber breach affecting millions of Woolworths customers and the company's response.",
+          "voices": "Emma Gillespie (live, host), Adele Ferguson (live, reporter).",
+          "tone": "Alarmed, urgent and informative.",
+          "emphasis": "Data security, corporate responsibility and consumer risk.",
+          "placement": "Lead item.",
+          "evidence": "The data of millions of Woolworths customers has allegedly been promoted on the dark web."
+        },
+        {
+          "story": "Senator Jacinta Nampijinpa Price defamation case payout",
+          "start_time": "01:04",
+          "duration": "00:50",
+          "angle": "Senator Jacinta Nampijinpa Price ordered to pay damages following a defamation case.",
+          "voices": "Emma Gillespie (live, host), Adele Ferguson (live, reporter).",
+          "tone": "Serious and factual.",
+          "emphasis": "Legal proceedings, accountability and defamation law.",
+          "placement": "Second item.",
+          "evidence": "Senator Jacinta Nampijinpa Price has been ordered to pay $150,000 after losing a defamation case in the federal court."
+        },
+        {
+          "story": "Malaysia Airlines Flight MH370 search updates",
+          "start_time": "01:59",
+          "duration": "00:50",
+          "angle": "Renewed calls and updates regarding the search for Malaysia Airlines Flight MH370.",
+          "voices": "Emma Gillespie (live, host), Adele Ferguson (live, reporter).",
+          "tone": "Reflective and cautious.",
+          "emphasis": "Unresolved mysteries, family grief and aviation safety.",
+          "placement": "Third item.",
+          "evidence": "A search for the wreckage of Malaysia Airlines Flight MH370 has resumed after new leads emerged."
+        }
+      ]
+    },
+    {
+      "podcast": "The Quickly",
+      "title": "Monday News Update | Ebola Scare & Woolworths Data On Dark Web",
+      "stories": [
+        {
+          "story": "Woolworths customer data breach on the dark web",
+          "start_time": "00:19",
+          "duration": "01:00",
+          "angle": "Cyber security breach exposing Woolworths customer details.",
+          "voices": "Unnamed host (live).",
+          "tone": "Urgent and cautionary.",
+          "emphasis": "Consumer protection, digital safety and corporate accountability.",
+          "placement": "Lead item.",
+          "evidence": "Woolworths has revealed that cyber criminals have infiltrated its database and stolen customer details."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Julian Droogan",
+      "role": "security expert",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: 'Permission to feel pain and joy' at Bondi anniversary concert",
+          "evidence": "Militants in Balochistan province have exploded a car packed with explosives in an attack on a copper and gold mine. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Patricia Karvelas",
+      "role": "journalist",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Can Labor reset 'the vibe'?",
+          "evidence": "Anthony Albanese has vowed to lead Labor to the next election, defending his government's approach. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Jacob Greber",
+      "role": "journalist",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Can Labor reset 'the vibe'?",
+          "evidence": "The government is facing difficult decisions regarding the upcoming budget and economic pressures. (paraphrase)"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Woolworths",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Woolies customer data on dark web"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Monday News Update | Ebola Scare & Woolworths Data On Dark Web"
+        }
+      ]
+    },
+    {
+      "actor": "Anthony Albanese",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Can Labor reset 'the vibe'?"
+        }
+      ]
+    },
+    {
+      "actor": "Jim Chalmers",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: 'Permission to feel pain and joy' at Bondi anniversary concert"
+        }
+      ]
+    },
+    {
+      "actor": "Gadi Eisenkot",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        }
+      ]
+    },
+    {
+      "actor": "Benjamin Netanyahu",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        }
+      ]
+    },
+    {
+      "actor": "Jacinta Nampijinpa Price",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Woolies customer data on dark web"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Bondi Hanukkah Anniversary and Community Remembrance",
+      "contrast": "ABC AM focused on community solidarity and local security measures, while RN Breakfast emphasised the emotional weight and ongoing trauma of the community a year on.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Thousands gather in Bondi to mark Hanukkah"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: 'Permission to feel pain and joy' at Bondi anniversary concert"
+        }
+      ]
+    },
+    {
+      "theme": "Woolworths Cyber Security Data Breach",
+      "contrast": "Daily Aus focused on the risk to customer data and the company's refusal to pay ransom, while The Quickly provided a brief summary of the incident and consumer safety advice.",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Woolies customer data on dark web"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Monday News Update | Ebola Scare & Woolworths Data On Dark Web"
+        }
+      ]
+    },
+    {
+      "theme": "Mid-Year Economic and Fiscal Outlook (MYEFO)",
+      "contrast": "ABC Politics Now analysed the political implications of the upcoming budget for the Labor government's re-election prospects, while RN Breakfast focused on the economic mechanics of inflation and savings measures.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: 'Permission to feel pain and joy' at Bondi anniversary concert"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Can Labor reset 'the vibe'?"
+        }
+      ]
+    }
+  ]
+}
