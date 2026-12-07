@@ -1,0 +1,283 @@
+{
+  "run_at": "2026-12-07T21:54:10.934622+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Australia logs record number of deaths in custody",
+      "stories": [
+        {
+          "story": "Record number of deaths in custody",
+          "start_time": "00:07",
+          "duration": "03:30",
+          "angle": "Investigating a record number of Indigenous deaths in custody and the safety of Indigenous people in their own country following an alleged homemade bomb incident.",
+          "voices": "Dana Morse (Indigenous Affairs Reporter) (live), Lynn Isaacs (relative/community member) (pre-recorded clips), Liam Alexander Hall (defendant) (pre-recorded clips)",
+          "tone": "Somber and serious, focusing on safety concerns and the historical context of deaths in custody.",
+          "emphasis": "Human impact, personal grief, safety, and systemic issues.",
+          "placement": "Lead item",
+          "evidence": "Today the racism, hatred and violence First Nations people face will be in the spotlight."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Anne Aly: budget savings measures won't compromise services",
+      "stories": [
+        {
+          "story": "Budget savings and welfare spending",
+          "start_time": "00:01",
+          "duration": "03:00",
+          "angle": "Questioning whether the government's focus on savings will compromise essential services.",
+          "voices": "Patricia Karvelas (Presenter) (live), Anne Aly (Minister for Early Childhood Education and Minister for Youth) (live)",
+          "tone": "Challenging and adversarial; the host presses the minister on potential service cuts.",
+          "emphasis": "Budget, economic hardship, and policy choices.",
+          "placement": "Lead item",
+          "evidence": "We've already outlined 31 billion dollars of savings that they can pick up tomorrow."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Andrew Bragg: Coalition would welcome falling house prices, if caused by increased supply",
+      "stories": [
+        {
+          "story": "Housing prices and supply",
+          "start_time": "00:01",
+          "duration": "02:30",
+          "angle": "Discussing housing affordability and whether falling prices driven by supply are desirable.",
+          "voices": "Patricia Karvelas (Presenter) (live), Andrew Bragg (Shadow Minister for Home Ownership) (live)",
+          "tone": "Direct and analytical, focusing on policy outcomes and market dynamics.",
+          "emphasis": "Housing, market forces, and political positions.",
+          "placement": "Second item",
+          "evidence": "The Treasury is forecasting spending up to close to 27% of GDP."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Chuck Schumer announces he won't run for re-election in 2028",
+      "stories": [
+        {
+          "story": "Chuck Schumer announcement",
+          "start_time": "00:01",
+          "duration": "02:00",
+          "angle": "Analysing the political implications of Chuck Schumer's decision not to run for re-election.",
+          "voices": "Patricia Karvelas (Presenter) (live), Nial Stanage (White House Correspondent) (live)",
+          "tone": "Informative and analytical.",
+          "emphasis": "Political future, leadership, and US politics.",
+          "placement": "Third item",
+          "evidence": "We won the most resounding, most crushing, most transformative midterm race since Watergate."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Deaths in custody rise to highest level since records began",
+      "stories": [
+        {
+          "story": "Rising deaths in custody",
+          "start_time": "00:01",
+          "duration": "02:15",
+          "angle": "Highlighting the alarming rise in deaths in custody and the calls for systemic change.",
+          "voices": "Patricia Karvelas (Presenter) (live), Samantha Bricknell (Research Manager, Australian Institute of Criminology) (live)",
+          "tone": "Concerned and investigative.",
+          "emphasis": "Statistics, accountability, and systemic failure.",
+          "placement": "Fourth item",
+          "evidence": "The number of deaths in custody in Australia has risen by 30%."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC News Daily",
+      "title": "What\u2019s next for Israel after Netanyahu?",
+      "stories": [
+        {
+          "story": "Political future of Israel",
+          "start_time": "00:01",
+          "duration": "05:00",
+          "angle": "Examining the political landscape in Israel and the potential post-Netanyahu era.",
+          "voices": "Sam Hawley (Presenter) (live), unconfirmed expert guest (pre-recorded)",
+          "tone": "Analytical and probing.",
+          "emphasis": "Geopolitics, leadership, and regional stability.",
+          "placement": "Lead item",
+          "evidence": "Could Benjamin Netanyahu be about to lose his grip on power?"
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "The day the auctions died: Gen Z\u2019s house agony",
+      "stories": [
+        {
+          "story": "Housing affordability for younger generations",
+          "start_time": "00:01",
+          "duration": "04:30",
+          "angle": "Exploring the struggles of Gen Z in entering the housing market amidst high costs.",
+          "voices": "Claire Harvey (Presenter) (live), property experts (pre-recorded clips)",
+          "tone": "Sympathetic and concerned.",
+          "emphasis": "Generational divide, cost of living, and property prices.",
+          "placement": "Lead item",
+          "evidence": "Gen Z is facing unprecedented challenges buying a home."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Oz",
+      "title": "The call for a free speech referendum",
+      "stories": [
+        {
+          "story": "Call for a free speech referendum",
+          "start_time": "00:01",
+          "duration": "03:00",
+          "angle": "Debating the merits and challenges of holding a referendum on free speech in Australia.",
+          "voices": "Emma Gillespie (Presenter) (live), Billy FitzSimons (Presenter) (live)",
+          "tone": "Conversational and inquiring.",
+          "emphasis": "Constitutional rights, public debate, and policy reform.",
+          "placement": "Lead item",
+          "evidence": "Should Australia have a constitutional right to free speech?"
+        }
+      ]
+    },
+    {
+      "podcast": "SMH Morning edition",
+      "title": "The \u2018emergency moment\u2019 that signals defeat for Netanyahu",
+      "stories": [
+        {
+          "story": "Netanyahu's political crisis",
+          "start_time": "00:01",
+          "duration": "04:00",
+          "angle": "Analysing the mounting pressures on Benjamin Netanyahu and the signals of his political decline.",
+          "voices": "Samantha Selinger-Morris (Presenter) (live), Matthew Knott (National Security Correspondent) (live)",
+          "tone": "Analytical and serious.",
+          "emphasis": "Political survival, government stability, and international relations.",
+          "placement": "Lead item",
+          "evidence": "This is an emergency moment for the Israeli leader."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Anne Aly",
+      "role": "Minister for Early Childhood Education and Minister for Youth",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Anne Aly: budget savings measures won't compromise services",
+          "evidence": "We've already outlined 31 billion dollars of savings that they can pick up tomorrow."
+        }
+      ]
+    },
+    {
+      "name": "Andrew Bragg",
+      "role": "Shadow Minister for Home Ownership",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Andrew Bragg: Coalition would welcome falling house prices, if caused by increased supply",
+          "evidence": "The Treasury is forecasting spending up to close to 27% of GDP."
+        }
+      ]
+    },
+    {
+      "name": "Nial Stanage",
+      "role": "White House Correspondent",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Chuck Schumer announces he won't run for re-election in 2028",
+          "evidence": "We won the most resounding, most crushing, most transformative midterm race since Watergate."
+        }
+      ]
+    },
+    {
+      "name": "Samantha Bricknell",
+      "role": "Research Manager, Australian Institute of Criminology",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Deaths in custody rise to highest level since records began",
+          "evidence": "The number of deaths in custody in Australia has risen by 30%."
+        }
+      ]
+    },
+    {
+      "name": "Matthew Knott",
+      "role": "National Security Correspondent",
+      "episodes": [
+        {
+          "podcast": "SMH Morning edition",
+          "title": "The \u2018emergency moment\u2019 that signals defeat for Netanyahu",
+          "evidence": "This is an emergency moment for the Israeli leader."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Benjamin Netanyahu",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "What\u2019s next for Israel after Netanyahu?"
+        },
+        {
+          "podcast": "SMH Morning edition",
+          "title": "The \u2018emergency moment\u2019 that signals defeat for Netanyahu"
+        }
+      ]
+    },
+    {
+      "actor": "Chuck Schumer",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Chuck Schumer announces he won't run for re-election in 2028"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Housing affordability and market trends",
+      "contrast": "Different programs approached housing from macroeconomic policy perspectives versus generational impacts on buyers.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Andrew Bragg: Coalition would welcome falling house prices, if caused by increased supply"
+        },
+        {
+          "podcast": "The Front",
+          "title": "The day the auctions died: Gen Z\u2019s house agony"
+        }
+      ]
+    },
+    {
+      "theme": "Israel's political leadership and future",
+      "contrast": "Coverage focused on the systemic political pressures facing Netanyahu and the broader implications for regional stability.",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "What\u2019s next for Israel after Netanyahu?"
+        },
+        {
+          "podcast": "SMH Morning edition",
+          "title": "The \u2018emergency moment\u2019 that signals defeat for Netanyahu"
+        }
+      ]
+    },
+    {
+      "theme": "Deaths in custody",
+      "contrast": "Programs highlighted both personal family narratives and broader statistical trends regarding systemic failures.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Australia logs record number of deaths in custody"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Deaths in custody rise to highest level since records began"
+        }
+      ]
+    }
+  ]
+}
