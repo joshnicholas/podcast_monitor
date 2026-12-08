@@ -1,0 +1,56 @@
+[
+  {
+    "run_at": "2026-12-08T21:54:17.138038+00:00",
+    "theme": "Woolworths Cyberattack and Data Breach",
+    "contrast": "While morning news programs focused on the immediate operational chaos and retail disruptions, in-depth podcasts like The Front explored the long-term cybersecurity implications and dark web data exposure.",
+    "podcast": "ABC AM",
+    "episode_title": "Another cyberattack hits Woolworths",
+    "episode_link": "https://www.abc.net.au/listen/programs/am/another-cyberattack-hits-woolworths/107459890",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/u3.mp3"
+  },
+  {
+    "run_at": "2026-12-08T21:54:17.138038+00:00",
+    "theme": "Woolworths Cyberattack and Data Breach",
+    "contrast": "While morning news programs focused on the immediate operational chaos and retail disruptions, in-depth podcasts like The Front explored the long-term cybersecurity implications and dark web data exposure.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Alleged foreign interference 'deeply concerning', Shadow Foreign Affairs Minister Ted O'Brien says",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-alleged-spy-arrest/107476006",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/ue.mp3"
+  },
+  {
+    "run_at": "2026-12-08T21:54:17.138038+00:00",
+    "theme": "Woolworths Cyberattack and Data Breach",
+    "contrast": "While morning news programs focused on the immediate operational chaos and retail disruptions, in-depth podcasts like The Front explored the long-term cybersecurity implications and dark web data exposure.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "'Very concerning': Woolworths and Australia Post report major hacking incidents",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/woolworths-and-australia-post-report-major-hacking-incidents/107477770",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/r0.mp3"
+  },
+  {
+    "run_at": "2026-12-08T21:54:17.138038+00:00",
+    "theme": "Woolworths Cyberattack and Data Breach",
+    "contrast": "While morning news programs focused on the immediate operational chaos and retail disruptions, in-depth podcasts like The Front explored the long-term cybersecurity implications and dark web data exposure.",
+    "podcast": "The Front",
+    "episode_title": "How your Woolies data ended up on Russia's dark web",
+    "episode_link": "https://omny.fm/shows/the-front/how-your-woolies-data-ended-up-on-russias-dark-web",
+    "audio_url": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/8e40029f-500b-4896-9365-ae580185858f/ef27576c-53be-47c5-9e1c-b51a0061eacf/audio.mp3?utm_source=Podcast&in_playlist=a0fa6243-dcf8-4a20-82ae-ae5801864ade"
+  },
+  {
+    "run_at": "2026-12-08T21:54:17.138038+00:00",
+    "theme": "Israeli Government Formation and Political Shifts",
+    "contrast": "News bulletins provided brief updates on Gadi Eisenkot's coalition talks, whereas dedicated podcasts like Full Story offered extensive analysis of the ramifications for regional politics and Palestinian relations.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Gadi Eisenkot edges closes to becoming Israeli PM",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/israel-pols/107477116",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/qd.mp3"
+  },
+  {
+    "run_at": "2026-12-08T21:54:17.138038+00:00",
+    "theme": "Israeli Government Formation and Political Shifts",
+    "contrast": "News bulletins provided brief updates on Gadi Eisenkot's coalition talks, whereas dedicated podcasts like Full Story offered extensive analysis of the ramifications for regional politics and Palestinian relations.",
+    "podcast": "Full Story",
+    "episode_title": "Israel\u2019s anti-Netanyahu government takes shape",
+    "episode_link": "",
+    "audio_url": "https://flex.acast.com/audio.guim.co.uk/2026/12/08-22455-fs_tif_bibi_20261108_ds.mp3"
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "run_at": "2026-12-08T21:54:17.138038+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Another cyberattack hits Woolworths",
+      "stories": [
+        {
+          "story": "Woolworths and Big W cyberattack",
+          "start_time": "00:15",
+          "duration": "03:45",
+          "angle": "Woolworths supermarkets and Big W online services shut down after a serious cyberattack.",
+          "voices": "Isabella Higgins (ABC reporter, live) and Steph Spale (Journalist, pre-recorded interview).",
+          "tone": "Concerned and explanatory.",
+          "emphasis": "Operational chaos and cost to the company.",
+          "placement": "Lead story",
+          "evidence": "The online services of supermarket giant Woolworths remain shut down as it battles a serious cyberattack in its systems."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Alleged foreign interference 'deeply concerning', Shadow Foreign Affairs Minister Ted O'Brien says",
+      "stories": [
+        {
+          "story": "Alleged foreign interference case",
+          "start_time": "00:01",
+          "duration": "05:00",
+          "angle": "An Australian citizen is charged with international foreign interference and supporting a foreign intelligence agency.",
+          "voices": "Sally Sara (Host, live), Hilda Sarac (AFP Deputy Commissioner, grab), Ted O'Brien (Shadow Foreign Affairs Minister, live interview).",
+          "tone": "Alarmed and adversarial.",
+          "emphasis": "National security and the threat to the Chinese-Australian community.",
+          "placement": "Lead story",
+          "evidence": "An Australian citizen will appear in court today charged with international foreign interference and knowingly supporting a foreign intelligence agency."
+        },
+        {
+          "story": "Woolworths cyberattack",
+          "start_time": "05:01",
+          "duration": "04:00",
+          "angle": "Woolworths suffers a massive cyberattack causing severe disruptions to online ordering and rewards systems.",
+          "voices": "Sally Sara (Host, live), Ted O'Brien (Shadow Foreign Affairs Minister, live interview continuation).",
+          "tone": "Serious and concerned.",
+          "emphasis": "Retail disruption and cybersecurity vulnerabilities.",
+          "placement": "Second item",
+          "evidence": "(paraphrase) Woolworths and Big W online operations remain shut down due to a massive cyberattack."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Lidia Thorpe urges PM to support a truth-telling process",
+      "stories": [
+        {
+          "story": "Senator Lidia Thorpe urges truth-telling",
+          "start_time": "00:01",
+          "duration": "06:00",
+          "angle": "Senator Lidia Thorpe calls on the Prime Minister to back a national truth-telling process following the Senate inquiry.",
+          "voices": "Sally Sara (Host, live), Lidia Thorpe (Independent Senator, live interview).",
+          "tone": "Passionate and critical of the government.",
+          "emphasis": "Indigenous justice and the need for truth-telling.",
+          "placement": "Lead story",
+          "evidence": "Lidia Thorpe urges the Prime Minister to support a truth-telling process."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "RBA will be in position to cut rates from August, Westpac Chief Economist says",
+      "stories": [
+        {
+          "story": "Interest rates and economic outlook",
+          "start_time": "00:01",
+          "duration": "05:00",
+          "angle": "Analysis of the RBA's interest rate hold and predictions for future rate cuts.",
+          "voices": "Sally Sara (Host, live), Lucy Ellis (Westpac Chief Economist, live interview), Michelle Bullock (RBA Governor, grab).",
+          "tone": "Analytical and cautious.",
+          "emphasis": "Mortgage holder pressure and inflation persistence.",
+          "placement": "Lead story",
+          "evidence": "Interest rates are on hold at least until February."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "'Very concerning': Woolworths and Australia Post report major hacking incidents",
+      "stories": [
+        {
+          "story": "Woolworths and Australia Post hacking incidents",
+          "start_time": "00:01",
+          "duration": "05:00",
+          "angle": "Major cyberattacks hit Woolworths and Australia Post, raising questions about corporate cybersecurity.",
+          "voices": "Sally Sara (Host, live), Malandirri McCarthy (Federal Minister for Indigenous Australians, live interview).",
+          "tone": "Alarmed and questioning.",
+          "emphasis": "Customer data exposure and corporate accountability.",
+          "placement": "Lead story",
+          "evidence": "Woolworths and Australia Post have reported major hacking incidents."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Gadi Eisenkot edges closes to becoming Israeli PM",
+      "stories": [
+        {
+          "story": "Israeli political developments",
+          "start_time": "00:01",
+          "duration": "05:00",
+          "angle": "Gadi Eisenkot gains ground in efforts to form a coalition government in Israel.",
+          "voices": "Sally Sara (Host, live), David Halbfinger (New York Times Jerusalem Bureau Chief, live interview).",
+          "tone": "Analytical and objective.",
+          "emphasis": "Political instability and coalition dynamics in Israel.",
+          "placement": "Lead story",
+          "evidence": "Gadi Eisenkot edges closer to becoming Israeli Prime Minister."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "How your Woolies data ended up on Russia's dark web",
+      "stories": [
+        {
+          "story": "Woolworths data breach investigation",
+          "start_time": "00:01",
+          "duration": "15:00",
+          "angle": "An in-depth look at how customer data from Woolworths was leaked onto the dark web following a cyberattack.",
+          "voices": "Claire Harvey (Host, live), Jared Lynch (Australian Technology Editor, live interview).",
+          "tone": "Investigative and concerned.",
+          "emphasis": "Data privacy and the growing threat of Russian cybercriminal syndicates.",
+          "placement": "Lead story",
+          "evidence": "How your Woolies data ended up on Russia's dark web."
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "Israel\u2019s anti-Netanyahu government takes shape",
+      "stories": [
+        {
+          "story": "Formation of Israel's new government",
+          "start_time": "00:01",
+          "duration": "20:00",
+          "angle": "Detailed breakdown of the coalition talks aiming to unseat Benjamin Netanyahu.",
+          "voices": "Mathilda Boseley (Host, live), Julian Borger (Guardian Senior International Correspondent, live interview).",
+          "tone": "In-depth and analytical.",
+          "emphasis": "Political shifts in the Middle East and the future of Israeli governance.",
+          "placement": "Lead story",
+          "evidence": "Israel's anti-Netanyahu government takes shape."
+        }
+      ]
+    },
+    {
+      "podcast": "The Quickly",
+      "title": "Woolies Online Goes Dark After Hack + Will A New Israeli PM Bring Peace?",
+      "stories": [
+        {
+          "story": "Woolworths cyberattack and Israeli politics roundup",
+          "start_time": "00:01",
+          "duration": "10:00",
+          "angle": "A quick summary of the major stories of the day, focusing on the Woolworths hack and Israeli political developments.",
+          "voices": "Tamsin Rose (Host, live).",
+          "tone": "Fast-paced and informative.",
+          "emphasis": "Digest of top headlines.",
+          "placement": "Lead story",
+          "evidence": "Woolworths online goes dark after hack."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC News Daily",
+      "title": "Niki Savva on why Labor might ditch Albanese",
+      "stories": [
+        {
+          "story": "Labor leadership speculation",
+          "start_time": "00:01",
+          "duration": "15:00",
+          "angle": "Political commentator Niki Savva discusses the pressures facing Prime Minister Anthony Albanese and speculation over his leadership.",
+          "voices": "Sam Hawley (Host, live), Niki Savva (Political Journalist and Author, live interview).",
+          "tone": "Analytical and speculative.",
+          "emphasis": "Federal politics and party stability.",
+          "placement": "Lead story",
+          "evidence": "Niki Savva on why Labor might ditch Albanese."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Ted O'Brien",
+      "role": "Shadow Foreign Affairs Minister",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Alleged foreign interference 'deeply concerning', Shadow Foreign Affairs Minister Ted O'Brien says",
+          "evidence": "(paraphrase) It is deeply concerning for our national security."
+        }
+      ]
+    },
+    {
+      "name": "Lidia Thorpe",
+      "role": "Independent Senator",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Lidia Thorpe urges PM to support a truth-telling process",
+          "evidence": "(paraphrase) We need a national truth-telling process to heal this country."
+        }
+      ]
+    },
+    {
+      "name": "Lucy Ellis",
+      "role": "Westpac Chief Economist",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "RBA will be in position to cut rates from August, Westpac Chief Economist says",
+          "evidence": "(paraphrase) We expect the RBA to start cutting rates around August."
+        }
+      ]
+    },
+    {
+      "name": "Malandirri McCarthy",
+      "role": "Federal Minister for Indigenous Australians",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Very concerning': Woolworths and Australia Post report major hacking incidents",
+          "evidence": "(paraphrase) These cyberattacks are very concerning for all Australians."
+        }
+      ]
+    },
+    {
+      "name": "David Halbfinger",
+      "role": "New York Times Jerusalem Bureau Chief",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot edges closes to becoming Israeli PM",
+          "evidence": "(paraphrase) Eisenkot is in a strong position to form a coalition."
+        }
+      ]
+    },
+    {
+      "name": "Jared Lynch",
+      "role": "Australian Technology Editor",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "How your Woolies data ended up on Russia's dark web",
+          "evidence": "(paraphrase) The data was quickly put up for sale on Russian forums."
+        }
+      ]
+    },
+    {
+      "name": "Julian Borger",
+      "role": "Guardian Senior International Correspondent",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Israel\u2019s anti-Netanyahu government takes shape",
+          "evidence": "(paraphrase) A coalition against Netanyahu is finally coming together."
+        }
+      ]
+    },
+    {
+      "name": "Niki Savva",
+      "role": "Political Journalist and Author",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "Niki Savva on why Labor might ditch Albanese",
+          "evidence": "(paraphrase) The pressure on the Prime Minister is unprecedented."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Woolworths",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Another cyberattack hits Woolworths"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Alleged foreign interference 'deeply concerning', Shadow Foreign Affairs Minister Ted O'Brien says"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Very concerning': Woolworths and Australia Post report major hacking incidents"
+        },
+        {
+          "podcast": "The Front",
+          "title": "How your Woolies data ended up on Russia's dark web"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Woolies Online Goes Dark After Hack + Will A New Israeli PM Bring Peace?"
+        }
+      ]
+    },
+    {
+      "actor": "Benjamin Netanyahu",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot edges closes to becoming Israeli PM"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Israel\u2019s anti-Netanyahu government takes shape"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Woolies Online Goes Dark After Hack + Will A New Israeli PM Bring Peace?"
+        }
+      ]
+    },
+    {
+      "actor": "Gadi Eisenkot",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot edges closes to becoming Israeli PM"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Israel\u2019s anti-Netanyahu government takes shape"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Woolies Online Goes Dark After Hack + Will A New Israeli PM Bring Peace?"
+        }
+      ]
+    },
+    {
+      "actor": "Anthony Albanese",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "Niki Savva on why Labor might ditch Albanese"
+        }
+      ]
+    },
+    {
+      "actor": "Australia Post",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Very concerning': Woolworths and Australia Post report major hacking incidents"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Woolworths Cyberattack and Data Breach",
+      "contrast": "While morning news programs focused on the immediate operational chaos and retail disruptions, in-depth podcasts like The Front explored the long-term cybersecurity implications and dark web data exposure.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Another cyberattack hits Woolworths"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Alleged foreign interference 'deeply concerning', Shadow Foreign Affairs Minister Ted O'Brien says"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Very concerning': Woolworths and Australia Post report major hacking incidents"
+        },
+        {
+          "podcast": "The Front",
+          "title": "How your Woolies data ended up on Russia's dark web"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Woolies Online Goes Dark After Hack + Will A New Israeli PM Bring Peace?"
+        }
+      ]
+    },
+    {
+      "theme": "Israeli Government Formation and Political Shifts",
+      "contrast": "News bulletins provided brief updates on Gadi Eisenkot's coalition talks, whereas dedicated podcasts like Full Story offered extensive analysis of the ramifications for regional politics and Palestinian relations.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Gadi Eisenkot edges closes to becoming Israeli PM"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Israel\u2019s anti-Netanyahu government takes shape"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Woolies Online Goes Dark After Hack + Will A New Israeli PM Bring Peace?"
+        }
+      ]
+    }
+  ]
+}
