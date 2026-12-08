@@ -1,0 +1,327 @@
+{
+  "run_at": "2026-12-08T06:48:06.150078+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: Deaths in custody spike to highest on record",
+      "stories": [
+        {
+          "story": "Record spike in deaths in custody",
+          "start_time": "01:52",
+          "duration": "03:15",
+          "angle": "Investigating the sharp rise in deaths in custody and government failure to implement royal commission recommendations.",
+          "voices": "Samantha Bricknell, research manager at the Australian Institute of Criminology (pre-recorded, sustained interview).",
+          "tone": "Exploratory and concerned, highlighting systemic failure.",
+          "emphasis": "High statistics, lack of implementation of recommendations, and human cost.",
+          "placement": "Lead story, significant length.",
+          "evidence": "the statistics are sobering and they come right as a national inquiry into racism, hate and violence"
+        },
+        {
+          "story": "Economic update and budget pressure",
+          "start_time": "07:55",
+          "duration": "05:58",
+          "angle": "Previewing the mid-year budget update amid high inflation and cost-of-living challenges.",
+          "voices": "Katy Gallagher, Minister for Finance (pre-recorded grab/interview snippet - unconfirmed full identity context).",
+          "tone": "Fiscal and cautious, focusing on restraint.",
+          "emphasis": "Household spending, job losses, and government fiscal discipline.",
+          "placement": "Second major segment.",
+          "evidence": "we'll always make responsible decisions in this regard"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "'It's brutally beautiful': the highs of Marble Bar",
+      "stories": [
+        {
+          "story": "Extreme heatwave in Marble Bar",
+          "start_time": "00:01",
+          "duration": "07:05",
+          "angle": "Examining the extreme heat conditions in Marble Bar and how locals cope with record temperatures.",
+          "voices": "Baz Harris, coordinator at the Marble Bar community resource center and post office (pre-recorded, sustained interview).",
+          "tone": "Descriptive, resilient, and atmospheric.",
+          "emphasis": "Weather extremes, local adaptation, and community lifestyle.",
+          "placement": "Lead lifestyle and weather story.",
+          "evidence": "it's been a cracker, I have to say"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Changing Australia: Prof. David Copland and setting a new standard for aphasia treatment",
+      "stories": [
+        {
+          "story": "Pioneering aphasia treatment standards",
+          "start_time": "00:02",
+          "duration": "08:10",
+          "angle": "Highlighting a new standard for treating aphasia to improve communication outcomes for patients.",
+          "voices": "David Copland, professor and director of the Queensland Aphasia Research Centre (pre-recorded, sustained interview).",
+          "tone": "Inspiring, informative, and clinical.",
+          "emphasis": "Patient impact, recovery pathways, and clinical innovation.",
+          "placement": "Dedicated health focus feature.",
+          "evidence": "my mom was a nurse and my dad was a vet"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Calls intensify for Manchester City directors to resign",
+      "stories": [
+        {
+          "story": "Manchester City financial cheating scandal",
+          "start_time": "14:30",
+          "duration": "04:15",
+          "angle": "Unpacking the massive financial scandal facing Manchester City and calls for leadership accountability.",
+          "voices": "Matt Hughes, global sports business correspondent for the Guardian (pre-recorded, sustained interview).",
+          "tone": "Analytical, journalistic, and severe regarding governance.",
+          "emphasis": "Financial regulation, inflated revenue, and club reputation.",
+          "placement": "Global sports wrap lead.",
+          "evidence": "it has been called the biggest financial cheating scandal in the history of English football"
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "NAZA directors: why we are making Gaza film available to all",
+      "stories": [
+        {
+          "story": "Releasing the documentary about Gaza civilian casualties",
+          "start_time": "01:03",
+          "duration": "12:30",
+          "angle": "Discussing the decision by directors Yuval Abraham and Rachel Szor to make their documentary on mass killings in Gaza freely available.",
+          "voices": "Yuval Abraham, director (pre-recorded interview); Rachel Szor, director (pre-recorded interview).",
+          "tone": "Solemn, humanitarian, and urgent.",
+          "emphasis": "Systemic violence, access to information, and artistic intent.",
+          "placement": "Primary focus of the episode.",
+          "evidence": "our film about systems of mass killing in Gaza has been an international phenomenon"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "It's wishy-washy politics",
+      "stories": [
+        {
+          "story": "NSW mid-year budget update and interest rates",
+          "start_time": "00:38",
+          "duration": "10:15",
+          "angle": "Analyzing the New South Wales budget update and the Reserve Bank's interest rate hold decision.",
+          "voices": "Chris Minns, Premier of New South Wales (archival press conference clips).",
+          "tone": "Political analysis, critical of fiscal stagnation.",
+          "emphasis": "Interest rates, state budgets, and political positioning.",
+          "placement": "Lead political segment.",
+          "evidence": "a buzz cut is needed"
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Alleged Chinese spy arrested in Sydney",
+      "stories": [
+        {
+          "story": "Arrest of alleged Chinese spy in Sydney",
+          "start_time": "00:08",
+          "duration": "06:45",
+          "angle": "Investigating the arrest and charges of an alleged foreign interference operative in Sydney.",
+          "voices": "Hilda Siracusa, Deputy Commissioner for National Security Investigations at the AFP (archival press conference grab).",
+          "tone": "Serious, investigative, and security-focused.",
+          "emphasis": "National security, foreign interference laws, and criminal charges.",
+          "placement": "Lead national news story.",
+          "evidence": "Australia is not immune to foreign interference"
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: AFP arrests alleged spy",
+      "stories": [
+        {
+          "story": "Brief news roundup: RBA holds rates and AFP spy arrest",
+          "start_time": "00:18",
+          "duration": "02:30",
+          "angle": "Summarizing the Reserve Bank interest rate decision and the national security arrest.",
+          "voices": "News presenters (live studio hosting).",
+          "tone": "Upbeat, concise, and informative.",
+          "emphasis": "Key headlines for the day.",
+          "placement": "Opening briefing segment.",
+          "evidence": "(paraphrase) The RBA has kept the cash rate on hold."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Samantha Bricknell",
+      "role": "research manager at the Australian Institute of Criminology",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Deaths in custody spike to highest on record",
+          "evidence": "we've seen an increase in prison custody deaths"
+        }
+      ]
+    },
+    {
+      "name": "Baz Harris",
+      "role": "coordinator at the Marble Bar community resource centre",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'It's brutally beautiful': the highs of Marble Bar",
+          "evidence": "it's been a cracker, Sally, I have to say"
+        }
+      ]
+    },
+    {
+      "name": "David Copland",
+      "role": "professor and director of the Queensland Aphasia Research Centre",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Prof. David Copland and setting a new standard for aphasia treatment",
+          "evidence": "my mum was a nurse and my dad was a vet"
+        }
+      ]
+    },
+    {
+      "name": "Matt Hughes",
+      "role": "global sports business correspondent for the Guardian",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Calls intensify for Manchester City directors to resign",
+          "evidence": "it's because of the size of the club"
+        }
+      ]
+    },
+    {
+      "name": "Yuval Abraham",
+      "role": "filmmaker",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "NAZA directors: why we are making Gaza film available to all",
+          "evidence": "(paraphrase) We made the film because we felt the public needed access."
+        }
+      ]
+    },
+    {
+      "name": "Rachel Szor",
+      "role": "filmmaker",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "NAZA directors: why we are making Gaza film available to all",
+          "evidence": "(paraphrase) It is about breaking the wall of denial."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Chris Minns, Premier of New South Wales",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "It's wishy-washy politics"
+        }
+      ]
+    },
+    {
+      "actor": "Hilda Siracusa, Deputy Commissioner for National Security Investigations",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Alleged Chinese spy arrested in Sydney"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AFP arrests alleged spy"
+        }
+      ]
+    },
+    {
+      "actor": "Katy Gallagher, Minister for Finance",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Deaths in custody spike to highest on record"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Cost of living and economic pressure",
+      "contrast": "Discussed across multiple programs focusing on federal fiscal restraint, state budget updates, and interest rate holds.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Deaths in custody spike to highest on record"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "It's wishy-washy politics"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AFP arrests alleged spy"
+        }
+      ]
+    },
+    {
+      "theme": "National security and foreign interference",
+      "contrast": "Covered via investigative updates and news briefings focusing on the arrest of an alleged spy.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Alleged Chinese spy arrested in Sydney"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AFP arrests alleged spy"
+        }
+      ]
+    },
+    {
+      "theme": "Indigenous justice and deaths in custody",
+      "contrast": "Examined systemic failures, historical data trends, and the lack of royal commission implementation.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Deaths in custody spike to highest on record"
+        }
+      ]
+    },
+    {
+      "theme": "Health and medical research",
+      "contrast": "Highlighted groundbreaking care standards for aphasia recovery.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Prof. David Copland and setting a new standard for aphasia treatment"
+        }
+      ]
+    },
+    {
+      "theme": "Global sports governance and financial scandals",
+      "contrast": "Examined the massive regulatory breaches and financial misconduct allegations facing Manchester City.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Calls intensify for Manchester City directors to resign"
+        }
+      ]
+    },
+    {
+      "theme": "Geopolitical conflict and documentary filmmaking",
+      "contrast": "Explored the motivations behind releasing a documentary on civilian casualties in Gaza.",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "NAZA directors: why we are making Gaza film available to all"
+        }
+      ]
+    }
+  ]
+}
