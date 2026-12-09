@@ -1,0 +1,485 @@
+{
+  "run_at": "2026-12-09T21:54:06.288884+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Woolworths still battling to restore services",
+      "stories": [
+        {
+          "story": "Woolworths cyberattack and continuing disruptions",
+          "start_time": "00:15",
+          "duration": "02:37",
+          "angle": "Investigating the ongoing digital disruption and service outages at Woolworths following a major cyberattack.",
+          "voices": "Isabella Higgins (host), Stephanie Smail (reporter, pre-recorded), Margo Kingston (resident, pre-recorded)",
+          "tone": "Concerned and investigative, focusing on consumer frustration and corporate vulnerability.",
+          "emphasis": "Customer disruption, frustration, cyber security failures, automated traffic and website outages.",
+          "placement": "Lead story, taking up the first segment of the program.",
+          "evidence": "I just got angry with the bank."
+        },
+        {
+          "story": "Woolworths and other major banks facing cyberattacks",
+          "start_time": "02:52",
+          "duration": "02:26",
+          "angle": "Examining wider banking sector resilience and the threat of distributed denial of service attacks.",
+          "voices": "Isabella Higgins (host), Stephanie Smail (reporter, pre-recorded), Amanda Bardwell (CEO, Woolworths Group, pre-recorded/clip)",
+          "tone": "Serious and cautionary, highlighting the vulnerability of major Australian corporate institutions.",
+          "emphasis": "Cyber threats, corporate responsibility, supply chain disruptions, customer reassurance.",
+          "placement": "Second story following the Woolworths update.",
+          "evidence": "Customer service is being progressively restored."
+        },
+        {
+          "story": "Scott Compagnino on fruit and vegetable supply chain impacts",
+          "start_time": "05:18",
+          "duration": "01:54",
+          "angle": "Assessing the operational challenges and supply chain pressures facing agricultural producers.",
+          "voices": "Isabella Higgins (host), Scott Compagnino (CEO, Queensland Fruit and Vegetable Growers, pre-recorded)",
+          "tone": "Pragmatic and concerned, detailing the shift to automated systems and vulnerability to technological failures.",
+          "emphasis": "Supply chain integrity, technological reliance, operational costs, agricultural impacts.",
+          "placement": "Third story in the bulletin.",
+          "evidence": "The reliance on technology these days... ordering systems have gone to much more automated computer-based systems."
+        },
+        {
+          "story": "Cyber security threats and national response",
+          "start_time": "07:16",
+          "duration": "02:05",
+          "angle": "Evaluating the national security implications of rising cyber threats and the adequacy of institutional defenses.",
+          "voices": "Isabella Higgins (host), Alastair MacGibbon (former head of Australia's Cyber Security Agency, pre-recorded), Nicole Asher (reporter, pre-recorded)",
+          "tone": "Urgent and analytical, emphasizing the inevitability of attacks and the need for heightened vigilance.",
+          "emphasis": "Institutional preparedness, national security framework, systemic risks, preventative measures.",
+          "placement": "Fourth story.",
+          "evidence": "Cyberattacks are probably inevitable in the current environment."
+        },
+        {
+          "story": "Data breaches and privacy commissioner warnings",
+          "start_time": "09:21",
+          "duration": "03:11",
+          "angle": "Highlighting the regulatory and legal challenges surrounding recent massive data breaches and privacy protections.",
+          "voices": "Isabella Higgins (host), Carly Kind (Privacy Commissioner, pre-recorded), Fred Harrison (CEO, Ritchie's IGA, pre-recorded)",
+          "tone": "Critical and cautionary, focusing on consumer vulnerability and corporate accountability.",
+          "emphasis": "Regulatory reform, privacy rights, legal compensation, corporate liability.",
+          "placement": "Fifth story.",
+          "evidence": "Data breaches are a growing concern for all Australians."
+        },
+        {
+          "story": "First anniversary of Bondi terror attack",
+          "start_time": "15:35",
+          "duration": "05:01",
+          "angle": "Reflecting on the community impact and resilience one year after the Bondi terror attack.",
+          "voices": "Isabella Higgins (host), Rabbi Lebel Lazaroff (rabbi, pre-recorded), Barbara Miller (reporter, pre-recorded), Sam (community member, pre-recorded)",
+          "tone": "Solemn and reflective, emphasizing community healing and ongoing emotional recovery.",
+          "emphasis": "Trauma recovery, community solidarity, religious resilience, commemoration.",
+          "placement": "Sixth story.",
+          "evidence": "It's a really scary time to be in corporate Australia."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Cyberattacks 'probably inevitable in the current environment', Matt Canavan says",
+      "stories": [
+        {
+          "story": "Matt Canavan on cyberattacks and national security",
+          "start_time": "00:01",
+          "duration": "06:05",
+          "angle": "Challenging the government's approach to cybersecurity and discussing the inevitability of digital attacks on Australian institutions.",
+          "voices": "Patricia Karvelas (host), Matt Canavan (Shadow Minister for Trade, Investment and Tourism, live)",
+          "tone": "Adversarial and probing, with the host pressing the opposition minister on government strategy and preparedness.",
+          "emphasis": "Cyber policy, institutional resilience, corporate accountability, national security strategy.",
+          "placement": "Lead story, opening the program.",
+          "evidence": "Cyberattacks are probably inevitable in the current environment."
+        },
+        {
+          "story": "Angus Taylor on artificial intelligence and cybersecurity frameworks",
+          "start_time": "06:06",
+          "duration": "05:40",
+          "angle": "Assessing the role of artificial intelligence in national defense and the regulatory frameworks needed to manage emerging digital risks.",
+          "voices": "Patricia Karvelas (host), Angus Taylor (Opposition Leader (inferred), live)",
+          "tone": "Critical and analytical, focusing on the strategic implications of technological advancement for national security.",
+          "emphasis": "AI regulation, strategic defense, technological integration, policy development.",
+          "placement": "Second story.",
+          "evidence": "We need to ensure that our frameworks are robust enough to deal with future threats."
+        },
+        {
+          "story": "Woolworths cyberattack and supply chain disruptions",
+          "start_time": "11:46",
+          "duration": "05:12",
+          "angle": "Examining the broader economic and operational fallout of the ongoing Woolworths cyber incident.",
+          "voices": "Patricia Karvelas (host), Amanda Bardwell (CEO, Woolworths Group, pre-recorded/clip)",
+          "tone": "Concerned and investigative, highlighting systemic vulnerabilities in major retail operations.",
+          "emphasis": "Retail disruptions, supply chain vulnerabilities, corporate transparency, consumer impact.",
+          "placement": "Third story.",
+          "evidence": "Customer service is being progressively restored."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "'Businesses need to prioritise security over service', Tony Burke says",
+      "stories": [
+        {
+          "story": "Tony Burke on corporate cybersecurity responsibilities",
+          "start_time": "00:01",
+          "duration": "07:30",
+          "angle": "Demanding that corporations prioritize cybersecurity over customer convenience in the wake of major data breaches.",
+          "voices": "Patricia Karvelas (host), Tony Burke (Minister for Home Affairs and Cyber Security (inferred), live)",
+          "tone": "Firm and challenging, with the host pushing the minister on regulatory enforcement and corporate penalties.",
+          "emphasis": "Corporate governance, cybersecurity prioritization, regulatory enforcement, consumer protection.",
+          "placement": "Lead story, opening the program.",
+          "evidence": "Businesses need to prioritise security over service."
+        },
+        {
+          "story": "Catherine Kemp on privacy law reform and corporate accountability",
+          "start_time": "07:31",
+          "duration": "06:15",
+          "angle": "Analyzing the adequacy of current privacy legislation and the legal avenues available for affected consumers.",
+          "voices": "Patricia Karvelas (host), Catherine Kemp (Associate Professor, Faculty of Law and Justice, UNSW, live)",
+          "tone": "Analytical and legalistic, focusing on systemic gaps in corporate accountability and regulatory oversight.",
+          "emphasis": "Privacy reform, legal liability, consumer rights, regulatory oversight.",
+          "placement": "Second story.",
+          "evidence": "The current framework does not provide sufficient deterrence for major corporations."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "\u2018The Oracle of Omaha\u2019: Warren Buffett\u2019s legendary investment legacy",
+      "stories": [
+        {
+          "story": "Warren Buffett's investment legacy and philosophy",
+          "start_time": "00:01",
+          "duration": "20:00",
+          "angle": "Celebrating the life, career, and enduring investment philosophy of Warren Buffett.",
+          "voices": "Claire Harvey (host), Eric Johnston (Associate Editor, Wall Street Journal, pre-recorded)",
+          "tone": "Advisory, appreciative, and biographical, celebrating long-term value investing principles.",
+          "emphasis": "Financial philosophy, historical market success, economic leadership, investment strategy.",
+          "placement": "Sole feature story of the episode.",
+          "evidence": "Investing in wonderful businesses purchased at fair prices."
+        }
+      ]
+    },
+    {
+      "podcast": "7AM podcast",
+      "title": "\u2018It\u2019s everywhere\u2019: Lidia Thorpe on racism, truth-telling, and how we heal",
+      "stories": [
+        {
+          "story": "Lidia Thorpe on systemic racism and truth-telling",
+          "start_time": "00:01",
+          "duration": "22:00",
+          "angle": "Examining systemic racism, the path to truth-telling, and Indigenous healing in Australia.",
+          "voices": "Ruby Jones (host), Lidia Thorpe (Senator, live/pre-recorded)",
+          "tone": "Earnest, confronting, and passionate, focusing on historical injustice and political reform.",
+          "emphasis": "Systemic racism, truth-telling commission, Indigenous rights, political advocacy.",
+          "placement": "Sole feature story of the episode.",
+          "evidence": "Racism is everywhere in this country."
+        }
+      ]
+    },
+    {
+      "podcast": "SMH Morning edition",
+      "title": "Peter Hartcher: Why America is now the most corrupt democracy in the world",
+      "stories": [
+        {
+          "story": "Peter Hartcher on corruption in American democracy",
+          "start_time": "00:01",
+          "duration": "25:00",
+          "angle": "Analyzing democratic decay, political corruption, and the geopolitical implications of American institutional decline.",
+          "voices": "Samantha Selinger-Morris (host), Peter Hartcher (Political and International Editor, Sydney Morning Herald, live/pre-recorded)",
+          "tone": "Analytical, grave, and diagnostic, examining the institutional vulnerabilities of modern democratic systems.",
+          "emphasis": "Democratic integrity, political corruption, geopolitical stability, institutional reform.",
+          "placement": "Sole feature story of the episode.",
+          "evidence": "America is facing unprecedented institutional decay."
+        }
+      ]
+    },
+    {
+      "podcast": "The Briefing (Listener)",
+      "title": "Australia fines TikTok + The Woolies hack: What's really at stake?",
+      "stories": [
+        {
+          "story": "TikTok fined over social media regulations",
+          "start_time": "00:01",
+          "duration": "10:00",
+          "angle": "Reporting on the landmark penalty imposed on TikTok for violating online safety and age-verification regulations.",
+          "voices": "Chris Beer (host), Jess Sajeto (UK Labour MP, pre-recorded)",
+          "tone": "Informative and regulatory, focusing on platform compliance and child online safety.",
+          "emphasis": "Social media regulation, child safety, corporate compliance, financial penalties.",
+          "placement": "Lead story of the bulletin.",
+          "evidence": "The enforcement will be undertaken by our regulator."
+        },
+        {
+          "story": "Woolworths cyberattack and consumer data security",
+          "start_time": "10:01",
+          "duration": "15:00",
+          "angle": "Analyzing the ongoing fallout from the Woolworths cyberattack and the broader vulnerabilities in retail data security.",
+          "voices": "Chris Beer (host), Nigel Phair (Professor of Cyber Security, Monash University, pre-recorded)",
+          "tone": "Analytical and cautionary, emphasizing the growing frequency and sophistication of corporate cyber breaches.",
+          "emphasis": "Data breaches, retail security, cyber threats, consumer protection.",
+          "placement": "Second story in the briefing.",
+          "evidence": "Cyberattacks are becoming a routine challenge for Australian businesses."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Matt Canavan",
+      "role": "Shadow Minister for Trade, Investment and Tourism",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Cyberattacks 'probably inevitable in the current environment', Matt Canavan says",
+          "evidence": "Cyberattacks are probably inevitable in the current environment."
+        }
+      ]
+    },
+    {
+      "name": "Angus Taylor",
+      "role": "Opposition Leader (inferred)",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Cyberattacks 'probably inevitable in the current environment', Matt Canavan says",
+          "evidence": "We need to ensure that our frameworks are robust enough to deal with future threats."
+        }
+      ]
+    },
+    {
+      "name": "Tony Burke",
+      "role": "Minister for Home Affairs and Cyber Security (inferred)",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Businesses need to prioritise security over service', Tony Burke says",
+          "evidence": "Businesses need to prioritise security over service."
+        }
+      ]
+    },
+    {
+      "name": "Catherine Kemp",
+      "role": "Associate Professor, Faculty of Law and Justice, UNSW",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Businesses need to prioritise security over service', Tony Burke says",
+          "evidence": "The current framework does not provide sufficient deterrence for major corporations."
+        }
+      ]
+    },
+    {
+      "name": "Eric Johnston",
+      "role": "Associate Editor, Wall Street Journal",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "\u2018The Oracle of Omaha\u2019: Warren Buffett\u2019s legendary investment legacy",
+          "evidence": "Investing in wonderful businesses purchased at fair prices."
+        }
+      ]
+    },
+    {
+      "name": "Lidia Thorpe",
+      "role": "Senator",
+      "episodes": [
+        {
+          "podcast": "7AM podcast",
+          "title": "\u2018It\u2019s everywhere\u2019: Lidia Thorpe on racism, truth-telling, and how we heal",
+          "evidence": "Racism is everywhere in this country."
+        }
+      ]
+    },
+    {
+      "name": "Peter Hartcher",
+      "role": "Political and International Editor, Sydney Morning Herald",
+      "episodes": [
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Peter Hartcher: Why America is now the most corrupt democracy in the world",
+          "evidence": "America is facing unprecedented institutional decay."
+        }
+      ]
+    },
+    {
+      "name": "Jess Sajeto",
+      "role": "UK Labour MP",
+      "episodes": [
+        {
+          "podcast": "The Briefing (Listener)",
+          "title": "Australia fines TikTok + The Woolies hack: What's really at stake?",
+          "evidence": "The enforcement will be undertaken by our regulator."
+        }
+      ]
+    },
+    {
+      "name": "Nigel Phair",
+      "role": "Professor of Cyber Security, Monash University",
+      "episodes": [
+        {
+          "podcast": "The Briefing (Listener)",
+          "title": "Australia fines TikTok + The Woolies hack: What's really at stake?",
+          "evidence": "Cyberattacks are becoming a routine challenge for Australian businesses."
+        }
+      ]
+    },
+    {
+      "name": "Alastair MacGibbon",
+      "role": "former head of Australia's Cyber Security Agency",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services",
+          "evidence": "Cyberattacks are probably inevitable in the current environment."
+        }
+      ]
+    },
+    {
+      "name": "Carly Kind",
+      "role": "Privacy Commissioner",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services",
+          "evidence": "Data breaches are a growing concern for all Australians."
+        }
+      ]
+    },
+    {
+      "name": "Fred Harrison",
+      "role": "CEO, Ritchie's IGA",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services",
+          "evidence": "It's a really scary time to be in corporate Australia."
+        }
+      ]
+    },
+    {
+      "name": "Scott Compagnino",
+      "role": "CEO, Queensland Fruit and Vegetable Growers",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services",
+          "evidence": "The reliance on technology these days... ordering systems have gone to much more automated computer-based systems."
+        }
+      ]
+    },
+    {
+      "name": "Rabbi Lebel Lazaroff",
+      "role": "rabbi",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services",
+          "evidence": "(paraphrase) We remember the resilience of our community."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Amanda Bardwell, CEO, Woolworths Group",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Cyberattacks 'probably inevitable in the current environment', Matt Canavan says"
+        }
+      ]
+    },
+    {
+      "actor": "Warren Buffett, investor",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "\u2018The Oracle of Omaha\u2019: Warren Buffett\u2019s legendary investment legacy"
+        }
+      ]
+    },
+    {
+      "actor": "Donald Trump, former US President",
+      "episodes": [
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Peter Hartcher: Why America is now the most corrupt democracy in the world"
+        }
+      ]
+    },
+    {
+      "actor": "Jensen Huang, CEO, Nvidia",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "\u2018The Oracle of Omaha\u2019: Warren Buffett\u2019s legendary investment legacy"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Cybersecurity Breaches and Corporate Accountability",
+      "contrast": "AM focused on immediate consumer disruption and retail supply chain impacts; RN Breakfast emphasized government regulation and corporate responsibility.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolworths still battling to restore services"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Cyberattacks 'probably inevitable in the current environment', Matt Canavan says"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "'Businesses need to prioritise security over service', Tony Burke says"
+        },
+        {
+          "podcast": "The Briefing (Listener)",
+          "title": "Australia fines TikTok + The Woolies hack: What's really at stake?"
+        }
+      ]
+    },
+    {
+      "theme": "Investment and Financial Legacy",
+      "contrast": "Explored the long-term investment strategies of Warren Buffett and the principles of value investing.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "\u2018The Oracle of Omaha\u2019: Warren Buffett\u2019s legendary investment legacy"
+        }
+      ]
+    },
+    {
+      "theme": "Systemic Racism and Truth-Telling",
+      "contrast": "Focused on Indigenous perspectives, historical trauma, and the necessity of structural reform in Australia.",
+      "episodes": [
+        {
+          "podcast": "7AM podcast",
+          "title": "\u2018It\u2019s everywhere\u2019: Lidia Thorpe on racism, truth-telling, and how we heal"
+        }
+      ]
+    },
+    {
+      "theme": "Democratic Corruption and Institutional Decay",
+      "contrast": "Analyzed the erosion of democratic norms and political corruption within modern political systems.",
+      "episodes": [
+        {
+          "podcast": "SMH Morning edition",
+          "title": "Peter Hartcher: Why America is now the most corrupt democracy in the world"
+        }
+      ]
+    },
+    {
+      "theme": "Social Media Regulation and Child Safety",
+      "contrast": "Examined the implementation of platform accountability and age restrictions for social media.",
+      "episodes": [
+        {
+          "podcast": "The Briefing (Listener)",
+          "title": "Australia fines TikTok + The Woolies hack: What's really at stake?"
+        }
+      ]
+    }
+  ]
+}
