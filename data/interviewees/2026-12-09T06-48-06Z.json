@@ -1,0 +1,47 @@
+[
+  {
+    "run_at": "2026-12-09T06:48:06.105328+00:00",
+    "name": "Ted Hui",
+    "role": "former Hong Kong politician",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Breakfast Wrap: The man China allegedly spied on",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265390",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/4k.mp3"
+  },
+  {
+    "run_at": "2026-12-09T06:48:06.105328+00:00",
+    "name": "Ali Corke",
+    "role": "grandmother and volunteer, Rural Australians for Refugees",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Changing Australia: Ali Corke and Ibrahim Mohammad on the power of kindness",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/changing-australia-ali-corke-and-ibrahim-mohammad-on-the-power-o/107477324",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/v9.mp3"
+  },
+  {
+    "run_at": "2026-12-09T06:48:06.105328+00:00",
+    "name": "Ibrahim Mohammad",
+    "role": "translator and former refugee",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Changing Australia: Ali Corke and Ibrahim Mohammad on the power of kindness",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/changing-australia-ali-corke-and-ibrahim-mohammad-on-the-power-o/107477324",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/v9.mp3"
+  },
+  {
+    "run_at": "2026-12-09T06:48:06.105328+00:00",
+    "name": "Jonathan Green",
+    "role": "co-host",
+    "podcast": "Full Story",
+    "episode_title": "Why is AOC not running for president?",
+    "episode_link": "",
+    "audio_url": "https://flex.acast.com/audio.guim.co.uk/2026/12/09-16016-DA_AOC_0912_2026_LM_002.mp3"
+  },
+  {
+    "run_at": "2026-12-09T06:48:06.105328+00:00",
+    "name": "Claudia Long",
+    "role": "political reporter",
+    "podcast": "ABC Politics Now",
+    "episode_title": "The politics of cyber attacks",
+    "episode_link": "https://www.abc.net.au/listen/programs/politics-now/-the-politics-of-cyber-attacks-/107480530",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/f8.mp3"
+  }
+]

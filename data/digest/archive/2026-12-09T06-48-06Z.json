@@ -1,0 +1,422 @@
+{
+  "run_at": "2026-12-09T06:48:06.105328+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: The man China allegedly spied on",
+      "stories": [
+        {
+          "story": "China-linked cyber espionage allegations against an Australian citizen",
+          "start_time": "00:44",
+          "duration": "03:13",
+          "angle": "An Australian man living in Australia was allegedly spied on by China, highlighting widespread cyber security vulnerabilities.",
+          "voices": "Presenter (unnamed), Ted Hui, former Hong Kong politician (pre-recorded, interview); Hilda Sirc, AFP Deputy Commissioner (clip); Sally Sara, presenter (live).",
+          "tone": "Alarmed and serious, highlighting the pervasive threat of foreign interference.",
+          "emphasis": "Human impact and national security, focusing on the vulnerability of millions of Australians.",
+          "placement": "Lead item, extensive coverage.",
+          "evidence": "I will be very cautious because I don't know what they will do here."
+        },
+        {
+          "story": "Final report of the inquiry into racism, violence, and hate towards First Nations Australians",
+          "start_time": "01:26",
+          "duration": "00:43",
+          "angle": "First Nations Australians demand immediate action from the Prime Minister following the final inquiry report.",
+          "voices": "Presenter (unnamed), unnamed advocate (clip), Sally Sara, presenter (live).",
+          "tone": "Urgent and demanding, calling for government accountability.",
+          "emphasis": "Political pressure and systemic racism.",
+          "placement": "Second item.",
+          "evidence": "We need the Prime Minister out on this."
+        },
+        {
+          "story": "Allegations of Chinese espionage targeting Ted Hui",
+          "start_time": "03:17",
+          "duration": "04:30",
+          "angle": "Ted Hui discusses his experiences and concerns regarding alleged Chinese espionage in Australia.",
+          "voices": "Sally Sara, presenter (live); Ted Hui, former Hong Kong politician (pre-recorded, interview).",
+          "tone": "Concerned and investigative, examining the personal toll of alleged foreign spying.",
+          "emphasis": "Personal safety and international relations.",
+          "placement": "Third item.",
+          "evidence": "I've been in Australia now on my sixth year... in the past five years I would say in the early days I would be very cautious."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Changing Australia: Ali Corke and Ibrahim Mohammad on the power of kindness",
+      "stories": [
+        {
+          "story": "The power of kindness and humanitarian visa journeys",
+          "start_time": "00:02",
+          "duration": "09:30",
+          "angle": "Humanitarian journeys and the challenges refugees face navigating complex visa systems.",
+          "voices": "Sally Sara, presenter (live); Ali Corke, grandmother and volunteer, Rural Australians for Refugees (pre-recorded, interview); Ibrahim Mohammad, translator and former refugee (pre-recorded, interview).",
+          "tone": "Empathetic and reflective, focusing on personal resilience and community support.",
+          "emphasis": "Human stories, empathy, and the difficulties of the refugee experience.",
+          "placement": "Lead feature item.",
+          "evidence": "We were hours away from being handed over to the Taliban."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Australia Post suffers a fresh AI-fuelled hack",
+      "stories": [
+        {
+          "story": "Woolworths and Australia Post cyber attacks and data breaches",
+          "start_time": "00:00",
+          "duration": "02:30",
+          "angle": "Major Australian companies facing severe cyberattacks and data breaches affecting millions of customers.",
+          "voices": "Claire Harvey, presenter (live); Tony Burke, Home Affairs and Cyber Security Minister (clip).",
+          "tone": "Alarmed and cautious, warning of escalating digital threats.",
+          "emphasis": "Corporate security failures and consumer risks.",
+          "placement": "Lead item.",
+          "evidence": "Woolworths online shopping and rewards websites are spending a second nightmarish day on lockdown."
+        },
+        {
+          "story": "Inflation and government spending analysis by IMF",
+          "start_time": "01:16",
+          "duration": "00:58",
+          "angle": "Government spending driving inflation higher, according to independent economists at AMP.",
+          "voices": "Claire Harvey, presenter (live).",
+          "tone": "Critical of government fiscal policy.",
+          "emphasis": "Economic indicators and cost of living.",
+          "placement": "Second item.",
+          "evidence": "Government spending is driving inflation through the roof."
+        },
+        {
+          "story": "Chuck Schumer announces decision not to run for US President",
+          "start_time": "02:00",
+          "duration": "05:00",
+          "angle": "AOC and Chuck Schumer's political futures and the shifting landscape of American politics.",
+          "voices": "Claire Harvey, presenter (live); Jonathan Green, co-host (live); Alexandria Ocasio-Cortez, US Representative (clip).",
+          "tone": "Analytical and speculative.",
+          "emphasis": "Political strategy and leadership changes in the US.",
+          "placement": "Third item.",
+          "evidence": "Today I am declaring my intention to run for the United States Senate in 2028."
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "Why is AOC not running for president?",
+      "stories": [
+        {
+          "story": "Alexandria Ocasio-Cortez's political trajectory and future prospects",
+          "start_time": "00:00",
+          "duration": "10:00",
+          "angle": "Analyzing why Alexandria Ocasio-Cortez is focusing on the Senate rather than a presidential run, and her impact on American progressive politics.",
+          "voices": "Laura Murphy-Oates, presenter (live); Jonathan Green, guest commentator (live); Alexandria Ocasio-Cortez, US Representative (clip).",
+          "tone": "Analytical and conversational, exploring political strategy.",
+          "emphasis": "Career trajectory, mainstream appeal, and progressive politics.",
+          "placement": "Lead feature.",
+          "evidence": "Today I am declaring my intention to run for the United States Senate in 2028."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "The politics of cyber attacks",
+      "stories": [
+        {
+          "story": "Cyber security breaches impacting major Australian retailers and government response",
+          "start_time": "00:36",
+          "duration": "10:00",
+          "angle": "The increasing frequency of cyber attacks on Australian companies and the political implications for data security.",
+          "voices": "Patricia Karvelas, presenter (live); Claudia Long, political reporter (live); Andrew Hastie, Shadow Minister for Defence (clip).",
+          "tone": "Concerned and questioning of government preparedness.",
+          "emphasis": "Cyber security vulnerability, corporate accountability, and political blame.",
+          "placement": "Lead item.",
+          "evidence": "It now takes just over 30 minutes for bad actors to breach cyber vulnerabilities."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: AusPost hit by cyberattack",
+      "stories": [
+        {
+          "story": "Australia Post and Woolworths cyber attacks",
+          "start_time": "00:00",
+          "duration": "01:04",
+          "angle": "Millions of customer records accessed in cyber attacks on Australia Post and Woolworths.",
+          "voices": "Lucy Tassell, presenter (live); Samravi, presenter (live).",
+          "tone": "Informative and urgent.",
+          "emphasis": "Data breaches and consumer safety.",
+          "placement": "Lead item.",
+          "evidence": "Australia Post is apologizing and investigating after millions of customers and workers had their personal information stolen."
+        },
+        {
+          "story": "AFD electoral success in Germany",
+          "start_time": "01:05",
+          "duration": "00:51",
+          "angle": "Far-right AFD party gains power in Saxony-Anhalt, marking a significant political shift in Germany.",
+          "voices": "Lucy Tassell, presenter (live); Ulrich Siegmund, AFD politician (clip).",
+          "tone": "Objective and news-focused.",
+          "emphasis": "International political trends and rise of right-wing parties.",
+          "placement": "Second item.",
+          "evidence": "The AFD has taken power in the eastern state of Saxony-Anhalt."
+        },
+        {
+          "story": "US Navy suicide rates",
+          "start_time": "01:59",
+          "duration": "00:55",
+          "angle": "US Navy reports fourteen soldier suicides on duty, highlighting military mental health crises.",
+          "voices": "Lucy Tassell, presenter (live).",
+          "tone": "Solemn and concerned.",
+          "emphasis": "Military welfare and mental health.",
+          "placement": "Third item.",
+          "evidence": "The US Navy has revealed that 14 soldiers have died by suicide on duty."
+        }
+      ]
+    },
+    {
+      "podcast": "The Quickly",
+      "title": "Wednesday News Update | Cyberattacks Rock Australia & AOC's Next Move",
+      "stories": [
+        {
+          "story": "Cybersecurity breaches at Woolworths and Australia Post",
+          "start_time": "00:00",
+          "duration": "02:00",
+          "angle": "Escalating cyber security threats affecting major Australian institutions.",
+          "voices": "Presenter (unnamed, live).",
+          "tone": "Urgent and informative.",
+          "emphasis": "Cyber threats and personal data vulnerability.",
+          "placement": "Lead item.",
+          "evidence": "Woolworths online shopping and rewards websites are spending a second nightmarish day on lockdown."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Ted Hui",
+      "role": "former Hong Kong politician",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: The man China allegedly spied on",
+          "evidence": "I will be very cautious because I don't know what they will do here."
+        }
+      ]
+    },
+    {
+      "name": "Ali Corke",
+      "role": "grandmother and volunteer, Rural Australians for Refugees",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Ali Corke and Ibrahim Mohammad on the power of kindness",
+          "evidence": "(paraphrase) We became members of rural Australians for refugees and set up a branch."
+        }
+      ]
+    },
+    {
+      "name": "Ibrahim Mohammad",
+      "role": "translator and former refugee",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Ali Corke and Ibrahim Mohammad on the power of kindness",
+          "evidence": "We were hours away from being handed over to the Taliban."
+        }
+      ]
+    },
+    {
+      "name": "Jonathan Green",
+      "role": "co-host",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Why is AOC not running for president?",
+          "evidence": "(paraphrase) Many were wondering if she would choose the Senate."
+        }
+      ]
+    },
+    {
+      "name": "Claudia Long",
+      "role": "political reporter",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "The politics of cyber attacks",
+          "evidence": "(paraphrase) It now takes just over 30 minutes for bad actors to breach cyber vulnerabilities."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Woolworths",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AusPost hit by cyberattack"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Wednesday News Update | Cyberattacks Rock Australia & AOC's Next Move"
+        }
+      ]
+    },
+    {
+      "actor": "Australia Post",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AusPost hit by cyberattack"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Wednesday News Update | Cyberattacks Rock Australia & AOC's Next Move"
+        }
+      ]
+    },
+    {
+      "actor": "Alexandria Ocasio-Cortez, US Representative",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Why is AOC not running for president?"
+        }
+      ]
+    },
+    {
+      "actor": "Tony Burke, Home Affairs and Cyber Security Minister",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "The politics of cyber attacks"
+        }
+      ]
+    },
+    {
+      "actor": "Ted Hui, former Hong Kong politician",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: The man China allegedly spied on"
+        }
+      ]
+    },
+    {
+      "actor": "Hilda Sirc, AFP Deputy Commissioner",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: The man China allegedly spied on"
+        }
+      ]
+    },
+    {
+      "actor": "Chuck Schumer, US Senator",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        }
+      ]
+    },
+    {
+      "actor": "Andrew Hastie, Shadow Minister for Defence",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "The politics of cyber attacks"
+        }
+      ]
+    },
+    {
+      "actor": "Ulrich Siegmund, AFD politician",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AusPost hit by cyberattack"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Cyber Security Breaches and Data Theft in Australia",
+      "contrast": "News programs focused on the immediate consumer impact and corporate fallout, while political podcasts analyzed government policy failures and regulatory shortcomings.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "The politics of cyber attacks"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AusPost hit by cyberattack"
+        },
+        {
+          "podcast": "The Quickly",
+          "title": "Wednesday News Update | Cyberattacks Rock Australia & AOC's Next Move"
+        }
+      ]
+    },
+    {
+      "theme": "US Politics and Alexandria Ocasio-Cortez's Career",
+      "contrast": "Covered with an analytical lens on progressive political strategy versus Senate ambitions.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Australia Post suffers a fresh AI-fuelled hack"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Why is AOC not running for president?"
+        }
+      ]
+    },
+    {
+      "theme": "Foreign Interference and Espionage Allegations",
+      "contrast": "RN Breakfast focused on individual human impact and fear of state surveillance.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: The man China allegedly spied on"
+        }
+      ]
+    },
+    {
+      "theme": "Refugee Advocacy and Humanitarian Aid",
+      "contrast": "Focused on grassroots community support and personal survival stories.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: Ali Corke and Ibrahim Mohammad on the power of kindness"
+        }
+      ]
+    },
+    {
+      "theme": "International Politics and Rise of Far-Right Parties",
+      "contrast": "Briefly reported as a significant electoral milestone.",
+      "episodes": [
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: AusPost hit by cyberattack"
+        }
+      ]
+    }
+  ]
+}
