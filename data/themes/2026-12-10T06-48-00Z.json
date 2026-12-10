@@ -1,0 +1,38 @@
+[
+  {
+    "run_at": "2026-12-10T06:48:00.600446+00:00",
+    "theme": "Cyber Security and Digital Infrastructure Vulnerabilities",
+    "contrast": "ABC Radio National Breakfast focused on immediate corporate impacts and banking denial of service attacks, while The Front examined broader cyber threats across multiple major Australian companies.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Breakfast Wrap: Why Aussie companies are getting hacked",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast/107265402",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/a7.mp3"
+  },
+  {
+    "run_at": "2026-12-10T06:48:00.600446+00:00",
+    "theme": "Cyber Security and Digital Infrastructure Vulnerabilities",
+    "contrast": "ABC Radio National Breakfast focused on immediate corporate impacts and banking denial of service attacks, while The Front examined broader cyber threats across multiple major Australian companies.",
+    "podcast": "The Front",
+    "episode_title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US",
+    "episode_link": "https://omny.fm/shows/the-front/can-t-be-hands-off-pm-to-meet-ai-giants-in-us",
+    "audio_url": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/8e40029f-500b-4896-9365-ae580185858f/d43774a4-a422-4260-a18b-b51c00508419/audio.mp3?utm_source=Podcast&in_playlist=a0fa6243-dcf8-4a20-82ae-ae5801864ade"
+  },
+  {
+    "run_at": "2026-12-10T06:48:00.600446+00:00",
+    "theme": "Legal Battles Involving High-Profile Australians",
+    "contrast": "Full Story provided a deep-dive legal analysis of criminal indecent assault charges against Alan Jones, whereas The Front reported on the settlement of a high-net-worth family civil dispute involving Gina Rinehart.",
+    "podcast": "The Front",
+    "episode_title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US",
+    "episode_link": "https://omny.fm/shows/the-front/can-t-be-hands-off-pm-to-meet-ai-giants-in-us",
+    "audio_url": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/8e40029f-500b-4896-9365-ae580185858f/d43774a4-a422-4260-a18b-b51c00508419/audio.mp3?utm_source=Podcast&in_playlist=a0fa6243-dcf8-4a20-82ae-ae5801864ade"
+  },
+  {
+    "run_at": "2026-12-10T06:48:00.600446+00:00",
+    "theme": "Legal Battles Involving High-Profile Australians",
+    "contrast": "Full Story provided a deep-dive legal analysis of criminal indecent assault charges against Alan Jones, whereas The Front reported on the settlement of a high-net-worth family civil dispute involving Gina Rinehart.",
+    "podcast": "Full Story",
+    "episode_title": "Alan Jones on Trial: Closing arguments begin",
+    "episode_link": "",
+    "audio_url": "https://flex.acast.com/audio.guim.co.uk/2026/12/10-18106-FS_AJOT_10_DEC.mp3"
+  }
+]

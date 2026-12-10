@@ -1,0 +1,263 @@
+{
+  "run_at": "2026-12-10T06:48:00.600446+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Breakfast Wrap: Why Aussie companies are getting hacked",
+      "stories": [
+        {
+          "story": "National Australia Bank cyber attack and corporate data security",
+          "start_time": "00:39",
+          "duration": "01:12",
+          "angle": "Australia's corporate sector facing mounting cyber security vulnerabilities and government response",
+          "voices": "Lexi Metcalfe, host (live); Luke Siddum, Dunden (unconfirmed) (pre-recorded)",
+          "tone": "Alarmed and explanatory",
+          "emphasis": "Security threat and corporate vulnerability",
+          "placement": "Lead item",
+          "evidence": "\"There's been another hack. This time the National Australia Bank has been hit.\""
+        },
+        {
+          "story": "Disturbed denial of service attacks impacting NAB and other major institutions",
+          "start_time": "01:52",
+          "duration": "02:56",
+          "angle": "Technical breakdown and fallout of distributed denial of service attacks hitting Australian banks and retailers",
+          "voices": "Lexi Metcalfe, host (live); Paul Graham, CEO, Australia Post (pre-recorded); Amanda Bardwell, CEO, Woolworths (pre-recorded); Tony Burke, Minister for Home Affairs and Minister for Cyber Security (pre-recorded)",
+          "tone": "Investigative and urgent",
+          "emphasis": "Impact on consumers and institutional response",
+          "placement": "Second item",
+          "evidence": "\"NAB is back online this morning after an outage. It says was caused by a distributed denial of service attack.\""
+        },
+        {
+          "story": "Social media ban for under-16s and youth mental safety",
+          "start_time": "04:48",
+          "duration": "02:00",
+          "angle": "Political and social ramifications of Australia's social media restrictions for teenagers",
+          "voices": "Lexi Metcalfe, host (live); Sally Sara, presenter (pre-recorded)",
+          "tone": "Analytical and cautionary",
+          "emphasis": "Youth safety and regulation",
+          "placement": "Third item",
+          "evidence": "\"It's leaving a lot of young people feeling really unsafe.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "Albanese's 2026 report card",
+      "stories": [
+        {
+          "story": "Australian federal politics and Labor Party performance review",
+          "start_time": "00:08",
+          "duration": "05:00",
+          "angle": "Comprehensive review of the Albanese government's political standing and electoral prospects heading towards 2026",
+          "voices": "Sam Hawley, host (live); Patricia Karvelas, presenter (live); Frank Kelly, presenter (live)",
+          "tone": "Analytical and conversational",
+          "emphasis": "Political strategy and voter sentiment",
+          "placement": "Lead item",
+          "evidence": "\"Today the Australian people have voted for Australian values.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "What will the Nancy Grace Roman Space Telescope teach us about exoplanets?",
+      "stories": [
+        {
+          "story": "Nancy Grace Roman Space Telescope and exoplanet research",
+          "start_time": "00:02",
+          "duration": "05:10",
+          "angle": "Scientific breakthroughs expected from NASA's newest space telescope regarding the search for habitable planets",
+          "voices": "Sally Sara, host (live); Dr Jesse Christiansen, astrophysicist and chief scientist, NASA Exoplanet Science Institute (live)",
+          "tone": "Enthusiastic and educational",
+          "emphasis": "Scientific discovery and technological capability",
+          "placement": "Lead item",
+          "evidence": "\"We need to venture into space now and our universe is vast as ours.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Changing Australia: James McLennan on regenerating farming in schools",
+      "stories": [
+        {
+          "story": "Regenerative farming education and school garden programs",
+          "start_time": "00:01",
+          "duration": "08:15",
+          "angle": "Transforming school grounds into regenerative farms to educate students on sustainable agriculture",
+          "voices": "Sally Sara, host (live); James McLennan, founder, Farm My School (live)",
+          "tone": "Inspirational and practical",
+          "emphasis": "Sustainability, education, and community engagement",
+          "placement": "Lead item",
+          "evidence": "\"Turning parts of school yards into thriving market gardens.\""
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US",
+      "stories": [
+        {
+          "story": "Prime Minister Anthony Albanese's US meetings with artificial intelligence leaders",
+          "start_time": "00:07",
+          "duration": "03:10",
+          "angle": "Australia's regulatory approach to artificial intelligence as the Prime Minister engages with tech executives",
+          "voices": "Christie Cooper, host (live); Anthony Albanese, Prime Minister (clip)",
+          "tone": "Serious and policy-focused",
+          "emphasis": "Global regulation and national sovereignty",
+          "placement": "Lead item",
+          "evidence": "\"The AI giants can't be allowed to have more power than nation states.\""
+        },
+        {
+          "story": " Rinehart family legal battle settlement",
+          "start_time": "00:44",
+          "duration": "02:15",
+          "angle": "Conclusion of the protracted legal dispute involving Gina Rinehart and her family members",
+          "voices": "Christie Cooper, host (live)",
+          "tone": "Informational",
+          "emphasis": "High-net-worth family disputes and legal resolution",
+          "placement": "Second item",
+          "evidence": "\"A mammoth legal battle between Australia's richest person, Gina Rinehart, and her estranged children... has come to an end.\""
+        }
+      ]
+    },
+    {
+      "podcast": "Full Story",
+      "title": "Alan Jones on Trial: Closing arguments begin",
+      "stories": [
+        {
+          "story": "Alan Jones legal trial closing arguments and indecent assault allegations",
+          "start_time": "00:06",
+          "duration": "10:30",
+          "angle": "Detailed legal breakdown of closing arguments in the indecent assault trial of veteran broadcaster Alan Jones",
+          "voices": "Taylor Strano, host (live); Georgina Wright, prosecutor (clip)",
+          "tone": "Measured, somber, and legalistic",
+          "emphasis": "Judicial process, evidence evaluation, and public interest",
+          "placement": "Lead item",
+          "evidence": "\"New South Wales police have arrested veteran broadcaster Alan Jones following an investigation into alleged indecent assault.\""
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Dr Jesse Christiansen",
+      "role": "astrophysicist and chief scientist, NASA Exoplanet Science Institute",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "What will the Nancy Grace Roman Space Telescope teach us about exoplanets?",
+          "evidence": "We've designed it to have a much, much, much wider field of view. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "James McLennan",
+      "role": "founder, Farm My School",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Changing Australia: James McLennan on regenerating farming in schools",
+          "evidence": "I saw a disconnect between students and nature and the natural world. (paraphrase)"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Anthony Albanese, Prime Minister",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Albanese's 2026 report card"
+        },
+        {
+          "podcast": "The Front",
+          "title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US"
+        }
+      ]
+    },
+    {
+      "actor": "Alan Jones, broadcaster",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Alan Jones on Trial: Closing arguments begin"
+        }
+      ]
+    },
+    {
+      "actor": "Gina Rinehart, mining magnate",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US"
+        }
+      ]
+    },
+    {
+      "actor": "Paul Graham, CEO, Australia Post",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Why Aussie companies are getting hacked"
+        }
+      ]
+    },
+    {
+      "actor": "Amanda Bardwell, CEO, Woolworths",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Why Aussie companies are getting hacked"
+        }
+      ]
+    },
+    {
+      "actor": "Tony Burke, Minister for Home Affairs and Minister for Cyber Security",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Why Aussie companies are getting hacked"
+        }
+      ]
+    },
+    {
+      "actor": "Georgina Wright, prosecutor",
+      "episodes": [
+        {
+          "podcast": "Full Story",
+          "title": "Alan Jones on Trial: Closing arguments begin"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Cyber Security and Digital Infrastructure Vulnerabilities",
+      "contrast": "ABC Radio National Breakfast focused on immediate corporate impacts and banking denial of service attacks, while The Front examined broader cyber threats across multiple major Australian companies.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Breakfast Wrap: Why Aussie companies are getting hacked"
+        },
+        {
+          "podcast": "The Front",
+          "title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US"
+        }
+      ]
+    },
+    {
+      "theme": "Legal Battles Involving High-Profile Australians",
+      "contrast": "Full Story provided a deep-dive legal analysis of criminal indecent assault charges against Alan Jones, whereas The Front reported on the settlement of a high-net-worth family civil dispute involving Gina Rinehart.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Can\u2019t be hands off\u2019: PM to meet AI giants in US"
+        },
+        {
+          "podcast": "Full Story",
+          "title": "Alan Jones on Trial: Closing arguments begin"
+        }
+      ]
+    }
+  ]
+}
