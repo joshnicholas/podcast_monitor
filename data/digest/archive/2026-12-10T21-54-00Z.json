@@ -1,0 +1,390 @@
+{
+  "run_at": "2026-12-10T21:54:00.259017+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Governments, banks and business scrambling to contain cyber threat",
+      "stories": [
+        {
+          "story": "Wave of cyber attacks hitting Australian companies and government departments",
+          "start_time": "00:14",
+          "duration": "03:45",
+          "angle": "A critical turning point where businesses are urged to deploy emergency fixes amidst an escalating threat.",
+          "voices": "Jim Chalmers (Treasurer), Andrew Wood (Professor of Cyber Security, Edith Cowan University), Paul Maggin (Director, University of Western Australia's Public Policy Institute), and Patricia Sparrow (CEO, Council on the Ageing Australia). Host Isabella Higgins maintains an explanatory tone.",
+          "tone": "Alarmed and urgent, highlighting severe vulnerabilities across banking, business, and government.",
+          "emphasis": "High focus on immediate threat mitigation, corporate responsibility, and data privacy.",
+          "placement": "Lead item, receiving significant airtime in the bulletin.",
+          "evidence": "Chalmers: \"we need to prepare for the growing threat of AI powered cyber attacks.\""
+        },
+        {
+          "story": "Jensen Huang congressional hearing on AI and national security risks",
+          "start_time": "03:55",
+          "duration": "03:00",
+          "angle": "NVIDIA CEO facing tough scrutiny on Capitol Hill regarding AI chips and national security risks.",
+          "voices": "Jensen Huang (CEO, NVIDIA) and Isabelle Higgins (Host).",
+          "tone": "Explanatory and cautious.",
+          "emphasis": "Focus on the geopolitical implications of AI technology and international security.",
+          "placement": "Second item in the bulletin.",
+          "evidence": "Higgins: \"Nvidia's scandal-plagued CEO Jensen Huang is back on Capitol Hill for another grilling at a secretive closed-door hearing.\""
+        },
+        {
+          "story": "Mid-year budget update and government spending pressures",
+          "start_time": "06:58",
+          "duration": "04:30",
+          "angle": "Treasurer Jim Chalmers announcing billions in budget cuts to reign in spending amidst inflation.",
+          "voices": "Jim Chalmers (Treasurer) and Jane Norman (Political Reporter).",
+          "tone": "Analytical and sober.",
+          "emphasis": "Focus on economic constraints, fiscal repair, and savings measures.",
+          "placement": "Third item in the bulletin.",
+          "evidence": "Chalmers: \"We need to restrain spending and find savings amid rising inflation and slow economic growth.\""
+        },
+        {
+          "story": "Bondi attack aftermath and reconciliation efforts",
+          "start_time": "16:05",
+          "duration": "01:10",
+          "angle": "The aftermath of the Bondi terror attack and the pursuit of healing and reconciliation.",
+          "voices": "Shawn Tarik Goodwin (Host), Abdullah Ashraf, and Simone Abel.",
+          "tone": "Somber and reflective.",
+          "emphasis": "Human impact and community resilience.",
+          "placement": "Fourth item in the bulletin.",
+          "evidence": "Goodwin: \"They are a model for the nation, showing healing and trying to build a better life.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Political panel: Cyber tsunami and budget updates",
+      "stories": [
+        {
+          "story": "Political panel discussing cyber security threats and government responses",
+          "start_time": "00:00",
+          "duration": "08:15",
+          "angle": "An analytical discussion on how Australia is managing escalating cyber attacks and infrastructure vulnerabilities.",
+          "voices": "Patricia Karvelas (Host), Anna Henderson (Chief Political Correspondent, SBS World News), and Shane Wright (Senior Economics Correspondent, The Age and Sydney Morning Herald).",
+          "tone": "Conversational yet serious, focusing on policy failures and systemic risks.",
+          "emphasis": "Process, government preparedness, and economic fallout.",
+          "placement": "Lead item.",
+          "evidence": "Karvelas: \"The cyber attacks are going to come thick and fast, and that is happening around the whole world.\""
+        },
+        {
+          "story": "Mid-year budget update analysis and spending cuts",
+          "start_time": "08:15",
+          "duration": "06:00",
+          "angle": "Breakdown of the federal government's mid-year economic and fiscal outlook (MYEFO).",
+          "voices": "Patricia Karvelas (Host), Shane Wright, and Jim Chalmers (Treasurer - via grabs).",
+          "tone": "Analytical and questioning.",
+          "emphasis": "Fiscal discipline, inflation impact, and political viability of savings.",
+          "placement": "Second item.",
+          "evidence": "Wright: \"The government is trying to balance fiscal repair with cost-of-living pressures, but it's a tight rope.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Outgoing eSafety Commissioner reflects on social media ban, one year on",
+      "stories": [
+        {
+          "story": "Outgoing eSafety Commissioner reflects on the social media ban for under-16s",
+          "start_time": "00:01",
+          "duration": "08:30",
+          "angle": "Reviewing the impact and challenges of the social media ban one year after implementation.",
+          "voices": "Patricia Karvelas (Host), Julie Inman Grant (Outgoing eSafety Commissioner - inferred role), and youth representatives via audio grabs.",
+          "tone": "Reflective and evaluative.",
+          "emphasis": "Regulatory effectiveness, youth impact, and platform compliance.",
+          "placement": "Lead item.",
+          "evidence": "Karvelas: \"It's been 12 months since the implementation of the social media ban for children under the age of 16.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Treasurer defends timeline of spending cuts",
+      "stories": [
+        {
+          "story": "Treasurer Jim Chalmers defends the timeline of MYEFO spending cuts",
+          "start_time": "00:00",
+          "duration": "09:00",
+          "angle": "Challenging the government on why major spending cuts won't take effect until 2028.",
+          "voices": "Patricia Karvelas (Host) and Jim Chalmers (Treasurer).",
+          "tone": "Adversarial and direct; Karvelas presses Chalmers on economic timelines.",
+          "emphasis": "Deficit reduction timeline, economic forecasts, and political accountability.",
+          "placement": "Lead item.",
+          "evidence": "Karvelas: \"Why do these cuts take so long to take effect? People are hurting now.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Is Gadi Eisenkot about to become Israel's next Prime Minister?",
+      "stories": [
+        {
+          "story": "Israeli political landscape and potential leadership change involving Gadi Eisenkot",
+          "start_time": "00:01",
+          "duration": "09:15",
+          "angle": "Assessing the political viability and diplomatic implications of Gadi Eisenkot potentially succeeding Benjamin Netanyahu.",
+          "voices": "Patricia Karvelas (Host) and Mark Goldberg (Editor-in-Chief, UN Dispatch).",
+          "tone": "Analytical and international affairs-focused.",
+          "emphasis": "Geopolitical stability, coalition politics, and regional security.",
+          "placement": "Lead item.",
+          "evidence": "Goldberg: \"Eisenkot represents a significant shift in Israeli politics at a very critical juncture.\""
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "National Cyber Security Coordinator: number of cyber attacks 'unprecedented'",
+      "stories": [
+        {
+          "story": "National Cyber Security Coordinator warns of unprecedented cyber attacks",
+          "start_time": "00:00",
+          "duration": "09:30",
+          "angle": "Government warning on the rising frequency and sophistication of cyber threats against Australian businesses.",
+          "voices": "Patricia Karvelas (Host) and Lieutenant General Michelle McGuinness (National Cyber Security Coordinator).",
+          "tone": "Urgent and cautionary.",
+          "emphasis": "National security, defensive measures, and corporate preparedness.",
+          "placement": "Lead item.",
+          "evidence": "McGuinness: \"The scale and frequency of cyber attacks we are seeing right now are truly unprecedented.\""
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Andrew Mountbatten-Windsor in court as Harry courts \u2018reconciliation\u2019",
+      "stories": [
+        {
+          "story": "Prince Andrew's ongoing legal battles and Prince Harry's public statements on reconciliation",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Tabloid scrutiny and public perception of royal family members facing legal and interpersonal turmoil.",
+          "voices": "Claire Harvey (Host), Jacqueline Magnay (Royal Correspondent), and Shane Wright.",
+          "tone": "Investigative and sensationalist.",
+          "emphasis": "Media coverage, public relations, and royal family dynamics.",
+          "placement": "Lead item.",
+          "evidence": "Harvey: \"Prince Andrew is back in court while Prince Harry continues his public push for reconciliation.\""
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Oz",
+      "title": "Australia's week of cyber attacks",
+      "stories": [
+        {
+          "story": "Summary of Australia's tumultuous week of major cyber attacks on corporate and retail entities",
+          "start_time": "00:00",
+          "duration": "10:00",
+          "angle": "Recapping the unprecedented wave of cyber security breaches affecting major Australian brands.",
+          "voices": "Sam Kozlowski (Host) and Billy Fitzsimons (Co-host).",
+          "tone": "Informative and conversational.",
+          "emphasis": "Consumer impact, corporate vulnerability, and digital safety.",
+          "placement": "Lead item.",
+          "evidence": "Kozlowski: \"It has been a massive week for cyber attacks across multiple major Australian companies.\""
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Jim Chalmers",
+      "role": "Treasurer",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat",
+          "evidence": "we need to prepare for the growing threat of AI powered cyber attacks."
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Treasurer defends timeline of spending cuts",
+          "evidence": "we are seeing a deliberate effort to rein in spending while protecting cost of living measures."
+        }
+      ]
+    },
+    {
+      "name": "Andrew Wood",
+      "role": "Professor of Cyber Security, Edith Cowan University",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat",
+          "evidence": "bad actors are using AI to rapidly discover and exploit weaknesses."
+        }
+      ]
+    },
+    {
+      "name": "Paul Maggin",
+      "role": "Director, University of Western Australia's Public Policy Institute",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat",
+          "evidence": "this is a turning point for how privacy and data are handled by corporations."
+        }
+      ]
+    },
+    {
+      "name": "Patricia Sparrow",
+      "role": "CEO, Council on the Ageing Australia",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat",
+          "evidence": "older Australians are disproportionately affected by data breaches."
+        }
+      ]
+    },
+    {
+      "name": "Anna Henderson",
+      "role": "Chief Political Correspondent, SBS World News",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Political panel: Cyber tsunami and budget updates",
+          "evidence": "the government is under immense pressure to show it has a grip on national security."
+        }
+      ]
+    },
+    {
+      "name": "Shane Wright",
+      "role": "Senior Economics Correspondent, The Age and Sydney Morning Herald",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Political panel: Cyber tsunami and budget updates",
+          "evidence": "the economic costs of these cyber attacks are starting to ripple through the broader economy."
+        }
+      ]
+    },
+    {
+      "name": "Julie Inman Grant",
+      "role": "Outgoing eSafety Commissioner",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Outgoing eSafety Commissioner reflects on social media ban, one year on",
+          "evidence": "we have seen significant shifts in online behavior among teenagers."
+        }
+      ]
+    },
+    {
+      "name": "Mark Goldberg",
+      "role": "Editor-in-Chief, UN Dispatch",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Is Gadi Eisenkot about to become Israel's next Prime Minister?",
+          "evidence": "Eisenkot represents a moderate voice at a very volatile time."
+        }
+      ]
+    },
+    {
+      "name": "Michelle McGuinness",
+      "role": "National Cyber Security Coordinator",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "National Cyber Security Coordinator: number of cyber attacks 'unprecedented'",
+          "evidence": "the threat environment is dynamic and constantly evolving."
+        }
+      ]
+    },
+    {
+      "name": "Jacqueline Magnay",
+      "role": "Royal Correspondent",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Andrew Mountbatten-Windsor in court as Harry courts \u2018reconciliation\u2019",
+          "evidence": "the royal family continues to navigate unprecedented public relations crises."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Jim Chalmers",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Political panel: Cyber tsunami and budget updates"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Treasurer defends timeline of spending cuts"
+        }
+      ]
+    },
+    {
+      "actor": "Jensen Huang",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat"
+        }
+      ]
+    },
+    {
+      "actor": "Andrew Mountbatten-Windsor",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Andrew Mountbatten-Windsor in court as Harry courts \u2018reconciliation\u2019"
+        }
+      ]
+    },
+    {
+      "actor": "Prince Harry",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Andrew Mountbatten-Windsor in court as Harry courts \u2018reconciliation\u2019"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Cyber Security Threats",
+      "contrast": "AM focused on immediate corporate fixes, while RN Breakfast and Daily Oz examined the broader systemic and economic impacts.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Political panel: Cyber tsunami and budget updates"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "National Cyber Security Coordinator: number of cyber attacks 'unprecedented'"
+        },
+        {
+          "podcast": "Daily Oz",
+          "title": "Australia's week of cyber attacks"
+        }
+      ]
+    },
+    {
+      "theme": "Mid-Year Economic and Fiscal Outlook (MYEFO)",
+      "contrast": "AM highlighted the government's fiscal repair strategy, whereas RN Breakfast intensely interrogated the timeline of spending cuts.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Governments, banks and business scrambling to contain cyber threat"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Political panel: Cyber tsunami and budget updates"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Treasurer defends timeline of spending cuts"
+        }
+      ]
+    }
+  ]
+}
