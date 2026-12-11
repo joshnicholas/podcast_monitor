@@ -62,12 +62,17 @@ Referring to episodes
   reword or abbreviate it.
 
 Identifying people
-- Give every person a full name and role: first name, surname and current title
-  or affiliation (e.g. "Jim Chalmers, Treasurer"; "Sussan Ley, Opposition Leader";
-  "Dr Jane Smith, epidemiologist, University of Sydney").
-- Work out names and roles from how people are introduced, addressed, referred to
-  or signed off. These clues are often spread across an episode: a guest may be
-  introduced as "the Treasurer" and only named later, or the reverse. Combine them.
+- Give every person a full name, role/title, and institution: first name and
+  surname; their current title (e.g. "Treasurer", "Opposition Leader",
+  "epidemiologist"); and, separately, the organisation or employer they're
+  affiliated with (e.g. "University of Sydney", "Reserve Bank of Australia"),
+  if any. Leave institution blank for someone whose only affiliation is
+  implied by their title, such as an elected politician or a show's regular
+  host.
+- Work out names, roles and institutions from how people are introduced,
+  addressed, referred to or signed off. These clues are often spread across an
+  episode: a guest may be introduced as "the Treasurer" and only named later,
+  or the reverse. Combine them.
 - If the audio gives only part of an identity (a surname, a first name, or a
   role with no name), you may complete it from general knowledge only when the
   match is unambiguous for the time and context. Mark it "(inferred)". If it is
@@ -244,7 +249,15 @@ _INTERVIEWEE_SCHEMA = types.Schema(
         "role": types.Schema(
             type=types.Type.STRING,
             description="The person's role or title only, e.g. 'Treasurer'. Never repeat "
-            "their name here.",
+            "their name here, and never put their institution here — that belongs in "
+            "the separate 'institution' field below.",
+        ),
+        "institution": types.Schema(
+            type=types.Type.STRING,
+            description="The organisation or employer the person is affiliated with, "
+            "e.g. 'University of Sydney' or 'Reserve Bank of Australia'. Leave blank "
+            "if they have none beyond what their role already implies (e.g. an "
+            "elected politician, or a show's regular host).",
         ),
         "episodes": types.Schema(type=types.Type.ARRAY, items=_INTERVIEWEE_EPISODE_SCHEMA),
     },
@@ -456,26 +469,52 @@ def _html_list(items):
     return "<ul>" + "".join(f"<li>{item}</li>" for item in items) + "</ul>"
 
 
-def _html_interviewees_list(interviewees):
-    # Renders both the current {name, role, episodes} shape and plain strings
-    # from digest archive files written before this schema existed.
-    items = []
+def _person_label(person):
+    name = person.get("name", "")
+    # Prefer institution over role/title to keep entries short; older records
+    # (and the model, occasionally) have no separate institution, so fall back
+    # to role. The model occasionally folds the role into "name" as well as
+    # filling the separate "role" field, which would otherwise print it twice.
+    suffix = person.get("institution") or person.get("role", "")
+    return f"{name}, {suffix}" if suffix and suffix.lower() not in name.lower() else name
+
+
+def _html_interviewees_list(interviewees, episodes):
+    # Groups people under the podcast(s) they appeared on, instead of naming
+    # the podcast after every person. Also renders plain strings from digest
+    # archive files written before the {name, role, episodes} schema existed —
+    # those predate per-episode podcast data, so they can't be grouped.
+    podcast_order = []
+    for episode in episodes or []:
+        podcast = episode.get("podcast", "") if isinstance(episode, dict) else ""
+        if podcast and podcast not in podcast_order:
+            podcast_order.append(podcast)
+
+    by_podcast = {}
+    plain = []
     for person in interviewees:
         if isinstance(person, str):
-            items.append(person)
+            plain.append(person)
             continue
-        podcasts = "; ".join(
-            dict.fromkeys(
-                f"<i>{ref.get('podcast', '')}</i>" for ref in person.get("episodes", []) if isinstance(ref, dict)
-            )
+        label = _person_label(person)
+        podcasts = dict.fromkeys(
+            ref.get("podcast", "") for ref in person.get("episodes", []) if isinstance(ref, dict) and ref.get("podcast")
         )
-        name = person.get("name", "")
-        role = person.get("role", "")
-        # The model occasionally folds the role into "name" as well as filling
-        # the separate "role" field, which would otherwise print it twice.
-        label = f"{name}, {role}" if role and role.lower() not in name.lower() else name
-        items.append(f"{label} ({podcasts})" if podcasts else label)
-    return _html_list(items)
+        for podcast in podcasts:
+            if podcast not in podcast_order:
+                podcast_order.append(podcast)
+            labels = by_podcast.setdefault(podcast, [])
+            if label not in labels:
+                labels.append(label)
+
+    sections = [
+        f"<p><strong><i>{podcast}</i></strong></p>{_html_list(by_podcast[podcast])}"
+        for podcast in podcast_order
+        if by_podcast.get(podcast)
+    ]
+    if plain:
+        sections.append(_html_list(plain))
+    return "".join(sections)
 
 
 def _html_themes_list(themes):
@@ -552,7 +591,8 @@ def build_digest_feed_xml(archive_dir):
 
         description = (
             f"<p><strong>Key Themes:</strong></p>{_html_themes_list(record.get('themes', []))}"
-            f"<p><strong>Interviewees:</strong></p>{_html_interviewees_list(record.get('interviewees', []))}"
+            f"<p><strong>Interviewees:</strong></p>"
+            f"{_html_interviewees_list(record.get('interviewees', []), record.get('episodes', []))}"
             f"<p><strong>Key Actors:</strong></p>{_html_actors_list(record.get('actors', []))}"
             f"<p><strong>Episodes in this run:</strong></p>{_html_episode_breakdown(record.get('episodes', []))}"
         )
@@ -642,6 +682,7 @@ def write_parquet_outputs(analysis, processed_entries, run_at):
                     "run_at": run_at.isoformat(),
                     "name": person["name"],
                     "role": person.get("role", ""),
+                    "institution": person.get("institution", ""),
                     "podcast": entry["podcast"],
                     "episode_title": entry["title"],
                     "episode_link": entry.get("link", ""),
