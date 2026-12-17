@@ -1,0 +1,335 @@
+{
+  "run_at": "2026-12-17T21:54:17.224301+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Woolies supply chain still disrupted by cyber attacks",
+      "stories": [
+        {
+          "story": "Woolworths supply chain disruption due to cyber attacks",
+          "start_time": "00:07",
+          "duration": "03:30",
+          "angle": "Woolworths struggling to keep shelves stocked ahead of Christmas due to recent cyber attacks",
+          "voices": "Rachel McKenzie (CEO, Berries Australia) pre-recorded; Michael Crauero (CEO, Fruit Growers Victoria) pre-recorded; Michael Garran (CEO, National Farmers Federation) pre-recorded; Dr Elizabeth Jackson (Supply Chain Expert, Curtin University) pre-recorded",
+          "tone": "Explanatory and concerned, focusing on logistical failures and cost pressures",
+          "emphasis": "Supply chain bottlenecks, perishables going to waste, and lack of information for suppliers",
+          "placement": "Lead item",
+          "evidence": "We are still getting berries through to customers all over Australia."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report",
+      "stories": [
+        {
+          "story": "Antisemitism Royal Commission report and tech company accountability",
+          "start_time": "00:00",
+          "duration": "05:00",
+          "angle": "Antisemitism and social cohesion report release, focusing on tech company accountability and online hate",
+          "voices": "Josh Burns (Labor MP for Macnamara) live interview; Virginia Bell (Former High Court Justice) mentioned",
+          "tone": "Adversarial yet respectful, highlighting community anxiety and a call for decisive reform",
+          "emphasis": "Community safety, rise in antisemitism, and regulatory failure of social media platforms",
+          "placement": "Lead item",
+          "evidence": "(paraphrase) Josh Burns said the Royal Commission must lead to positive change and greater accountability."
+        },
+        {
+          "story": "Woolworths cyber attack and supply chain chaos",
+          "start_time": "05:00",
+          "duration": "04:30",
+          "angle": "Woolworths supply chain crippled by cyber attacks just before Christmas",
+          "voices": "David Leaney (International Supply Chain Management Specialist, Australian National University) live interview",
+          "tone": "Explanatory and analytical, examining systemic vulnerabilities in modern retail logistics",
+          "emphasis": "Automation failures, manual workarounds, and economic impact on growers",
+          "placement": "Second item",
+          "evidence": "(paraphrase) David Leaney described the situation as unprecedented and chaotic."
+        },
+        {
+          "story": "Tasmanian stadium development contract",
+          "start_time": "09:30",
+          "duration": "03:30",
+          "angle": "Tasmanian government signing the Macquarie Point stadium contract despite widespread public opposition",
+          "voices": "Jeremy Rockliff (Premier of Tasmania) mentioned; Christy Johnson (State MP) live interview",
+          "tone": "Critical of the government's priorities amidst cost-of-living pressures",
+          "emphasis": "State debt, community backlash, and intergenerational financial burden",
+          "placement": "Third item",
+          "evidence": "(paraphrase) Christy Johnson argued that Tasmanians are overwhelmingly concerned about the stadium's cost."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Israeli strike kills four UN peacekeepers in Syria",
+      "stories": [
+        {
+          "story": "Israeli strike kills UN peacekeepers in Syria",
+          "start_time": "00:00",
+          "duration": "04:00",
+          "angle": "Condemnation of an Israeli military strike that killed UN peacekeepers in southern Syria",
+          "voices": "Ant\u00f3nio Guterres (UN Secretary-General) mentioned; Mirav Zonshein (Senior Israel Analyst, International Crisis Group) live interview",
+          "tone": "Alarmed and analytical, focusing on escalating regional conflict",
+          "emphasis": "Violation of international law, risks of military escalation, and civilian impact",
+          "placement": "Lead item",
+          "evidence": "(paraphrase) Mirav Zonshein discussed the strategic implications of the strike on UN personnel."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Tasmanian government set to sign stadium development contract",
+      "stories": [
+        {
+          "story": "Tasmanian stadium contract signing",
+          "start_time": "00:00",
+          "duration": "05:00",
+          "angle": "Tasmanian government pushing ahead with the controversial stadium contract",
+          "voices": "Jeremy Rockliff (Premier of Tasmania) mentioned; Christy Johnson (State MP) live interview",
+          "tone": "Sceptical and urgent regarding government spending and public dissent",
+          "emphasis": "Financial risk, health and education funding trade-offs, and lack of consultation",
+          "placement": "Lead item",
+          "evidence": "(paraphrase) Christy Johnson questioned the economic viability of the stadium project."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "President Trump rebuked by own party in Congress over Epstein files",
+      "stories": [
+        {
+          "story": "US Congress overrides Trump veto on Epstein files",
+          "start_time": "00:00",
+          "duration": "06:00",
+          "angle": "Republican lawmakers breaking ranks with Donald Trump to override his veto on the Epstein files transparency bill",
+          "voices": "Donald Trump (US President) mentioned; Robert Jimison (Congressional Correspondent, New York Times) live interview; Hakeem Jeffries (House Minority Leader) recorded grab",
+          "tone": "Explanatory and political, highlighting rare bipartisan unity against executive overreach",
+          "emphasis": "Congressional defiance, transparency, and political fallout for the Trump administration",
+          "placement": "Lead item",
+          "evidence": "(paraphrase) Robert Jimison detailed the significance of Congress overriding the presidential veto."
+        },
+        {
+          "story": "Threats to bird species and conservation in Western Australia",
+          "start_time": "06:00",
+          "duration": "05:00",
+          "angle": "Decline of native bird populations due to habitat loss in the southwest of Western Australia",
+          "voices": "Andrew Green (Bird Watcher) live interview; local conservation volunteers mentioned",
+          "tone": "Appealing and environmental, focusing on grassroots conservation efforts",
+          "emphasis": "Biodiversity loss, citizen science, and local conservation initiatives",
+          "placement": "Second item",
+          "evidence": "(paraphrase) Andrew Green noted a significant drop in native bird sightings."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC News Daily",
+      "title": "The anatomy of a cyber attack",
+      "stories": [
+        {
+          "story": "Anatomy of modern cyber attacks and supply chain vulnerabilities",
+          "start_time": "00:00",
+          "duration": "10:00",
+          "angle": "Deep dive into how cyber attacks paralyze major corporate supply chains and retail networks",
+          "voices": "Michael Schubridge (Former Deputy Director, Australian Strategic Policy Institute) live interview",
+          "tone": "Analytical and cautionary, emphasizing the growing sophistication of cyber threats",
+          "emphasis": "Corporate cybersecurity preparedness, economic disruption, and national security implications",
+          "placement": "Lead item",
+          "evidence": "(paraphrase) Michael Schubridge explained how modern cyber attacks exploit complex integrated networks."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Josh Burns",
+      "role": "Member of Parliament for Macnamara",
+      "institution": "Australian Parliament",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report",
+          "evidence": "We need greater accountability for tech companies."
+        }
+      ]
+    },
+    {
+      "name": "David Leaney",
+      "role": "Supply Chain Management Specialist",
+      "institution": "Australian National University",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report",
+          "evidence": "We are still getting supplies through to customers."
+        }
+      ]
+    },
+    {
+      "name": "Christy Johnson",
+      "role": "State Member",
+      "institution": "Parliament of Tasmania",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report",
+          "evidence": "(paraphrase) Tasmanians are overwhelmingly concerned about the stadium."
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Tasmanian government set to sign stadium development contract",
+          "evidence": "We have seen consistent opposition across the state."
+        }
+      ]
+    },
+    {
+      "name": "Mirav Zonshein",
+      "role": "Senior Israel Analyst",
+      "institution": "International Crisis Group",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Israeli strike kills four UN peacekeepers in Syria",
+          "evidence": "This strike marks a dangerous escalation in the region."
+        }
+      ]
+    },
+    {
+      "name": "Robert Jimison",
+      "role": "Congressional Correspondent",
+      "institution": "New York Times",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "President Trump rebuked by own party in Congress over Epstein files",
+          "evidence": "Lawmakers broke ranks to override the presidential veto."
+        }
+      ]
+    },
+    {
+      "name": "Andrew Green",
+      "role": "Bird Watcher",
+      "institution": "",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "President Trump rebuked by own party in Congress over Epstein files",
+          "evidence": "We are seeing fewer birds in our local area."
+        }
+      ]
+    },
+    {
+      "name": "Michael Schubridge",
+      "role": "Former Deputy Director",
+      "institution": "Australian Strategic Policy Institute",
+      "episodes": [
+        {
+          "podcast": "ABC News Daily",
+          "title": "The anatomy of a cyber attack",
+          "evidence": "Cyber attacks are becoming more sophisticated and targeted."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Woolworths",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolies supply chain still disrupted by cyber attacks"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report"
+        },
+        {
+          "podcast": "ABC News Daily",
+          "title": "The anatomy of a cyber attack"
+        }
+      ]
+    },
+    {
+      "actor": "Donald Trump",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "President Trump rebuked by own party in Congress over Epstein files"
+        }
+      ]
+    },
+    {
+      "actor": "Jeremy Rockliff",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Tasmanian government set to sign stadium development contract"
+        }
+      ]
+    },
+    {
+      "actor": "Ant\u00f3nio Guterres",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Israeli strike kills four UN peacekeepers in Syria"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Supply chain disruptions and cyber attacks",
+      "contrast": "AM focused on immediate retail and grocery shortages, while RN Breakfast and News Daily explored the broader systemic and strategic risks to national supply chains.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Woolies supply chain still disrupted by cyber attacks"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report"
+        },
+        {
+          "podcast": "ABC News Daily",
+          "title": "The anatomy of a cyber attack"
+        }
+      ]
+    },
+    {
+      "theme": "Tasmanian stadium controversy",
+      "contrast": "RN Breakfast focused on financial sustainability and community backlash against the government's priorities.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Tasmanian government set to sign stadium development contract"
+        }
+      ]
+    },
+    {
+      "theme": "Antisemitism and social cohesion",
+      "contrast": "RN Breakfast focused on the impending Royal Commission report and the need for tech platform regulation.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Burns calls for greater accountability for tech companies ahead of Antisemitism Royal Commission report"
+        }
+      ]
+    },
+    {
+      "theme": "US Congressional veto override",
+      "contrast": "RN Breakfast highlighted bipartisan unity and the political rebuke of President Trump.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "President Trump rebuked by own party in Congress over Epstein files"
+        }
+      ]
+    }
+  ]
+}
