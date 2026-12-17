@@ -64,14 +64,24 @@ Run from the repo root — `--source scripts` builds the container straight from
 `scripts/Dockerfile` via Cloud Build, no manual image build/push needed:
 
 ```bash
+GH_OWNER=$(git remote get-url origin | sed -E 's#^.*[:/]([^/]+)/[^/]+(\.git)?$#\1#')
+
 gcloud run jobs deploy podcast-monitor \
   --source scripts \
   --region australia-southeast1 \
   --set-secrets GEMINI_API_KEY=gemini-api-key:latest,GITHUB_TOKEN=github-token:latest \
-  --set-env-vars GITHUB_OWNER=YOUR_GH_USERNAME,GITHUB_REPO=podcast_monitor,GITHUB_BRANCH=main \
+  --set-env-vars GITHUB_OWNER="$GH_OWNER",GITHUB_REPO=podcast_monitor,GITHUB_BRANCH=main \
   --max-retries 1 \
   --task-timeout 900
 ```
+
+`GITHUB_OWNER` is derived from this repo's own `origin` remote rather than typed by
+hand — `--set-env-vars` on `deploy` replaces *all* env vars on the job, so a literal
+placeholder pasted here instead of a real username silently breaks every scheduled run
+(it did, from 2026-12-11 to 2026-12-17: every clone failed with "repository not found"
+until someone noticed and fixed the env var by hand). If you ever do need to override
+it manually, double-check the value before running the command — don't copy an example
+username verbatim.
 
 Re-run the same command whenever you change `scripts/monitor.py` or `scripts/config.py`
 — it rebuilds the image and updates the job in place.
@@ -176,3 +186,8 @@ test branch first if you don't want a local test run landing commits on `main`.
   covers a few short runs a day; Gemini usage is the real cost driver — check
   [Cloud Billing](https://console.cloud.google.com/billing) if it seems off from the
   ~$0.02-0.03/episode estimate (Flash-Lite tier).
+- **Silent failures**: a Cloud Monitoring alert policy ("podcast-monitor job execution
+  failed") emails on any failed execution (`run.googleapis.com/job/completed_execution_count`
+  with `result=failed`), so a broken deploy doesn't go unnoticed for days like it did
+  2026-12-11 through 2026-12-17. Check/update it with
+  `gcloud beta monitoring policies list` / `gcloud beta monitoring channels list`.
