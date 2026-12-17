@@ -1,0 +1,410 @@
+{
+  "run_at": "2026-12-17T08:57:11.533878+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Do we need tougher laws to protect data?",
+      "stories": [
+        {
+          "story": "Woolworths online shopping services disrupted following a cyber attack.",
+          "start_time": "00:15",
+          "duration": "03:15",
+          "angle": "Woolworths customers face lengthy delays due to a cyber attack impacting supply chains.",
+          "voices": "Cameron Wilson, National AI Reporter, Australian Broadcasting Corporation (live); Woolworths (unvoiced statement/press release)",
+          "tone": "Alarmed and explanatory, focusing on consumer impact and corporate vulnerability.",
+          "emphasis": "Human impact, supply chain disruption, and the prevalence of stolen data troves on the internet.",
+          "placement": "Lead item, given extensive airtime.",
+          "evidence": "It's now obtained an emergency court order to stop people accessing it stolen data. (paraphrase)"
+        },
+        {
+          "story": "Supermarkets face potential financial costs and customer backlash over data security.",
+          "start_time": "03:30",
+          "duration": "01:30",
+          "angle": "Major retailers face significant financial and reputational damage as customers grow frustrated with data breaches.",
+          "voices": "Isabelle Micale, Reporter, Australian Broadcasting Corporation (live); Sean Davies, Woolworths Customer (grab)",
+          "tone": "Sympathetic to consumers, critical of corporate data security.",
+          "emphasis": "Consumer frustration and the growing cost of cyber attacks.",
+          "placement": "Second item in the bulletin.",
+          "evidence": "Well, you're searching for bread. I'm used to what bread I get from Woolworths. At Coles, I'm not sure."
+        },
+        {
+          "story": "Supply chain vulnerabilities and the need for stronger economic resilience.",
+          "start_time": "05:00",
+          "duration": "03:00",
+          "angle": "Australia's reliance on complex supply chains leaves the economy vulnerable to disruptions like cyber attacks.",
+          "voices": "Flavio Macau, Associate Professor of Global Supply Chains, Edith Cowan University (live); Sally Branson, Crisis PR and Reputation Specialist (grab)",
+          "tone": "Analytical and cautionary.",
+          "emphasis": "Systemic risk, structural dependencies, and corporate preparedness.",
+          "placement": "Third item in the bulletin.",
+          "evidence": "Until they can figure out how to safely restore their systems, there's a lot of headache coming to a lot of people. (paraphrase)"
+        },
+        {
+          "story": "Global humanitarian crisis and health challenges in Yemen.",
+          "start_time": "08:00",
+          "duration": "02:30",
+          "angle": "Years of war in Yemen have created a severe humanitarian crisis, severely impacting children's health.",
+          "voices": "Matthew Doran, Middle East Correspondent, Australian Broadcasting Corporation (live); Dr Hossen (unconfirmed) (grab)",
+          "tone": "Sobering and empathetic.",
+          "emphasis": "Humanitarian suffering, malnutrition, and medical shortages.",
+          "placement": "Fourth item in the bulletin.",
+          "evidence": "We've heard the claim from a cyber security researcher from Ukraine actually who says that they believe that a malicious actor who is holding... (paraphrase)"
+        },
+        {
+          "story": "Child safety online and the rising prevalence of online abuse.",
+          "start_time": "10:30",
+          "duration": "02:00",
+          "angle": "Parents face immense challenges protecting children in a rapidly changing digital world.",
+          "voices": "James Oton, Reporter, Australian Broadcasting Corporation (live); Denise (unconfirmed), Parent (grab)",
+          "tone": "Urgent and concerning.",
+          "emphasis": "Child safety, parental anxiety, and platform accountability.",
+          "placement": "Fifth item in the bulletin.",
+          "evidence": "Denise thought she had all the necessary safeguards, so her 12-year-old daughter... could safely play games online. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+      "stories": [
+        {
+          "story": "Woolworths online shopping offline until the New Year following cyber attack.",
+          "start_time": "00:00",
+          "duration": "04:00",
+          "angle": "Woolworths confirms online operations will remain suspended well into the new year following a major security breach.",
+          "voices": "Patricia Karvelas, Host, ABC Radio National Breakfast (live); Brooke Young, Reporter, Australian Broadcasting Corporation (live); Tim Ayres, Assistant Minister for Trade (grab)",
+          "tone": "Investigative and concerned.",
+          "emphasis": "Economic impact, supply chain disruption, and government response.",
+          "placement": "Lead item, setting the tone for the summer breakfast wrap.",
+          "evidence": "Woolworths hacking crisis deepens, with online orders not returning until the new year."
+        },
+        {
+          "story": "Integrated system plan review for the National Electricity Market.",
+          "start_time": "04:00",
+          "duration": "04:00",
+          "angle": "The Australian Energy Market Commission releases a review calling for greater flexibility in the transition to renewables.",
+          "voices": "Patricia Karvelas, Host, ABC Radio National Breakfast (live); Anna Collyer, Chair, Australian Energy Market Commission (live)",
+          "tone": "Analytical and explanatory.",
+          "emphasis": "Energy transition, infrastructure planning, and policy challenges.",
+          "placement": "Second item.",
+          "evidence": "The Australian Energy Market Commission has today released a draft statutory review of the integrated system plan."
+        },
+        {
+          "story": "Inclusion of new sports in the Brisbane 2032 Olympic Games.",
+          "start_time": "08:00",
+          "duration": "03:00",
+          "angle": "Debate over whether non-traditional sports like flag football and breakdancing should be included in the Brisbane Olympics.",
+          "voices": "Patricia Karvelas, Host, ABC Radio National Breakfast (live); Josie Brown, CEO, Hockey Australia (live); Abby Lation, Captain, Australian Women's Flag Football Team (live)",
+          "tone": "Enthusiastic and questioning.",
+          "emphasis": "Cultural relevance, youth engagement, and traditional sports representation.",
+          "placement": "Third item.",
+          "evidence": "Field hockey has been at every Olympics since 1928, but could it be sidelined in Brisbane?"
+        },
+        {
+          "story": "Job Ready Graduates program review and university fee reforms.",
+          "start_time": "11:00",
+          "duration": "03:00",
+          "angle": "Calls to scrap the Job Ready Graduates program amid ongoing concerns over university fee structures.",
+          "voices": "Patricia Karvelas, Host, ABC Radio National Breakfast (live); Bill Shorten, Minister for Government Services (live)",
+          "tone": "Challenging and political.",
+          "emphasis": "Higher education funding, student debt, and policy failure.",
+          "placement": "Fourth item.",
+          "evidence": "The Job Ready Graduates program was introduced by the Coalition... and it remains in place."
+        },
+        {
+          "story": "Australia's population milestone and immigration debate.",
+          "start_time": "14:00",
+          "duration": "03:00",
+          "angle": "Australia's population hits 28 million, sparking renewed debate over infrastructure and net overseas migration.",
+          "voices": "Patricia Karvelas, Host, ABC Radio National Breakfast (live); Lucy Tassel, Reporter, Australian Broadcasting Corporation (live); Dave Sharma, Senator, Liberal Party (live)",
+          "tone": "Debate-focused and analytical.",
+          "emphasis": "Population growth, housing supply, and economic impact.",
+          "placement": "Fifth item.",
+          "evidence": "Australia is on target to hit a record 28 million population, with net overseas migration falling slightly."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "Double standards and summer debates",
+      "stories": [
+        {
+          "story": "Review of political scandals and double standards over the summer period.",
+          "start_time": "00:00",
+          "duration": "10:00",
+          "angle": "Politicians face scrutiny over consistency and ethical standards during the holiday break.",
+          "voices": "Patricia Karvelas, Host, ABC Politics Now (live); Frank Kelly, Reporter, Australian Broadcasting Corporation (live)",
+          "tone": "Reflective and slightly cynical.",
+          "emphasis": "Political accountability, public perception, and hypocrisy.",
+          "placement": "Lead item.",
+          "evidence": "Parliament's wrapped up for 2026, but nobody seems to have told the politicians."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Cameron Wilson",
+      "role": "National AI Reporter",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?",
+          "evidence": "So we've heard a claim from a cyber security researcher from Ukraine actually who says that they believe that a malicious actor... (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Flavio Macau",
+      "role": "Associate Professor of Global Supply Chains",
+      "institution": "Edith Cowan University",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?",
+          "evidence": "Until they can figure out how to safely restore their systems, there's a lot of headache coming to a lot of people. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Isabelle Micale",
+      "role": "Reporter",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?",
+          "evidence": "Well, you're searching for bread. I'm used to what bread I get from Woolworths. At Coles, I'm not sure."
+        }
+      ]
+    },
+    {
+      "name": "James Oton",
+      "role": "Reporter",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?",
+          "evidence": "Denise thought she had all the necessary safeguards, so her 12-year-old daughter... could safely play games online. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Matthew Doran",
+      "role": "Middle East Correspondent",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?",
+          "evidence": "We've heard the claim from a cyber security researcher from Ukraine actually who says that they believe that a malicious actor who is holding... (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Brooke Young",
+      "role": "Reporter",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "Woolworths hacking crisis deepens, with online orders not returning until the new year."
+        }
+      ]
+    },
+    {
+      "name": "Anna Collyer",
+      "role": "Chair",
+      "institution": "Australian Energy Market Commission",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "The Australian Energy Market Commission has today released a draft statutory review of the integrated system plan."
+        }
+      ]
+    },
+    {
+      "name": "Josie Brown",
+      "role": "CEO",
+      "institution": "Hockey Australia",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "Field hockey has been at every Olympics since 1928, but could it be sidelined in Brisbane?"
+        }
+      ]
+    },
+    {
+      "name": "Abby Lation",
+      "role": "Captain",
+      "institution": "Australian Women's Flag Football Team",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "Flag football is fast-paced, exciting, and growing rapidly around the world. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Bill Shorten",
+      "role": "Minister for Government Services",
+      "institution": "",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "The Job Ready Graduates program was introduced by the Coalition... and it remains in place."
+        }
+      ]
+    },
+    {
+      "name": "Lucy Tassel",
+      "role": "Reporter",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "Australia is on target to hit a record 28 million population, with net overseas migration falling slightly."
+        }
+      ]
+    },
+    {
+      "name": "Dave Sharma",
+      "role": "Senator",
+      "institution": "Liberal Party",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year",
+          "evidence": "Diversification of supply is a form of resilience. (paraphrase)"
+        }
+      ]
+    },
+    {
+      "name": "Frank Kelly",
+      "role": "Reporter",
+      "institution": "Australian Broadcasting Corporation",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Double standards and summer debates",
+          "evidence": "Parliament's wrapped up for 2026, but nobody seems to have told the politicians."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Woolworths",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "actor": "Coles",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?"
+        }
+      ]
+    },
+    {
+      "actor": "Australian Energy Market Commission",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "actor": "Hockey Australia",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Woolworths Cyber Attack and Supply Chain Disruption",
+      "contrast": "ABC AM focused on the immediate consumer and cybersecurity implications, while RN Breakfast emphasized the broader economic and supply chain repercussions into the new year.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Do we need tougher laws to protect data?"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "theme": "Energy Transition and Renewable Integration",
+      "contrast": "RN Breakfast explored the practical challenges of integrating renewables through the AEMC review.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "theme": "Olympic Games Sports Inclusion",
+      "contrast": "RN Breakfast contrasted traditional sports like hockey with emerging sports like flag football.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "theme": "Higher Education Funding and Policy",
+      "contrast": "RN Breakfast discussed the ongoing fallout of the Job Ready Graduates program.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "theme": "Population Growth and Migration",
+      "contrast": "RN Breakfast examined the infrastructure and housing pressures of reaching a 28 million population.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Woolies offline until New Year"
+        }
+      ]
+    },
+    {
+      "theme": "Political Accountability and Scandals",
+      "contrast": "ABC Politics Now reviewed political ethics and double standards during the summer break.",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Double standards and summer debates"
+        }
+      ]
+    }
+  ]
+}
