@@ -1,0 +1,319 @@
+{
+  "run_at": "2026-12-18T06:48:19.699117+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "The Friday Political Panel",
+      "stories": [
+        {
+          "story": "Cyber attacks and government response",
+          "start_time": "00:00",
+          "duration": "03:20",
+          "angle": "Evaluating the federal government's response to recent cyber attacks compared to international peers.",
+          "voices": "Michelle Grattan (Chief Political Correspondent at The Conversation, pre-recorded, unchallenged), Jason Koutsoukis (Saturday Papers Special Correspondent, pre-recorded, unchallenged), Claudia Long (Radio National's Political Correspondent, pre-recorded, unchallenged).",
+          "tone": "Explanatory and critical of the government's communication speed and effectiveness.",
+          "emphasis": "Process, political blame, and public messaging.",
+          "placement": "Second item after introduction.",
+          "evidence": "I think the government has been doing a lot behind the scenes."
+        },
+        {
+          "story": "Grocery supply chain issues and retail pricing",
+          "start_time": "04:07",
+          "duration": "04:20",
+          "angle": "Assessing the government's handling of supermarket pricing and food security concerns.",
+          "voices": "Claudia Long (Radio National's Political Correspondent, pre-recorded), Michelle Grattan (Chief Political Correspondent at The Conversation, pre-recorded), Tony Burke (Minister for Employment and Workplace Relations and Minister for the Arts, pre-recorded clip).",
+          "tone": "Explanatory and cautionary regarding supply chain stress and corporate behaviour.",
+          "emphasis": "Human impact, cost, and market regulation.",
+          "placement": "Third item.",
+          "evidence": "The advice to people is to only buy what they require."
+        },
+        {
+          "story": "Political outlook for 2027 and cybersecurity reforms",
+          "start_time": "08:29",
+          "duration": "03:50",
+          "angle": "Reviewing the government's legislative agenda and security measures leading towards 2027.",
+          "voices": "Jason Koutsoukis (Saturday Papers Special Correspondent, pre-recorded), Claudia Long (Radio National's Political Correspondent, pre-recorded).",
+          "tone": "Analytical and forward-looking.",
+          "emphasis": "Political strategy, guard rails, and policy reform.",
+          "placement": "Fourth item.",
+          "evidence": "We've been pushing for these privacy reforms now for four years."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Jane Hume accuses government of being 'passive' in face of AI",
+      "stories": [
+        {
+          "story": "Supermarket supply line pressures and food relief",
+          "start_time": "00:00",
+          "duration": "04:30",
+          "angle": "Addressing supply chain disruptions and how Foodbank is managing excess food distribution.",
+          "voices": "Tony Burke (Minister for Employment and Workplace Relations and Minister for the Arts, pre-recorded clip), Erica Goldfinch (Chief Partnerships and Commercial Officer with Foodbank Australia, live interview, unchallenged).",
+          "tone": "Explanatory and empathetic to community needs.",
+          "emphasis": "Supply chain logistics, food security, and community support.",
+          "placement": "Lead item.",
+          "evidence": "The advice to people is to only buy what they require."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Foodbank to receive tonnes of food from Woolworths suppliers",
+      "stories": [
+        {
+          "story": "Foodbank supply chain collaboration with Woolworths suppliers",
+          "start_time": "00:00",
+          "duration": "04:00",
+          "angle": "How redirected food from major supermarkets is supporting charitable relief efforts amid supply pressures.",
+          "voices": "Erica Goldfinch (Chief Partnerships and Commercial Officer with Foodbank Australia, live interview, unchallenged).",
+          "tone": "Supportive, constructive, and focused on practical solutions.",
+          "emphasis": "Practical food rescue, logistics, and charitable impact.",
+          "placement": "Lead item.",
+          "evidence": "Look, there's there's produce stuck in the supply chain right across the national footprint."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Summer Breakfast Wrap: Congress turns on Trump over Epstein veto",
+      "stories": [
+        {
+          "story": "International political developments and domestic security context",
+          "start_time": "00:00",
+          "duration": "03:00",
+          "angle": "Reflecting on international political friction and its local governance implications.",
+          "voices": "Patricia Karvelas (Presenter, live).",
+          "tone": "Reflective and conversational summer wrap-up tone.",
+          "emphasis": "Political conflict and international overview.",
+          "placement": "Lead item.",
+          "evidence": "We're bringing you the insider scoops and conversations."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "What the Bondi Royal Commission report tells us",
+      "stories": [
+        {
+          "story": "Bondi Royal Commission final report release",
+          "start_time": "00:00",
+          "duration": "10:00",
+          "angle": "Analyzing the findings and 74 recommendations of the Royal Commission into Antisemitism and Social Cohesion.",
+          "voices": "Anthony Albanese (Prime Minister, pre-recorded clip), Chris Minns (Premier of New South Wales, pre-recorded clip), Patricia Karvelas (Presenter, live), Claire Armstrong (Journalist, live).",
+          "tone": "Serious, analytical, and socially concerned.",
+          "emphasis": "Institutional failure, community safety, and policy recommendations.",
+          "placement": "Lead item.",
+          "evidence": "Australia has to be a country where Jewish Australians feel and are safe."
+        }
+      ]
+    },
+    {
+      "podcast": "Daily Aus",
+      "title": "Headlines: Royal Commission into Antisemitism",
+      "stories": [
+        {
+          "story": "Release of the Royal Commission into Antisemitism and Social Cohesion final report",
+          "start_time": "00:00",
+          "duration": "03:00",
+          "angle": "Summarising the key findings and recommendations of the landmark inquiry following the Bondi attack.",
+          "voices": "Anthony Albanese (Prime Minister, pre-recorded clip), Chris Minns (Premier of New South Wales, pre-recorded clip), unnamed presenters (live).",
+          "tone": "Informative, direct, and serious.",
+          "emphasis": "Summary of recommendations, political commitments, and community impact.",
+          "placement": "Lead item.",
+          "evidence": "The Royal Commission into Antisemitism and Social Cohesion has handed down its final report."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "Bondi Royal Commission: armed cops, protest bans and gun curbs",
+      "stories": [
+        {
+          "story": "In-depth analysis of the Bondi Royal Commission recommendations",
+          "start_time": "00:00",
+          "duration": "15:00",
+          "angle": "Examining the sweeping security recommendations from the Royal Commission and the challenges of implementation.",
+          "voices": "Matt Bevan (Host, live), David Lenehan (Specialist in International Supply Chain Management and Lecturer at ANU, pre-recorded interview, unchallenged), Virginia Bell (Commissioner, pre-recorded clips).",
+          "tone": "Investigative, thorough, and analytical.",
+          "emphasis": "Security logistics, gun control, police powers, and community safety.",
+          "placement": "Lead item.",
+          "evidence": "The Royal Commission's findings are wide-ranging, covering policing, firearms, national security, and antisemitism."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Erica Goldfinch",
+      "role": "Chief Partnerships and Commercial Officer",
+      "institution": "Foodbank Australia",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Jane Hume accuses government of being 'passive' in face of AI",
+          "evidence": "The advice to people is to only buy what they require."
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Foodbank to receive tonnes of food from Woolworths suppliers",
+          "evidence": "(paraphrase) There is produce stuck in the supply chain right across the national footprint."
+        }
+      ]
+    },
+    {
+      "name": "Michelle Grattan",
+      "role": "Chief Political Correspondent",
+      "institution": "The Conversation",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "The Friday Political Panel",
+          "evidence": "(paraphrase) The government has been doing a lot behind the scenes."
+        }
+      ]
+    },
+    {
+      "name": "Jason Koutsoukis",
+      "role": "Special Correspondent",
+      "institution": "Saturday Papers",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "The Friday Political Panel",
+          "evidence": "(paraphrase) There are differences in the way Australia responds to cyber attacks."
+        }
+      ]
+    },
+    {
+      "name": "Claudia Long",
+      "role": "Political Correspondent",
+      "institution": "ABC Radio National",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "The Friday Political Panel",
+          "evidence": "(paraphrase) Until the new year, online shopping won't be available."
+        }
+      ]
+    },
+    {
+      "name": "David Lenehan",
+      "role": "Lecturer",
+      "institution": "Australian National University",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Bondi Royal Commission: armed cops, protest bans and gun curbs",
+          "evidence": "(paraphrase) When you go in and buy something at any customer, you record that their stock levels have dropped."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Anthony Albanese, Prime Minister",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "What the Bondi Royal Commission report tells us"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Royal Commission into Antisemitism"
+        },
+        {
+          "podcast": "The Front",
+          "title": "Bondi Royal Commission: armed cops, protest bans and gun curbs"
+        }
+      ]
+    },
+    {
+      "actor": "Chris Minns, Premier of New South Wales",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "What the Bondi Royal Commission report tells us"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Royal Commission into Antisemitism"
+        },
+        {
+          "podcast": "The Front",
+          "title": "Bondi Royal Commission: armed cops, protest bans and gun curbs"
+        }
+      ]
+    },
+    {
+      "actor": "Virginia Bell, Commissioner",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "Bondi Royal Commission: armed cops, protest bans and gun curbs"
+        }
+      ]
+    },
+    {
+      "actor": "Tony Burke, Minister for Employment and Workplace Relations and Minister for the Arts",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "The Friday Political Panel"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Jane Hume accuses government of being 'passive' in face of AI"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Bondi Royal Commission Final Report and Recommendations",
+      "contrast": "ABC Politics Now and Daily Aus provided concise news updates on the report's release, while The Front delivered an in-depth investigation into its specific security and legislative recommendations.",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "What the Bondi Royal Commission report tells us"
+        },
+        {
+          "podcast": "Daily Aus",
+          "title": "Headlines: Royal Commission into Antisemitism"
+        },
+        {
+          "podcast": "The Front",
+          "title": "Bondi Royal Commission: armed cops, protest bans and gun curbs"
+        }
+      ]
+    },
+    {
+      "theme": "Supermarket Supply Chain Pressures and Food Relief",
+      "contrast": "The Friday Political Panel discussed supply chain issues from a broader political perspective, whereas the Foodbank segments focused directly on operational logistics and food rescue efforts.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "The Friday Political Panel"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Jane Hume accuses government of being 'passive' in face of AI"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Foodbank to receive tonnes of food from Woolworths suppliers"
+        }
+      ]
+    },
+    {
+      "theme": "Cyber Security and Government Response",
+      "contrast": "Covered with an emphasis on political accountability and preparedness.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "The Friday Political Panel"
+        }
+      ]
+    }
+  ]
+}
