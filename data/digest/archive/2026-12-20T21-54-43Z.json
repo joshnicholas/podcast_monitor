@@ -1,0 +1,266 @@
+{
+  "run_at": "2026-12-20T21:54:43.041528+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "Criticism of Royal Commission findings",
+      "stories": [
+        {
+          "story": "Government faces calls to revisit hate speech laws following Royal Commission findings",
+          "start_time": "00:07",
+          "duration": "03:31",
+          "angle": "Political pressure on the Albanese government to strengthen hate speech laws",
+          "voices": "Isabella Higgins (Host, pre-recorded), Linda Ben-Minassian (President, National Council of Jewish Women of Australia, pre-recorded), Julian Leeser (Liberal Frontbencher, pre-recorded), Peter Wertheim (Co-CEO, Executive Council of Australian Jewry, pre-recorded), Dr Josh Roose (Extremism Expert, Deakin University and the Door Foundation, pre-recorded)",
+          "tone": "Adversarial and critical of government inaction on hate speech",
+          "emphasis": "Community safety, legal loopholes, and bipartisan policy failures",
+          "placement": "Lead item, extensive coverage",
+          "evidence": "(paraphrase) The government is facing mounting pressure from the Jewish community to revisit hate speech laws."
+        },
+        {
+          "story": "Labor defends its security agency record amid commission findings",
+          "start_time": "03:38",
+          "duration": "02:34",
+          "angle": "Evaluating the performance of security agencies and intelligence sharing",
+          "voices": "Isabella Higgins (Host, pre-recorded), Matt Thistlethwaite (Labor MP, pre-recorded)",
+          "tone": "Explanatory and defensive of institutional performance",
+          "emphasis": "Intelligence capabilities, resource allocation, and systemic failures",
+          "placement": "Second item",
+          "evidence": "(paraphrase) The Commission did not find any systemic intelligence failures regarding the Bondi attack."
+        },
+        {
+          "story": "Mable disability support app under scrutiny over safety and vetting concerns",
+          "start_time": "03:56",
+          "duration": "02:40",
+          "angle": "Vulnerability of disability support users on digital platforms",
+          "voices": "Alison Branley (Reporter, pre-recorded), James Clifton (Gardner, pre-recorded), Angus McFarland (Secretary, Australian Services Union New South Wales, pre-recorded)",
+          "tone": "Investigative and concerned about worker exploitation and safety",
+          "emphasis": "Regulatory oversight, underpayment of workers, and client vulnerability",
+          "placement": "Third item",
+          "evidence": "(paraphrase) Concerns are growing over the safety vetting of workers on the Mable support platform."
+        },
+        {
+          "story": "University research centre suspends work on Kathrine Fallbig case",
+          "start_time": "06:40",
+          "duration": "01:23",
+          "angle": "Crisis in forensic evidence and missed clues in wrongful conviction cases",
+          "voices": "Alex Turner-Cohen (Reporter, pre-recorded), Lin Cecil (Supporter, pre-recorded)",
+          "tone": "Solemn and critical of institutional errors",
+          "emphasis": "Scientific integrity, wrongful imprisonment, and accountability",
+          "placement": "Fourth item",
+          "evidence": "(paraphrase) Key evidence was missed or sent to the wrong people in the Kathleen Folbigg case."
+        },
+        {
+          "story": "Israeli Prime Minister vows no surrender to violence amid protests",
+          "start_time": "09:59",
+          "duration": "02:49",
+          "angle": "Political instability and civil unrest in Israel over government policies",
+          "voices": "Guardian / International clips (pre-recorded)",
+          "tone": "Alarmed and urgent",
+          "emphasis": "Civil unrest, political survival, and international tension",
+          "placement": "Fifth item",
+          "evidence": "(paraphrase) Protesters clashed with police in Tel Aviv over judicial and security policies."
+        },
+        {
+          "story": "Farmer achieves historic solo swim across the Darling River",
+          "start_time": "16:13",
+          "duration": "02:14",
+          "angle": "Inspirational personal achievement and dedication to river health",
+          "voices": "Bill Orme (Reporter, pre-recorded), Scott Gladman (Farmer and Swimmer, pre-recorded)",
+          "tone": "Celebratory and uplifting",
+          "emphasis": "Personal endurance, environmental health, and community support",
+          "placement": "Final item",
+          "evidence": "(paraphrase) A local farmer has swum the entire length of the Darling River."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Why pilots flying QantasLink flights are striking in Christmas week",
+      "stories": [
+        {
+          "story": "QantasLink pilots strike over pay and conditions during Christmas travel peak",
+          "start_time": "00:00",
+          "duration": "05:35",
+          "angle": "Disruption to holiday travel caused by industrial action over pay discrepancies",
+          "voices": "Sabra Lane (Host, live), Steve Cornell (Acting President, Australian and International Pilots Association, live)",
+          "tone": "Explanatory and neutral, balancing worker grievances with public disruption",
+          "emphasis": "Pay parity between regional and main-line pilots, corporate restructuring, and holiday travel chaos",
+          "placement": "Lead item",
+          "evidence": "(paraphrase) About 150 pilots are taking industrial action over pay and conditions."
+        },
+        {
+          "story": "Political fallout from the Royal Commission into Antisemitism and Social Cohesion final report",
+          "start_time": "05:36",
+          "duration": "05:01",
+          "angle": "Bipartisan divisions over hate speech laws and social cohesion recommendations",
+          "voices": "Sabra Lane (Host, live), Andrew Hastie (Shadow Minister for Home Affairs and Industry, live)",
+          "tone": "Adversarial; the host challenges the politician on the opposition's previous record and policy consistency",
+          "emphasis": "Legislative failures, bipartisan cooperation, and community safety",
+          "placement": "Second item",
+          "evidence": "(paraphrase) The opposition is calling for stronger laws, but critics point to past policy delays."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Steve Cornell",
+      "role": "Acting President",
+      "institution": "Australian and International Pilots Association",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Why pilots flying QantasLink flights are striking in Christmas week",
+          "evidence": "these negotiations have been going on for in excess of 12 months now."
+        }
+      ]
+    },
+    {
+      "name": "Andrew Hastie",
+      "role": "Shadow Minister for Home Affairs and Industry",
+      "institution": "Parliament of Australia",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Why pilots flying QantasLink flights are striking in Christmas week",
+          "evidence": "(paraphrase) We saw a whole range of anti-Semitic activities taking place in our capital cities."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Anthony Albanese",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Why pilots flying QantasLink flights are striking in Christmas week"
+        }
+      ]
+    },
+    {
+      "actor": "Benjamin Netanyahu",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Why pilots flying QantasLink flights are striking in Christmas week"
+        }
+      ]
+    },
+    {
+      "actor": "Julian Leeser",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Linda Ben-Minassian",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Peter Wertheim",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Dr Josh Roose",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Matt Thistlethwaite",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "James Clifton",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Angus McFarland",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Lin Cecil",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    },
+    {
+      "actor": "Scott Gladman",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Industrial action and cost-of-living pressures in aviation",
+      "contrast": "ABC Radio National Breakfast focused directly on the operational disruptions and pilot pay disputes facing QantasLink during Christmas.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Why pilots flying QantasLink flights are striking in Christmas week"
+        }
+      ]
+    },
+    {
+      "theme": "Antisemitism, social cohesion, and hate speech laws",
+      "contrast": "ABC AM led with community reactions and expert legal critiques of the Royal Commission report, while RN Breakfast interrogated the federal shadow minister on bipartisan legislative failures.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "Criticism of Royal Commission findings"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Why pilots flying QantasLink flights are striking in Christmas week"
+        }
+      ]
+    }
+  ]
+}
