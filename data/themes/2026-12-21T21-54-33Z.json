@@ -1,0 +1,20 @@
+[
+  {
+    "run_at": "2026-12-21T21:54:33.681226+00:00",
+    "theme": "National security and extreme weather events",
+    "contrast": "AM focused on immediate emergency weather threats, while RN Breakfast focused on government cyber security vulnerabilities.",
+    "podcast": "ABC AM",
+    "episode_title": "High alert over 'catastrophic' fire conditions",
+    "episode_link": "https://www.abc.net.au/listen/programs/am/high-alert-over-catastrophic-fire-conditions/107484542",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/rj/Z/kj.mp3"
+  },
+  {
+    "run_at": "2026-12-21T21:54:33.681226+00:00",
+    "theme": "National security and extreme weather events",
+    "contrast": "AM focused on immediate emergency weather threats, while RN Breakfast focused on government cyber security vulnerabilities.",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Bridget McKenzie on the Coalition's cyber security concerns",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-bridget-mkenzie-nationals/107524324",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/rj/Z/lj.mp3"
+  }
+]

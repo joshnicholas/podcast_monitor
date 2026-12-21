@@ -1,0 +1,104 @@
+{
+  "run_at": "2026-12-21T21:54:33.681226+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC AM",
+      "title": "High alert over 'catastrophic' fire conditions",
+      "stories": [
+        {
+          "story": "Severe fire weather conditions in South Australia, Victoria, and Tasmania",
+          "start_time": "00:17",
+          "duration": "03:15",
+          "angle": "Emergency services on high alert as extreme temperatures and strong winds create catastrophic fire conditions across southern Australia.",
+          "voices": "Samantha Johnson (ABC Reporter, live), Angus Hines (Senior Meteorologist, Bureau of Meteorology, pre-recorded), Martin Lovegrove (President, Country Fire Service Volunteer Association, South Australia, pre-recorded)",
+          "tone": "Alarmed and urgent, emphasizing severe public safety risks.",
+          "emphasis": "Human impact, weather data, and preparation.",
+          "placement": "Lead item",
+          "evidence": "Authorities are on high alert as extreme temperatures and strong winds generate catastrophic fire conditions"
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Bridget McKenzie on the Coalition's cyber security concerns",
+      "stories": [
+        {
+          "story": "Coalition response to cyber security and government vulnerability",
+          "start_time": "00:02",
+          "duration": "07:00",
+          "angle": "Evaluating the federal government's cyber security preparedness in light of recent attacks.",
+          "voices": "Patricia Karvelas (Host), Bridget McKenzie (Shadow Minister for Infrastructure, Transport and Regional Development, live interview)",
+          "tone": "Adversarial; the host challenges the guest on policy failures.",
+          "emphasis": "Political accountability and national security.",
+          "placement": "Lead item",
+          "evidence": "The states and territories need help get the message out to businesses"
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Bridget McKenzie",
+      "role": "Shadow Minister for Infrastructure, Transport and Regional Development",
+      "institution": "",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bridget McKenzie on the Coalition's cyber security concerns",
+          "evidence": "The states and territories need help get the message out to businesses and to people"
+        }
+      ]
+    },
+    {
+      "name": "Angus Hines",
+      "role": "Senior Meteorologist",
+      "institution": "Bureau of Meteorology",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "High alert over 'catastrophic' fire conditions",
+          "evidence": "we've got all the different ingredients combining together to create this perfect storm"
+        }
+      ]
+    },
+    {
+      "name": "Martin Lovegrove",
+      "role": "President",
+      "institution": "Country Fire Service Volunteer Association",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "High alert over 'catastrophic' fire conditions",
+          "evidence": "have you been through a bushfire threat like this before?"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Anthony Albanese",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bridget McKenzie on the Coalition's cyber security concerns"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "National security and extreme weather events",
+      "contrast": "AM focused on immediate emergency weather threats, while RN Breakfast focused on government cyber security vulnerabilities.",
+      "episodes": [
+        {
+          "podcast": "ABC AM",
+          "title": "High alert over 'catastrophic' fire conditions"
+        },
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Bridget McKenzie on the Coalition's cyber security concerns"
+        }
+      ]
+    }
+  ]
+}
