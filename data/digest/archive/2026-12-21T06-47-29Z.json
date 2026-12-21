@@ -1,0 +1,269 @@
+{
+  "run_at": "2026-12-21T06:47:29.085468+00:00",
+  "episodes": [
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Alan Kohler's Summer Reading",
+      "stories": [
+        {
+          "story": "Alan Kohler's Summer Reading",
+          "start_time": "00:02",
+          "duration": "05:14",
+          "angle": "Discussion of recent retirement from the ABC and summer reading recommendations focusing on non-fiction history and capitalism.",
+          "voices": "Melissa Clarke, Host (live); Alan Kohler, Former Finance Journalist (pre-recorded, unchallenged)",
+          "tone": "Conversational, reflective, and appreciative.",
+          "emphasis": "Personal reading habits, book recommendations, and reflections on journalism.",
+          "placement": "Lead item",
+          "evidence": "It's a pleasure, Melissa."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report",
+      "stories": [
+        {
+          "story": "Royal Commission into Antisemitism Final Report",
+          "start_time": "00:40",
+          "duration": "03:30",
+          "angle": "Australia's response to the Royal Commission into Antisemitism's final report and government treaty with First Nations peoples.",
+          "voices": "Grace Stranger, Host (live); Michelle Rowland, Attorney-General (clip); Brad Battin, Victorian Minister for Police and Emergency Services (clip); JD Vance, US Vice President (clip); Donald Trump, Former US President (clip)",
+          "tone": "Formal and informative.",
+          "emphasis": "National policy, political reactions, and legal changes.",
+          "placement": "Lead item",
+          "evidence": "The royal commission into antisemitism has delivered its final report."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Andy Burnham Proposes Abolition of UK House of Lords",
+      "stories": [
+        {
+          "story": "Andy Burnham Proposes Abolition of UK House of Lords",
+          "start_time": "00:02",
+          "duration": "06:17",
+          "angle": "UK political debate surrounding the proposed abolition of the House of Lords.",
+          "voices": "Melissa Clarke, Host (live); Lord Moylan, Conservative Peer (pre-recorded, unchallenged); Baroness Carmen Smith, Politician (pre-recorded, unchallenged)",
+          "tone": "Analytical and conversational.",
+          "emphasis": "Constitutional reform and political debate in the UK.",
+          "placement": "Lead item",
+          "evidence": "Let's head overseas and British Prime Minister Andy Burnham is seeking to abolish the 700-year-old House of Lords."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Radio National Breakfast",
+      "title": "Whats on the menu this Christmas with Alice Zaslavsky",
+      "stories": [
+        {
+          "story": "Christmas Food and Menu Planning",
+          "start_time": "00:02",
+          "duration": "04:06",
+          "angle": "Christmas food trends, menu planning, and culinary traditions.",
+          "voices": "Melissa Clarke, Host (live); Alice Zaslavsky, Culinary Correspondent and Author (pre-recorded, unchallenged)",
+          "tone": "Festive, enthusiastic, and practical.",
+          "emphasis": "Food culture, holiday traditions, and cooking tips.",
+          "placement": "Lead item",
+          "evidence": "Now Christmas is only a few days away..."
+        }
+      ]
+    },
+    {
+      "podcast": "The Front",
+      "title": "William Tyrrell is dead, coroner says, but parents cleared",
+      "stories": [
+        {
+          "story": "William Tyrrell Inquest Findings",
+          "start_time": "00:01",
+          "duration": "02:15",
+          "angle": "Coronial findings regarding the disappearance of William Tyrrell.",
+          "voices": "Claire Harvey, Host (live); Harriet Graham, Deputy State Coroner (clip); unnamed foster parents (referred)",
+          "tone": "Sober, investigative, and sympathetic.",
+          "emphasis": "Legal outcomes, coronial findings, and family impact.",
+          "placement": "Lead item",
+          "evidence": "William Tyrrell is dead, the coroner says, but parents cleared."
+        }
+      ]
+    },
+    {
+      "podcast": "ABC Politics Now",
+      "title": "Casey Briggs on the new reality of elections",
+      "stories": [
+        {
+          "story": "The New Reality of Australian Elections",
+          "start_time": "00:38",
+          "duration": "24:35",
+          "angle": "Analysis of the changing political landscape and the decline of the two-party system in Australian elections.",
+          "voices": "Patricia Karvelas, Host (live); Casey Briggs, Elections Analyst (live, unchallenged)",
+          "tone": "Analytical, discursive, and expert.",
+          "emphasis": "Electoral data, political trends, and the rise of minor parties.",
+          "placement": "Lead item",
+          "evidence": "The vote has completely splintered."
+        }
+      ]
+    }
+  ],
+  "interviewees": [
+    {
+      "name": "Alan Kohler",
+      "role": "Former Finance Journalist",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Alan Kohler's Summer Reading",
+          "evidence": "It's a pleasure, Melissa."
+        }
+      ]
+    },
+    {
+      "name": "Lord Moylan",
+      "role": "Conservative Peer",
+      "institution": "House of Lords",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Andy Burnham Proposes Abolition of UK House of Lords",
+          "evidence": "(paraphrase) It was some sideways, it was okay, it was some a bit weird to be honest."
+        }
+      ]
+    },
+    {
+      "name": "Baroness Carmen Smith",
+      "role": "Politician",
+      "institution": "House of Lords",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Andy Burnham Proposes Abolition of UK House of Lords",
+          "evidence": "(paraphrase) It is really positive to hear because I just don't see how we can defend a system..."
+        }
+      ]
+    },
+    {
+      "name": "Alice Zaslavsky",
+      "role": "Culinary Correspondent and Author",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Whats on the menu this Christmas with Alice Zaslavsky",
+          "evidence": "Thank you, Melissa."
+        }
+      ]
+    },
+    {
+      "name": "Casey Briggs",
+      "role": "Elections Analyst",
+      "institution": "ABC",
+      "episodes": [
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Casey Briggs on the new reality of elections",
+          "evidence": "Good day, PK."
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Michelle Rowland",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report"
+        }
+      ]
+    },
+    {
+      "actor": "Brad Battin",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report"
+        }
+      ]
+    },
+    {
+      "actor": "JD Vance",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report"
+        }
+      ]
+    },
+    {
+      "actor": "Donald Trump",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report"
+        }
+      ]
+    },
+    {
+      "actor": "Harriet Graham",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "William Tyrrell is dead, coroner says, but parents cleared"
+        }
+      ]
+    },
+    {
+      "actor": "William Tyrrell",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "William Tyrrell is dead, coroner says, but parents cleared"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Australian Politics and Elections",
+      "contrast": "ABC Radio National Breakfast covered immediate policy and royal commission responses, while ABC Politics Now focused deeply on structural electoral trends and the decline of the two-party system.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Summer Breakfast Wrap: Australia reacts to the Royal Commission into Antisemitism's final report"
+        },
+        {
+          "podcast": "ABC Politics Now",
+          "title": "Casey Briggs on the new reality of elections"
+        }
+      ]
+    },
+    {
+      "theme": "UK Political Reform",
+      "contrast": "Discussed the proposed abolition of the House of Lords from both conservative and reformist perspectives.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Andy Burnham Proposes Abolition of UK House of Lords"
+        }
+      ]
+    },
+    {
+      "theme": "Christmas Food and Culture",
+      "contrast": "Explored holiday menu planning and culinary traditions.",
+      "episodes": [
+        {
+          "podcast": "ABC Radio National Breakfast",
+          "title": "Whats on the menu this Christmas with Alice Zaslavsky"
+        }
+      ]
+    },
+    {
+      "theme": "William Tyrrell Inquest",
+      "contrast": "Examined the coronial findings and the clearing of foster parents.",
+      "episodes": [
+        {
+          "podcast": "The Front",
+          "title": "William Tyrrell is dead, coroner says, but parents cleared"
+        }
+      ]
+    }
+  ]
+}

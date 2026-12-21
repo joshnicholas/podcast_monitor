@@ -1,0 +1,52 @@
+[
+  {
+    "run_at": "2026-12-21T06:47:29.085468+00:00",
+    "name": "Alan Kohler",
+    "role": "Former Finance Journalist",
+    "institution": "",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Alan Kohler's Summer Reading",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-summer-reading-alan-kohler/107522890",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/ri/Z/ps.mp3"
+  },
+  {
+    "run_at": "2026-12-21T06:47:29.085468+00:00",
+    "name": "Lord Moylan",
+    "role": "Conservative Peer",
+    "institution": "House of Lords",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Andy Burnham Proposes Abolition of UK House of Lords",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-house-of-lords-abolition/107517062",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/ri/Z/q7.mp3"
+  },
+  {
+    "run_at": "2026-12-21T06:47:29.085468+00:00",
+    "name": "Baroness Carmen Smith",
+    "role": "Politician",
+    "institution": "House of Lords",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Andy Burnham Proposes Abolition of UK House of Lords",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-house-of-lords-abolition/107517062",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/ri/Z/q7.mp3"
+  },
+  {
+    "run_at": "2026-12-21T06:47:29.085468+00:00",
+    "name": "Alice Zaslavsky",
+    "role": "Culinary Correspondent and Author",
+    "institution": "",
+    "podcast": "ABC Radio National Breakfast",
+    "episode_title": "Whats on the menu this Christmas with Alice Zaslavsky",
+    "episode_link": "https://www.abc.net.au/listen/programs/radionational-breakfast/radio-national-breakfast-alice-zaslavsky/107517556",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/ri/Z/vg.mp3"
+  },
+  {
+    "run_at": "2026-12-21T06:47:29.085468+00:00",
+    "name": "Casey Briggs",
+    "role": "Elections Analyst",
+    "institution": "ABC",
+    "podcast": "ABC Politics Now",
+    "episode_title": "Casey Briggs on the new reality of elections",
+    "episode_link": "https://www.abc.net.au/listen/programs/politics-now/casey-briggs-on-the-new-reality-of-elections/107523390",
+    "audio_url": "https://mediacore-live-production.akamaized.net/audio/02/rj/Z/14.mp3"
+  }
+]
